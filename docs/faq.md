@@ -1,72 +1,27 @@
 ---
 id: faq
-title: Frequently Asked Questions
-description: Common questions about LearnQuest AI — pricing, ages, platforms, offline use, the "AI" name, accounts, and child safety.
-sidebar_position: 11
-keywords: [learnquest ai faq, is learnquest free, kids learning app questions, learnquest ai support]
+title: Questions about LearnQuest
+description: Answers about sign-in, free tools, family plans, class codes, offline packs and moving from another app.
 ---
 
-# Frequently Asked Questions
+# Questions about LearnQuest
 
-## Is LearnQuest AI free?
+## Does my child need an email address?
 
-**Yes. LearnQuest AI is free to use with no paid tiers and no subscriptions.** The learning tools run
-on your device or use free, no-key public APIs, so there are no usage fees.
+No for children under 13. A parent or teacher signs in as a guide, then adds a child profile or uses a class code.
 
-## What ages is it for?
+## Can we start for free?
 
-LearnQuest AI is designed for **children ages 1–15**. Activities are tagged by age band so you can
-match content to the right level.
+Yes. Free covers daily quests for one or two children, and the public tools need no account. [See current plans](https://learnqai.aoneahsan.com/pricing). Paid purchase actions may be unavailable until production checkout is enabled.
 
-## What platforms does it run on?
+## Can a child message other children?
 
-It runs as a **web app** (an installable Progressive Web App) and on **Android** via Google Play. The
-same features are available on both.
+No. Children send preset cheers or stamps to approved friends. [Read how friends work](/features/social).
 
-## Does it work offline?
+## Will old progress transfer from another app?
 
-Many activities and tools work **offline**, and your progress syncs when you reconnect. See
-[Offline, languages & themes](/features/offline-and-themes).
+No. [Compare the two paths](/compare), then try one LearnQuest stop before changing your routine.
 
-## Does the app really use AI?
+## Does the web app work offline?
 
-"AI" is part of the brand name. The tools work using **on-device logic and free public APIs** (such as
-Open-Meteo for weather, MyMemory for translation, and Datamuse for rhymes) plus the browser's built-in
-speech. There is no paid large-language-model service behind them — which is part of why the app is
-free. See the note in the [introduction](/intro).
-
-## What does "777 activities" mean?
-
-That figure reflects activities created by a **procedural generator** from reusable templates — the
-engine combines variables to produce many age-appropriate variations. It is not 777 separate
-hand-built screens. See [Activities](/features/activities).
-
-## Do I need an account?
-
-You can explore without signing in, but a **free account** saves your scores, badges, streaks, and
-preferences across devices.
-
-## How do parents get involved?
-
-Parents create a parent account, **link a child**, set controls, and follow progress from the
-[parent portal](/features/parents).
-
-## Can teachers use it in class?
-
-Yes. Teachers can **create classes, assign activities**, and review student progress from the
-[teacher dashboard](/features/teachers).
-
-## How is my data handled, and can I delete my account?
-
-The app stores accounts and progress to sync across devices, keeps preferences on the device, and
-offers **account deletion** from the profile and legal pages. See [Privacy & child safety](/privacy-and-safety)
-and the in-app Privacy Policy.
-
-## Who built LearnQuest AI?
-
-It's built and maintained by **Ahsan Mahmood**. See [About the author](/about-the-author).
-
-## How do I get support?
-
-Use the contact options inside the app, or reach the author via
-[aoneahsan.com](https://aoneahsan.com).
+The web app requires a connection for account reads. Saved offline packs are an Android feature on eligible plans. [Read the offline guide](/features/offline-and-themes).

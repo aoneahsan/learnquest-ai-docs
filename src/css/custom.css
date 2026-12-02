@@ -1,21 +1,19 @@
 /**
- * LearnQuest AI — brand palette
- * Primary: indigo (matches the app splash #6366f1)
- * Accent: pink/violet (decorative; used for hover/focus rings)
+ * LearnQuest — app palette shared with the approved quest map
  */
 
 :root {
-  --ifm-color-primary: #4f46e5;
-  --ifm-color-primary-dark: #4338ca;
-  --ifm-color-primary-darker: #3f33bf;
-  --ifm-color-primary-darkest: #342a9e;
-  --ifm-color-primary-light: #6366f1;
-  --ifm-color-primary-lighter: #7174f3;
-  --ifm-color-primary-lightest: #9295f6;
+  --ifm-color-primary: #00686e;
+  --ifm-color-primary-dark: #005b60;
+  --ifm-color-primary-darker: #005257;
+  --ifm-color-primary-darkest: #003e42;
+  --ifm-color-primary-light: #087a80;
+  --ifm-color-primary-lighter: #188b91;
+  --ifm-color-primary-lightest: #4fa7aa;
 
-  --ifm-color-secondary: #ec4899;
+  --ifm-color-secondary: #f4c44a;
   --ifm-color-success: #22c55e;
-  --ifm-color-info: #6366f1;
+  --ifm-color-info: #00686e;
   --ifm-color-warning: #f59e0b;
   --ifm-color-danger: #ef4444;
 
@@ -23,27 +21,27 @@
   --ifm-font-family-base: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
   --ifm-heading-font-weight: 700;
 
-  --docusaurus-highlighted-code-line-bg: rgba(99, 102, 241, 0.10);
+  --docusaurus-highlighted-code-line-bg: rgba(0, 104, 110, 0.10);
 
   /* Soft accent surface used by callouts + announcement strips */
-  --nu-surface-accent: rgba(236, 72, 153, 0.06);
-  --nu-surface-brand: rgba(99, 102, 241, 0.06);
+  --nu-surface-accent: rgba(244, 196, 74, 0.10);
+  --nu-surface-brand: rgba(0, 104, 110, 0.06);
 }
 
 /* Dark mode overrides — keep brand recognisable, raise contrast on accent */
 [data-theme='dark'] {
-  --ifm-color-primary: #a5b4fc;
-  --ifm-color-primary-dark: #8b9bfa;
-  --ifm-color-primary-darker: #7e8ff9;
-  --ifm-color-primary-darkest: #5e6ff6;
-  --ifm-color-primary-light: #bfc9fd;
-  --ifm-color-primary-lighter: #ccd4fe;
-  --ifm-color-primary-lightest: #e4e9ff;
+  --ifm-color-primary: #81d6d6;
+  --ifm-color-primary-dark: #65c6c7;
+  --ifm-color-primary-darker: #51babb;
+  --ifm-color-primary-darkest: #328f91;
+  --ifm-color-primary-light: #9be0df;
+  --ifm-color-primary-lighter: #b4e9e6;
+  --ifm-color-primary-lightest: #d6f5ef;
 
-  --ifm-background-color: #0b1020;
-  --ifm-background-surface-color: #141a2e;
+  --ifm-background-color: #0b282a;
+  --ifm-background-surface-color: #123639;
 
-  --docusaurus-highlighted-code-line-bg: rgba(165, 180, 252, 0.18);
+  --docusaurus-highlighted-code-line-bg: rgba(129, 214, 214, 0.18);
 }
 
 /* ---------------------------------------------------------------------------

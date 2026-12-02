@@ -1,52 +1,15 @@
 ---
 id: track-progress
-title: How to track progress
-description: A step-by-step guide to viewing learning progress in LearnQuest AI — scores, badges, streaks, and per-child or per-class dashboards.
-sidebar_position: 1
-keywords: [track learning progress, progress dashboard, learning analytics for kids, monitor child progress]
+title: Read the child's journal
+description: See completed LearnQuest stops, lanterns and the questions a child answered.
 ---
 
-# How to track progress
+# Read the child's journal
 
-**This guide shows how to see what a learner has accomplished in LearnQuest AI** — from a single
-score to a full picture across activities, badges, and time.
+The journal records the stops a child finished. A parent or teacher can open the work behind each entry, including the questions the child answered.
 
-## For a learner
+## Where do I look?
 
-1. Open the **Progress** page from the main menu.
-2. Review your completed activities, scores, and time spent.
-3. Check the **badge showcase** for what you've earned.
-4. See your current **streak** to keep your daily habit going.
+Sign in as a guide, choose the child or class student, then open their journal or report. If a stop was finished in a saved offline pack, its progress is queued and appears after the device reconnects.
 
-Every completed activity updates these automatically — there's nothing to log by hand.
-
-## For a parent
-
-1. Open the [parent portal](/features/parents).
-2. Select a linked child.
-3. View that child's activities, scores, streaks, and badges in one place.
-
-This lets you follow each child's learning without needing to sit with them.
-
-## For a teacher
-
-1. Open the [teacher dashboard](/features/teachers).
-2. Choose a class, then a student.
-3. Open the **student detail** view to see assigned work and results.
-
-Use this during homework check-ins or parent conferences.
-
-## What gets tracked
-
-| Signal | Meaning |
-|--------|---------|
-| **Score** | How well an activity was completed. |
-| **Time spent** | How long a learner engaged with an activity. |
-| **Badges** | Milestones and achievements earned. |
-| **Streak** | Consecutive days of learning. |
-
-## Tips
-
-- Encourage a **short daily session** to grow the streak — consistency beats cramming.
-- Use [learning paths](/features/learning-paths) so progress moves toward a clear goal.
-- Celebrate badges — visible wins keep motivation high.
+The journal starts with LearnQuest work. Progress from another service does not transfer; see the [comparison guide](/compare) if you are moving from one.

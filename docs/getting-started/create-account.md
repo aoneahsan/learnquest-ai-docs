@@ -1,49 +1,22 @@
 ---
 id: create-account
-title: Create an account
-description: How to create a LearnQuest AI account, sign in with Google or email, and set up a child, parent, or teacher profile.
-sidebar_position: 1
-keywords: [learnquest ai sign up, create account, kids learning login, parent account, teacher account]
+title: Create a guide account
+description: Sign in to LearnQuest with Google, add a child profile or create a class, and set the first boundaries.
 ---
 
-# Create an account
+# Create a guide account
 
-**An account lets LearnQuest AI save your progress, badges, and preferences across devices.** You can
-explore many activities without signing in, but creating a free account keeps everything in sync.
+Parents and teachers sign in with Google. Children under 13 use a profile under a parent or teacher account, so they do not need their own email address.
 
-## Ways to sign in
+## If you are a parent
 
-| Method | How it works |
-|--------|--------------|
-| **Google** | One tap with a Google account. On the web this uses the Firebase Google sign-in popup; on Android it uses the native Google sign-in flow. |
-| **Email & password** | Register with an email address and a password you choose. |
+1. Open [LearnQuest sign-up](https://learnqai.aoneahsan.com/sign-up) and choose Google sign-in.
+2. Add your child's profile from the family area.
+3. Set the lands they can open, their daily play limit, and quiet hours in [guide controls](https://learnqai.aoneahsan.com/for-parents).
+4. Pick a [first quest](/getting-started/quick-start).
 
-There are no paid tiers — every account is free.
+## If you are a teacher
 
-## Choosing a role
+Sign in as a guide, create a class, and share its join code. Students join through the class flow without an email address. [See the classroom guide](/features/teachers).
 
-LearnQuest AI supports three kinds of profiles:
-
-1. **Learner (child)** — the default. Picks an age band so activities are matched to the right level.
-2. **Parent** — links one or more child accounts, sets controls, and follows progress from the
-   [parent portal](/features/parents).
-3. **Teacher** — creates classes and assigns activities from the [teacher dashboard](/features/teachers).
-
-## Step by step
-
-1. Open the [web app](https://learnqai.aoneahsan.com) or the Android app.
-2. Tap **Sign up** (or **Sign in** if you already have an account).
-3. Choose **Continue with Google** or enter an email and password.
-4. Select your role and, for a learner, choose the child's age band.
-5. You're in — head to the [Quick Start](/getting-started/quick-start).
-
-## Managing your profile
-
-From the **Profile** page you can update your display name, avatar, and age band, manage preferences
-(such as sound effects), customise the theme, and review security and privacy options. Account
-deletion is available from the profile and legal pages so you stay in control of your data.
-
-:::tip Kids' safety first
-For younger children, a parent should create the account and use the [parent portal](/features/parents)
-to link the child. See [Privacy & child safety](/privacy-and-safety) for how data is handled.
-:::
+You can browse public pages and use [free tools](https://learnqai.aoneahsan.com/tools) before signing in.

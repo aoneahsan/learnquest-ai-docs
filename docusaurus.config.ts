@@ -3,18 +3,17 @@ import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
 // ---------------------------------------------------------------------------
-// LearnQuest AI — Documentation site config
+// LearnQuest — Documentation site config
 // Author: Ahsan Mahmood (https://aoneahsan.com)
 // App: https://learnqai.aoneahsan.com
 // ---------------------------------------------------------------------------
 
 const SITE_URL = 'https://learnqai-docs.aoneahsan.com';
 const APP_URL = 'https://learnqai.aoneahsan.com';
-const PLAY_URL = 'https://play.google.com/store/apps/details?id=com.aoneahsan.learnquest';
 
 const config: Config = {
-  title: 'LearnQuest AI Docs',
-  tagline: 'Free educational activities, games, and learning tools for kids ages 1–15.',
+  title: 'LearnQuest Guides',
+  tagline: 'One short learning stop at a time, with parents and teachers as guides.',
   favicon: 'img/favicon.svg',
 
   url: SITE_URL,
@@ -32,15 +31,15 @@ const config: Config = {
   headTags: [
     {
       tagName: 'meta',
-      attributes: { name: 'application-name', content: 'LearnQuest AI Docs' },
+      attributes: { name: 'application-name', content: 'LearnQuest Guides' },
     },
     {
       tagName: 'meta',
-      attributes: { name: 'apple-mobile-web-app-title', content: 'LearnQuest AI' },
+      attributes: { name: 'apple-mobile-web-app-title', content: 'LearnQuest' },
     },
     {
       tagName: 'meta',
-      attributes: { name: 'theme-color', content: '#6366f1' },
+      attributes: { name: 'theme-color', content: '#00686e' },
     },
     {
       tagName: 'script',
@@ -48,10 +47,10 @@ const config: Config = {
       innerHTML: JSON.stringify({
         '@context': 'https://schema.org',
         '@type': 'WebSite',
-        name: 'LearnQuest AI Documentation',
+        name: 'LearnQuest Guides',
         url: SITE_URL,
         description:
-          'Documentation for LearnQuest AI — a free gamified learning platform with hundreds of activities, 50 educational tools, learning paths, and parent/teacher portals for kids ages 1–15.',
+          'Guides to LearnQuest quests, free tools, family controls, classrooms and the child’s journal.',
         inLanguage: 'en',
         publisher: {
           '@type': 'Person',
@@ -72,16 +71,15 @@ const config: Config = {
       innerHTML: JSON.stringify({
         '@context': 'https://schema.org',
         '@type': 'WebApplication',
-        name: 'LearnQuest AI',
+        name: 'LearnQuest',
         applicationCategory: 'EducationalApplication',
-        operatingSystem: 'Web, Android',
+        operatingSystem: 'Web',
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
         url: APP_URL,
-        sameAs: [PLAY_URL],
         audience: { '@type': 'EducationalAudience', educationalRole: 'student' },
         author: { '@type': 'Person', name: 'Ahsan Mahmood', url: 'https://aoneahsan.com' },
         description:
-          'A free, gamified learning app for kids ages 1–15 with interactive activities, 50 educational tools, learning paths, gamification, parental controls, and teacher dashboards. Works on the web and Android.',
+          'Short learning quests for children aged 1–15, with free tools and parents and teachers guiding the journey.',
       }),
     },
     {
@@ -110,7 +108,7 @@ const config: Config = {
 
   markdown: {
     mermaid: true,
-    hooks: { onBrokenMarkdownLinks: 'warn' },
+    hooks: { onBrokenMarkdownLinks: 'throw' },
   },
   themes: ['@docusaurus/theme-mermaid'],
 
@@ -147,14 +145,14 @@ const config: Config = {
     image: 'img/social-card.svg',
     metadata: [
       { name: 'yandex-verification', content: 'bfb02722189028cf' },
-      { name: 'description', content: 'Documentation for LearnQuest AI — a free gamified learning app with hundreds of activities, 50 educational tools, and parent/teacher portals for kids ages 1–15.' },
+      { name: 'description', content: 'Guides to LearnQuest quests, free tools, family controls, classrooms and the child’s journal.' },
       { name: 'keywords', content: 'learnquest ai, kids learning app, educational games for kids, free learning activities, learning tools, kids education, gamified learning, parent dashboard, teacher dashboard, math games, reading games, learning paths, ages 1-15' },
       { name: 'author', content: 'Ahsan Mahmood' },
       { name: 'robots', content: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' },
       { name: 'twitter:card', content: 'summary_large_image' },
       { name: 'twitter:creator', content: '@aoneahsan' },
       { property: 'og:type', content: 'website' },
-      { property: 'og:site_name', content: 'LearnQuest AI Docs' },
+      { property: 'og:site_name', content: 'LearnQuest Guides' },
       { property: 'og:locale', content: 'en_US' },
       { property: 'og:image:width', content: '1200' },
       { property: 'og:image:height', content: '630' },
@@ -169,9 +167,9 @@ const config: Config = {
       sidebar: { hideable: true, autoCollapseCategories: true },
     },
     navbar: {
-      title: 'LearnQuest AI',
+      title: 'LearnQuest',
       logo: {
-        alt: 'LearnQuest AI logo',
+        alt: 'LearnQuest logo',
         src: 'img/logo.svg',
         srcDark: 'img/logo.svg',
         width: 32,
@@ -180,9 +178,8 @@ const config: Config = {
       items: [
         { type: 'docSidebar', sidebarId: 'mainSidebar', position: 'left', label: 'Docs' },
         { to: '/getting-started/quick-start', label: 'Quick Start', position: 'left' },
-        { to: '/about-the-author', label: 'Author', position: 'right' },
+        { to: '/about-the-author', label: 'Our team', position: 'right' },
         { href: APP_URL, label: 'Open the App', position: 'right' },
-        { href: PLAY_URL, label: 'Google Play', position: 'right' },
         { href: 'https://github.com/aoneahsan/learnquest-ai-docs', label: 'GitHub', position: 'right' },
       ],
     },
@@ -196,13 +193,13 @@ const config: Config = {
             { label: 'Getting Started', to: '/getting-started/create-account' },
             { label: 'Quick Start', to: '/getting-started/quick-start' },
             { label: 'FAQ', to: '/faq' },
+            { label: 'Compare learning apps', to: '/compare' },
           ],
         },
         {
           title: 'Product',
           items: [
             { label: 'Open the App', href: APP_URL },
-            { label: 'Google Play', href: PLAY_URL },
             { label: 'Learning Tools', to: '/features/learning-tools' },
             { label: 'For Parents', to: '/features/parents' },
           ],
@@ -217,20 +214,12 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Ahsan Mahmood. Built with Docusaurus. LearnQuest AI is free to use.`,
+      copyright: `Copyright © ${new Date().getFullYear()} Ahsan Mahmood. Developed with love by the Zaions team.`,
     },
     prism: {
       theme: prismThemes.github,
       darkTheme: prismThemes.dracula,
       additionalLanguages: ['bash', 'json', 'typescript'],
-    },
-    announcementBar: {
-      id: 'free-app',
-      content:
-        'LearnQuest AI is free to use — <a href="https://learnqai.aoneahsan.com">open the web app</a> or get it on <a href="https://play.google.com/store/apps/details?id=com.aoneahsan.learnquest">Google Play</a>.',
-      backgroundColor: '#6366f1',
-      textColor: '#ffffff',
-      isCloseable: true,
     },
   } satisfies Preset.ThemeConfig,
 };

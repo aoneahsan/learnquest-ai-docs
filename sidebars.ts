@@ -33,6 +33,12 @@ const sidebars: SidebarsConfig = {
       collapsed: true,
       items: ['guides/track-progress'],
     },
+    {
+      type: 'category',
+      label: 'Compare learning apps',
+      collapsed: true,
+      items: ['compare/index', 'compare/khan-academy-kids', 'compare/abcmouse', 'compare/prodigy', 'compare/ixl', 'compare/splashlearn', 'compare/reading-eggs', 'compare/starfall', 'compare/epic', 'compare/adventure-academy', 'compare/duolingo-abc'],
+    },
     'privacy-and-safety',
     'faq',
     'about-the-author',

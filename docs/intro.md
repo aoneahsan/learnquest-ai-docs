@@ -1,58 +1,20 @@
 ---
 id: intro
-title: Introduction to LearnQuest AI
-description: LearnQuest AI is a free, gamified learning app for kids ages 1–15 with hundreds of activities, 50 educational tools, learning paths, and parent/teacher portals.
+title: Welcome to LearnQuest
+description: A guide to LearnQuest quests, free tools, family controls, classes and the child's journal.
 slug: /intro
-sidebar_position: 1
-keywords: [learnquest ai, kids learning app, free educational app, learning activities for kids, educational games]
 ---
 
-# Introduction to LearnQuest AI
+# Welcome to LearnQuest
 
-**LearnQuest AI is a free, gamified learning app for children ages 1–15.** It combines hundreds of
-interactive activities, 50 standalone educational tools, guided learning paths, and a motivating
-gamification system into one app that works in the browser and on Android — at no cost.
+LearnQuest turns learning into short quests for children aged 1–15. A child explores a land one stop at a time. A parent or teacher guides the path, sets boundaries, and can see the work in a journal.
 
-This documentation explains what LearnQuest AI does, how to get started, and how each feature works.
-It is written to be honest about what the app is (and is not), so parents, teachers, and curious
-learners always know what to expect.
+## Where should you start?
 
-## What you can do
+- **Parent:** [Create a guide account](/getting-started/create-account), add a child, then [try a quest](/getting-started/quick-start).
+- **Teacher:** [Create a class](/features/teachers), share its code, and assign a stop.
+- **Just looking:** Open the [free tools](https://learnqai.aoneahsan.com/tools) without an account.
 
-- **Play and learn** with quizzes, puzzles, memory games, coloring, story reading, math problems,
-  and coding challenges, organised by age band and subject.
-- **Use 50 learning tools** such as a graphing calculator, chemistry equation balancer, periodic
-  table, dictionary, translator, spelling bee, and mind map — each runs right in the browser.
-- **Stay motivated** with badges, daily streaks, leaderboards, and teams.
-- **Follow learning paths** that build a skill step by step.
-- **Track progress** for yourself, your child, or your class.
+Free covers daily quests for one or two children. Family adds capacity and helpers; Classroom adds class tools. [Read the current plans](https://learnqai.aoneahsan.com/pricing). Purchase actions may be unavailable while the payment provider's production checkout is disabled.
 
-## Who it is for
-
-| Role | What LearnQuest AI gives you |
-|------|------------------------------|
-| **Kids (1–15)** | A safe, colourful place to learn through play, with instant feedback and rewards. |
-| **Parents** | A parent portal to link a child account, set controls, and follow progress. |
-| **Teachers** | A teacher dashboard to create classes, assign activities, and review student results. |
-
-## How it is built
-
-LearnQuest AI is a React + Capacitor application backed by Firebase. The web app is an installable
-Progressive Web App (PWA), and the same codebase ships to Android. Many activities and tools work
-offline and sync when a connection returns.
-
-:::note Honest framing on "AI"
-"AI" in the name is part of the product brand. The educational tools work using **on-device logic
-and free, no-key public APIs** (for example, Open-Meteo for weather, MyMemory for translation, and
-Datamuse for rhymes). They do **not** rely on a paid large-language-model service, so there are no
-usage fees and the app stays free.
-:::
-
-## Next steps
-
-1. [Create an account](/getting-started/create-account) (or explore as a guest first).
-2. Follow the [Quick Start](/getting-started/quick-start) to finish your first activity in 5 minutes.
-3. Browse the [Features](/features/activities) section to learn what each part of the app does.
-
-Ready to jump in? [Open the web app](https://learnqai.aoneahsan.com) or get it on
-[Google Play](https://play.google.com/store/apps/details?id=com.aoneahsan.learnquest).
+A web connection is needed for sign-in and live account reads. The Android app can use saved offline packs when a plan includes them; queued progress is sent when the device reconnects. [Read how offline play works](/features/offline-and-themes).

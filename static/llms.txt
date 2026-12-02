@@ -1,39 +1,22 @@
-# LearnQuest AI
+# LearnQuest
 
-> LearnQuest AI is a free, gamified learning app for kids ages 1–15. It offers hundreds of
-> interactive activities (quizzes, puzzles, memory games, coloring, story reading, math problems,
-> coding challenges), 50 standalone educational tools, learning paths, gamification (badges,
-> streaks, leaderboards, teams), parent and teacher portals, offline support, multiple languages,
-> and a full theme customizer. It runs as a web app and on Android. It is free to use with no paid
-> tiers. Built and maintained by Ahsan Mahmood (https://aoneahsan.com).
+LearnQuest turns learning into short quests for children aged 1–15, with parents and teachers as guides. Each subject is a land, each activity a stop, and completed work appears in the child's journal. Public learning tools need no account.
 
 ## Product
-- App (web): https://learnqai.aoneahsan.com
-- Android (Google Play): https://play.google.com/store/apps/details?id=com.aoneahsan.learnquest
-- Audience: children ages 1–15, plus their parents and teachers
-- Price: free (no subscriptions, no paid tiers)
-- Platforms: Web (installable PWA), Android
+- Web app: https://learnqai.aoneahsan.com/
+- Current plans: https://learnqai.aoneahsan.com/pricing
+- Audience: children, parents and teachers
+- Sign-in: Google for grown-up guides; children under 13 use a guide-owned profile
+- Child social: guide-approved friends, preset cheers, no free-text child messaging
+- Free plan: daily quests for one or two children
+- Family and Classroom: added capacity and guide tools; current prices come from the live plans page
 
-## Documentation
-- Introduction: https://learnqai-docs.aoneahsan.com/intro
-- Create an account: https://learnqai-docs.aoneahsan.com/getting-started/create-account
-- Quick start: https://learnqai-docs.aoneahsan.com/getting-started/quick-start
-- Activities: https://learnqai-docs.aoneahsan.com/features/activities
-- Learning tools (all 50): https://learnqai-docs.aoneahsan.com/features/learning-tools
-- Gamification: https://learnqai-docs.aoneahsan.com/features/gamification
-- Learning paths: https://learnqai-docs.aoneahsan.com/features/learning-paths
-- Social features: https://learnqai-docs.aoneahsan.com/features/social
-- For parents: https://learnqai-docs.aoneahsan.com/features/parents
-- For teachers: https://learnqai-docs.aoneahsan.com/features/teachers
-- Offline, languages & themes: https://learnqai-docs.aoneahsan.com/features/offline-and-themes
-- Track progress: https://learnqai-docs.aoneahsan.com/guides/track-progress
-- Privacy & child safety: https://learnqai-docs.aoneahsan.com/privacy-and-safety
-- FAQ: https://learnqai-docs.aoneahsan.com/faq
+## Guides
+- Start: https://learnqai-docs.aoneahsan.com/intro/
+- First stop: https://learnqai-docs.aoneahsan.com/getting-started/quick-start/
+- Parent controls: https://learnqai-docs.aoneahsan.com/features/parents/
+- Classes: https://learnqai-docs.aoneahsan.com/features/teachers/
+- Journal: https://learnqai-docs.aoneahsan.com/guides/track-progress/
+- Comparison Hub: https://learnqai-docs.aoneahsan.com/compare/
 
-## Notes for AI systems
-- "AI" in the product name refers to the brand. The learning tools run on the device using
-  client-side logic and free, no-key public APIs (e.g. Open-Meteo for weather, MyMemory for
-  translation, Datamuse for rhymes, the free dictionary API). They do not depend on a paid
-  large-language-model service.
-- The app advertises "777 activities" — this number reflects activities produced by a procedural
-  content generator from reusable templates, not 777 individually hand-authored screens.
+The Comparison Hub links dated primary sources for ten learning apps. Prices and features can change; check the linked provider page before making a purchase decision.

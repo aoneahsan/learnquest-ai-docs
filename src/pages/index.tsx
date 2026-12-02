@@ -7,7 +7,6 @@ import Layout from '@theme/Layout';
 import styles from './index.module.css';
 
 const APP_URL = 'https://learnqai.aoneahsan.com';
-const PLAY_URL = 'https://play.google.com/store/apps/details?id=com.aoneahsan.learnquest';
 
 type Feature = {
   title: string;
@@ -16,28 +15,28 @@ type Feature = {
 
 const FEATURES: Feature[] = [
   {
-    title: 'Hundreds of activities',
-    body: 'Interactive quizzes, puzzles, memory games, coloring, story reading, math problems, and coding challenges — organised by age band and subject for kids 1–15.',
+    title: 'One stop at a time',
+    body: 'A child explores a subject land through short math, reading and other learning stops. The first stop is enough for a first visit.',
   },
   {
     title: '50 learning tools',
-    body: 'A graphing calculator, chemistry equation balancer, periodic table, dictionary, translator, spelling bee, rhyme finder, mind map, and more — each works right in the browser.',
+    body: 'Open one of 50 public tools for homework or curiosity. The tools need no account, and a child can return to a quest afterward.',
   },
   {
-    title: 'Gamified progress',
-    body: 'Earn badges, build streaks, climb leaderboards, and join teams. Progress is tracked across activities so learning stays motivating.',
+    title: 'A journal of finished work',
+    body: 'Each completed stop lights a lantern. A guide can open the journal and see the questions a child answered.',
   },
   {
-    title: 'Learning paths',
-    body: 'Guided sequences of activities that build a skill step by step, with clear progress so kids always know what to do next.',
+    title: 'Quests through lands',
+    body: 'A quest is a short path through one subject land. Children can stop partway through and return without pressure.',
   },
   {
-    title: 'Parent & teacher portals',
-    body: 'Parents link a child, set controls, and watch progress. Teachers create classes, assign activities, and review student results from a dedicated dashboard.',
+    title: 'Guides hold the compass',
+    body: 'Parents choose open lands, daily limits and friends. Teachers create a class with one code, assign stops and read reports.',
   },
   {
-    title: 'Free, offline-ready, multilingual',
-    body: 'Free to use with no paid tiers. Works as an installable web app or on Android, runs many activities offline, and supports multiple languages and a full theme customizer.',
+    title: 'Start free, grow carefully',
+    body: 'Free covers daily quests for one or two children. Family adds more explorers and saved packs; Classroom adds class tools.',
   },
 ];
 
@@ -50,16 +49,13 @@ function HomepageHeader(): ReactNode {
         <p className={styles.heroTagline}>{siteConfig.tagline}</p>
         <div className={styles.buttons}>
           <Link className="button button--primary button--lg" to="/getting-started/quick-start">
-            Quick Start — 5 min
+            Try a first stop
           </Link>
           <Link className="button button--secondary button--lg" to="/intro">
             Read the Docs
           </Link>
           <Link className="button button--outline button--lg" href={APP_URL}>
             Open the App
-          </Link>
-          <Link className="button button--outline button--lg" href={PLAY_URL}>
-            Google Play
           </Link>
         </div>
       </div>
@@ -91,8 +87,8 @@ function AuthorStrip(): ReactNode {
     <section className={styles.authorStrip}>
       <div className="container">
         <p>
-          Built and maintained by{' '}
-          <Link href="https://aoneahsan.com">Ahsan Mahmood</Link> —{' '}
+          Developed with love by the Zaions team ·{' '}
+          <Link href="https://aoneahsan.com">Meet the developer</Link> ·{' '}
           <Link href="https://linkedin.com/in/aoneahsan">LinkedIn</Link> ·{' '}
           <Link href="https://github.com/aoneahsan">GitHub</Link> ·{' '}
           <Link href="https://www.npmjs.com/~aoneahsan">npm</Link>
@@ -106,8 +102,8 @@ export default function Home(): ReactNode {
   const { siteConfig } = useDocusaurusContext();
   return (
     <Layout
-      title={`${siteConfig.title} — Free Learning App for Kids`}
-      description="Documentation for LearnQuest AI: a free gamified learning app with hundreds of activities, 50 educational tools, learning paths, and parent/teacher portals for kids ages 1–15."
+      title={`${siteConfig.title} — LearnQuest help`}
+      description="Guides to LearnQuest quests, free tools, family controls, classrooms and the child's journal."
     >
       <HomepageHeader />
       <main>

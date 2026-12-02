@@ -1,22 +1,21 @@
-# Manual / User-Only Tasks — Learnquest Ai Docs
+# Manual / User-Only Tasks — LearnQuest Guides
 
 > The ONE place for everything only you (the human) can do. Fixed path: `docs/MANUAL-TASKS.md`.
 > Global spec: `~/.claude/rules/manual-tasks.md`. Excluded from the published site (see
 > `docusaurus.config.ts` → `docs.exclude`) because this repo is public.
-> Last updated: 2026-07-25
+> Last updated: 2026-12-02
 
 ## ⏳ Pending manual tasks
 
 | # | Task | Why only you | Status |
 |---|------|--------------|--------|
-| 1 | **Add DNS.** In Hostinger, add a `CNAME` record `learnqai-docs` → `aoneahsan.github.io` on `aoneahsan.com`. | Only you control the `aoneahsan.com` DNS zone. | ☐ Not started |
-| 2 | **Configure GitHub Pages.** Repo **Settings → Pages**: source = **GitHub Actions**, custom domain = `learnqai-docs.aoneahsan.com`, then **Enforce HTTPS** once the certificate provisions. | Repo settings are owner-only. | ☐ Not started |
+| — | — | — | — |
 
-`static/CNAME` already ships `learnqai-docs.aoneahsan.com` inside `build/`, and `.github/workflows/deploy-pages.yml` builds and
-publishes on every push to `main` — these steps are all that remain.
+`static/CNAME` ships `learnqai-docs.aoneahsan.com` inside `build/`. GitHub Pages publishes from the `gh-pages` branch.
 
 ## ✅ Completed manual tasks
 
 | # | Task | Resolution | Date |
 |---|------|-----------|------|
-| — | — | — | — |
+| 1 | Add the `learnqai-docs` CNAME. | DNS resolves to `aoneahsan.github.io`. | 2026-12-02 DNS lookup |
+| 2 | Configure GitHub Pages for the docs domain. | GitHub Pages API shows `gh-pages` and `learnqai-docs.aoneahsan.com`. | 2026-12-02 GitHub Pages API |

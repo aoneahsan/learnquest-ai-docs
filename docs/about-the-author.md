@@ -1,35 +1,11 @@
 ---
 id: about-the-author
-title: About the Author
-description: LearnQuest AI is built and maintained by Ahsan Mahmood, a full-stack and mobile developer.
-sidebar_position: 12
-keywords: [ahsan mahmood, learnquest ai author, developer, aoneahsan]
+title: About the LearnQuest team
+description: Why the LearnQuest team builds short learning quests with parents and teachers as guides.
 ---
 
-# About the Author
+# About the LearnQuest team
 
-LearnQuest AI is built and maintained by **Ahsan Mahmood**, a full-stack and mobile developer who
-builds free, useful apps across web and mobile.
+We build LearnQuest as a place where a child can play and learn something at each stop. The child explores. A parent or teacher guides the path, sets limits and can see what happened.
 
-<div className="nu-author-card">
-
-**Ahsan Mahmood**
-
-Full-stack & mobile developer — React, Capacitor, Firebase, and more.
-
-- Website: [aoneahsan.com](https://aoneahsan.com)
-- LinkedIn: [linkedin.com/in/aoneahsan](https://linkedin.com/in/aoneahsan)
-- GitHub: [github.com/aoneahsan](https://github.com/aoneahsan)
-- npm: [npmjs.com/~aoneahsan](https://www.npmjs.com/~aoneahsan)
-- Email: [aoneahsan@gmail.com](mailto:aoneahsan@gmail.com)
-
-</div>
-
-## The product
-
-- **LearnQuest AI app:** [learnqai.aoneahsan.com](https://learnqai.aoneahsan.com)
-- **Google Play:** [LearnQuest AI](https://play.google.com/store/apps/details?id=com.aoneahsan.learnquest)
-- **This documentation:** built with Docusaurus and hosted on Firebase Hosting and GitHub Pages.
-
-If LearnQuest AI helps your family or classroom, sharing it is the best thank-you. For questions or
-feedback, reach out through any of the links above.
+The app uses short quests, free tools and a journal. We avoid pressuring a child to keep playing after a goal is met. [Start with one stop](/getting-started/quick-start), or [see who built it](https://aoneahsan.com).
