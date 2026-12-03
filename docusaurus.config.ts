@@ -1,5 +1,7 @@
+import { readFileSync, readdirSync } from 'node:fs';
+import { join } from 'node:path';
 import { themes as prismThemes } from 'prism-react-renderer';
-import type { Config } from '@docusaurus/types';
+import type { Config, LoadContext } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
 // ---------------------------------------------------------------------------
@@ -104,13 +106,32 @@ const config: Config = {
 
   i18n: { defaultLocale: 'en', locales: ['en'] },
 
-  trailingSlash: false,
+  trailingSlash: true,
 
   markdown: {
     mermaid: true,
     hooks: { onBrokenMarkdownLinks: 'throw' },
   },
   themes: ['@docusaurus/theme-mermaid'],
+  plugins: [
+    function noLocalPaths(context: LoadContext) {
+      return {
+        name: 'no-local-paths',
+        postBuild({ outDir }: { outDir: string }) {
+          const forms = [
+            context.siteDir.replaceAll('\\', '/'),
+            context.siteDir.replaceAll('\\', '\\\\'),
+          ];
+          for (const file of readdirSync(join(outDir, 'assets', 'js')).filter((name) => name.endsWith('.js'))) {
+            const bundle = readFileSync(join(outDir, 'assets', 'js', file), 'utf8');
+            if (forms.some((form) => bundle.includes(form))) {
+              throw new Error(`${file} contains the local build path`);
+            }
+          }
+        },
+      };
+    },
+  ],
 
   presets: [
     [
@@ -128,6 +149,7 @@ const config: Config = {
             '**/*.test.{js,jsx,ts,tsx}',
             '**/__tests__/**',
             'MANUAL-TASKS.md',
+            'PACKAGES.md',
           ],
           routeBasePath: '/',
           editUrl: 'https://github.com/aoneahsan/learnquest-ai-docs/edit/main/',
