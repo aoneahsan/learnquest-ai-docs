@@ -31,7 +31,14 @@ const sidebars: SidebarsConfig = {
       type: 'category',
       label: 'Guides',
       collapsed: true,
-      items: ['guides/track-progress'],
+      items: ['guides/track-progress', 'guides/two-step-sign-in'],
+    },
+    {
+      type: 'category',
+      label: 'Connect another app',
+      collapsed: true,
+      link: { type: 'doc', id: 'developers/index' },
+      items: ['developers/assistants', 'developers/api', 'developers/webhooks'],
     },
     {
       type: 'category',
