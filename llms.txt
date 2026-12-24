@@ -17,6 +17,14 @@ LearnQuest turns learning into short quests for children aged 1–15, with paren
 - Parent controls: https://learnqai-docs.aoneahsan.com/features/parents/
 - Classes: https://learnqai-docs.aoneahsan.com/features/teachers/
 - Journal: https://learnqai-docs.aoneahsan.com/guides/track-progress/
+- Two-step sign-in: https://learnqai-docs.aoneahsan.com/guides/two-step-sign-in/
 - Comparison Hub: https://learnqai-docs.aoneahsan.com/compare/
+
+## Connect another app
+- Overview, plan limits and what never leaves about a child: https://learnqai-docs.aoneahsan.com/developers/
+- Assistants (MCP): https://learnqai-docs.aoneahsan.com/developers/assistants/
+- API: https://learnqai-docs.aoneahsan.com/developers/api/
+- Webhooks: https://learnqai-docs.aoneahsan.com/developers/webhooks/
+- OpenAPI 3.1: https://fwossyjlnhgcptopggin.supabase.co/functions/v1/api/v1/openapi.json
 
 The Comparison Hub links dated primary sources for ten learning apps. Prices and features can change; check the linked provider page before making a purchase decision.
