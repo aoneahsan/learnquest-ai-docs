@@ -42,6 +42,13 @@ const sidebars: SidebarsConfig = {
     },
     {
       type: 'category',
+      label: 'White-label and licensing',
+      collapsed: true,
+      link: { type: 'doc', id: 'white-label/index' },
+      items: ['white-label/setup', 'white-label/updates'],
+    },
+    {
+      type: 'category',
       label: 'Compare learning apps',
       collapsed: true,
       items: ['compare/index', 'compare/khan-academy-kids', 'compare/abcmouse', 'compare/prodigy', 'compare/ixl', 'compare/splashlearn', 'compare/reading-eggs', 'compare/starfall', 'compare/epic', 'compare/adventure-academy', 'compare/duolingo-abc'],
