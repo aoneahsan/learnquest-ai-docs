@@ -5,6 +5,7 @@ import type { Config, LoadContext, PluginContentLoadedActions } from '@docusauru
 import type * as Preset from '@docusaurus/preset-classic';
 import facts from './seo/project.seo.json';
 import feed from './src/plugins/feed';
+import { textChangedOn } from './src/plugins/text-dates';
 
 // ---------------------------------------------------------------------------
 // LearnQuest — Documentation site config
@@ -117,6 +118,12 @@ const config: Config = {
   markdown: {
     mermaid: true,
     hooks: { onBrokenMarkdownLinks: 'throw' },
+    parseFrontMatter: async (params) => {
+      const page = await params.defaultParseFrontMatter(params);
+      const date = page.frontMatter.last_update ? null : textChangedOn(params.filePath, params.fileContent);
+      if (date) page.frontMatter.last_update = { date };
+      return page;
+    },
   },
   themes: ['@docusaurus/theme-mermaid'],
   plugins: [

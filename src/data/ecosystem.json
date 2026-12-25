@@ -1,11 +1,11 @@
 {
-  "sourceCommit": "1463147e",
-  "vendored": "2026-12-24",
+  "sourceCommit": "d759d903",
+  "vendored": "2026-12-25",
   "products": [
     {
       "id": "rentparty",
       "name": "Rent Party",
-      "url": "https://rentparty.aoneahsan.com",
+      "url": "https://playrentparty.com",
       "mainOrder": 1,
       "category": "web-app",
       "platforms": [
@@ -16,7 +16,7 @@
     {
       "id": "lifewell",
       "name": "LifeWell",
-      "url": "https://lifewell.aoneahsan.com",
+      "url": "https://lifewellapp.com",
       "mainOrder": 2,
       "category": "web-app",
       "platforms": [
