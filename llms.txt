@@ -1,10 +1,12 @@
 # LearnQuest
 
-LearnQuest turns learning into short quests for children aged 1–15, with parents and teachers as guides. Each subject is a land, each activity a stop, and completed work appears in the child's journal. Public learning tools need no account.
+> LearnQuest turns learning into a quest for kids aged 1–15: bite-size activities, free tools and daily quests, with parents and teachers guiding the journey and seeing exactly what was learned.
+
+Each subject is a land, each activity a stop, and completed work appears in the child's journal. Public learning tools need no account.
 
 ## Product
-- Web app: https://learnqai.aoneahsan.com/
-- Current plans: https://learnqai.aoneahsan.com/pricing
+- [Web app](https://learnqai.aoneahsan.com/)
+- [Current plans](https://learnqai.aoneahsan.com/pricing)
 - Audience: children, parents and teachers
 - Sign-in: Google for grown-up guides; children under 13 use a guide-owned profile
 - Child social: guide-approved friends, preset cheers, no free-text child messaging
@@ -12,19 +14,20 @@ LearnQuest turns learning into short quests for children aged 1–15, with paren
 - Family and Classroom: added capacity and guide tools; current prices come from the live plans page
 
 ## Guides
-- Start: https://learnqai-docs.aoneahsan.com/intro/
-- First stop: https://learnqai-docs.aoneahsan.com/getting-started/quick-start/
-- Parent controls: https://learnqai-docs.aoneahsan.com/features/parents/
-- Classes: https://learnqai-docs.aoneahsan.com/features/teachers/
-- Journal: https://learnqai-docs.aoneahsan.com/guides/track-progress/
-- Two-step sign-in: https://learnqai-docs.aoneahsan.com/guides/two-step-sign-in/
-- Comparison Hub: https://learnqai-docs.aoneahsan.com/compare/
+- [Start](https://learnqai-docs.aoneahsan.com/intro/)
+- [First stop](https://learnqai-docs.aoneahsan.com/getting-started/quick-start/)
+- [Parent controls](https://learnqai-docs.aoneahsan.com/features/parents/)
+- [Classes](https://learnqai-docs.aoneahsan.com/features/teachers/)
+- [Journal](https://learnqai-docs.aoneahsan.com/guides/track-progress/)
+- [Make your own activity](https://learnqai-docs.aoneahsan.com/guides/make-an-activity/)
+- [Two-step sign-in](https://learnqai-docs.aoneahsan.com/guides/two-step-sign-in/)
+- [Comparison Hub](https://learnqai-docs.aoneahsan.com/compare/)
 
 ## Connect another app
-- Overview, plan limits and what never leaves about a child: https://learnqai-docs.aoneahsan.com/developers/
-- Assistants (MCP): https://learnqai-docs.aoneahsan.com/developers/assistants/
-- API: https://learnqai-docs.aoneahsan.com/developers/api/
-- Webhooks: https://learnqai-docs.aoneahsan.com/developers/webhooks/
-- OpenAPI 3.1: https://fwossyjlnhgcptopggin.supabase.co/functions/v1/api/v1/openapi.json
+- [Overview, plan limits and what never leaves about a child](https://learnqai-docs.aoneahsan.com/developers/)
+- [Assistants (MCP)](https://learnqai-docs.aoneahsan.com/developers/assistants/)
+- [API](https://learnqai-docs.aoneahsan.com/developers/api/)
+- [Webhooks](https://learnqai-docs.aoneahsan.com/developers/webhooks/)
+- [OpenAPI 3.1](https://fwossyjlnhgcptopggin.supabase.co/functions/v1/api/v1/openapi.json)
 
 The Comparison Hub links dated primary sources for ten learning apps. Prices and features can change; check the linked provider page before making a purchase decision.

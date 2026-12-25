@@ -1,0 +1,1298 @@
+# LearnQuest docs
+
+> LearnQuest turns learning into a quest for kids aged 1–15: bite-size activities, free tools and daily quests, with parents and teachers guiding the journey and seeing exactly what was learned.
+
+# LearnQuest Guides
+
+Source: https://learnqai-docs.aoneahsan.com/
+
+### One stop at a time
+
+A child explores a subject land through short math, reading and other learning stops. The first stop is enough for a first visit.
+
+### Free learning tools
+
+Open a small tool for homework or curiosity. The tools need no account, and a child can return to a quest afterward.
+
+### A journal of finished work
+
+Each completed stop lights a lantern. A guide can open the journal and see the questions a child answered.
+
+### Quests through lands
+
+A quest is a short path through one subject land. Children can stop partway through and return without pressure.
+
+### Guides hold the compass
+
+Parents choose open lands, daily limits and friends. Teachers create a class with one code, assign stops and read reports.
+
+### Start free, grow carefully
+
+Free covers daily quests for one or two children. Family adds more explorers and saved packs; Classroom adds class tools.
+
+Developed with love by the Zaions team · Meet the developer · LinkedIn · GitHub · npm
+
+---
+
+# About the LearnQuest team
+
+Source: https://learnqai-docs.aoneahsan.com/about-the-author/
+
+We build LearnQuest as a place where a child can play and learn something at each stop. The child explores. A parent or teacher guides the path, sets limits and can see what happened.
+
+The app uses short quests, free tools and a journal. We avoid pressuring a child to keep playing after a goal is met. Start with one stop , or see who built it .
+
+Edit this page
+Last updated on Dec 2, 2026
+
+---
+
+# Moving from another learning app?
+
+Source: https://learnqai-docs.aoneahsan.com/compare/
+
+Keep the learning goal. Start a LearnQuest account as a guide, choose a land, and try one stop with your child. The notes below show each provider's published price and features as checked on 20 December 2026. Another app's account, purchases, and progress do not transfer.
+
+- Khan Academy Kids — A free early-learning app with books, games and lessons for ages 2–8.
+
+- ABCmouse — An early-learning program with reading and math paths.
+
+- Prodigy — A fantasy-style game built around math and English practice.
+
+- IXL — A Pre-K–12 skill practice platform for families and classrooms.
+
+- SplashLearn — Math and reading games, worksheets and books for children.
+
+- Reading Eggs — A reading program that also offers math through Mathseeds.
+
+- Starfall — Early reading and math activities with home and educator memberships.
+
+- Epic — A digital library with read-aloud books and reading progress.
+
+- Adventure Academy — An educational virtual world for children aged 8–13.
+
+- Duolingo ABC — A free reading app with phonics, handwriting and stories.
+
+## Where to begin in LearnQuest
+
+- Create a guide account .
+
+- Try one short stop in the land that fits your child's goal.
+
+- Read the journal after that first stop.
+
+Check each provider's dated source before changing a paid plan. Prices can change at checkout.
+
+Edit this page
+Last updated on Dec 20, 2026
+
+---
+
+# Moving from ABCmouse to LearnQuest?
+
+Source: https://learnqai-docs.aoneahsan.com/compare/abcmouse/
+
+An early-learning program with reading and math paths. Choose ABCmouse for its early-years reading and math paths. Choose LearnQuest when a child needs quests beyond the early years and a guide wants classroom tools.
+
+Last checked: 20 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
+
+## What does ABCmouse cost?
+
+Premium monthly: $14.99 per month. Website price before applicable tax.
+
+See current LearnQuest plans . Plans may change, so check the provider's offer before paying.
+
+## Which learning work is documented?
+
+Learning work | ABCmouse | LearnQuest |
+Math practice | Documented | Documented |
+Reading practice | Documented | Documented |
+Teacher or classroom tools | Not stated on the pages we checked | Documented |
+
+## How do you begin here?
+
+- Create an account as a parent or teacher guide.
+
+- Choose a land and try one stop with your child.
+
+- Open the journal to see the new work. Their old account, purchases, and progress stay with ABCmouse.
+
+## Sources checked
+
+-
+Official source 1
+
+See every comparison .
+
+Edit this page
+Last updated on Dec 20, 2026
+
+---
+
+# Moving from Adventure Academy to LearnQuest?
+
+Source: https://learnqai-docs.aoneahsan.com/compare/adventure-academy/
+
+An educational virtual world for children aged 8–13. Choose Adventure Academy if a shared virtual world suits your 8–13-year-old. Choose LearnQuest when you want shorter sessions and guide-set boundaries.
+
+Last checked: 20 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
+
+## What does Adventure Academy cost?
+
+Monthly: $12.99 per month. Standard price before applicable tax or promotions.
+
+See current LearnQuest plans . Plans may change, so check the provider's offer before paying.
+
+## Which learning work is documented?
+
+Learning work | Adventure Academy | LearnQuest |
+Math practice | Documented | Documented |
+Reading practice | Documented | Documented |
+Teacher or classroom tools | Not stated on the pages we checked | Documented |
+
+## How do you begin here?
+
+- Create an account as a parent or teacher guide.
+
+- Choose a land and try one stop with your child.
+
+- Open the journal to see the new work. Their old account, purchases, and progress stay with Adventure Academy.
+
+## Sources checked
+
+-
+Official source 1
+
+-
+Official source 2
+
+See every comparison .
+
+Edit this page
+Last updated on Dec 20, 2026
+
+---
+
+# Moving from Duolingo ABC to LearnQuest?
+
+Source: https://learnqai-docs.aoneahsan.com/compare/duolingo-abc/
+
+A free reading app with phonics, handwriting and stories. Choose Duolingo ABC for focused, free early reading and handwriting practice. Choose LearnQuest when your child also wants math quests and a guide-controlled path.
+
+Last checked: 20 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
+
+## What does Duolingo ABC cost?
+
+App: free. Free to install on Google Play; the listing says there are no ads or in-app purchases.
+
+See current LearnQuest plans . Plans may change, so check the provider's offer before paying.
+
+## Which learning work is documented?
+
+Learning work | Duolingo ABC | LearnQuest |
+Math practice | Not stated on the pages we checked | Documented |
+Reading practice | Documented | Documented |
+Teacher or classroom tools | Not stated on the pages we checked | Documented |
+
+## How do you begin here?
+
+- Create an account as a parent or teacher guide.
+
+- Choose a land and try one stop with your child.
+
+- Open the journal to see the new work. Their old account, purchases, and progress stay with Duolingo ABC.
+
+## Sources checked
+
+-
+Official source 1
+
+-
+Official source 2
+
+See every comparison .
+
+Edit this page
+Last updated on Dec 20, 2026
+
+---
+
+# Moving from Epic to LearnQuest?
+
+Source: https://learnqai-docs.aoneahsan.com/compare/epic/
+
+A digital library with read-aloud books and reading progress. Choose Epic when your child mainly wants a large book library and read-aloud stories. Choose LearnQuest when you also want math stops and guided quests.
+
+Last checked: 20 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
+
+## What does Epic cost?
+
+Epic Family monthly: $13.99 per month. Monthly family subscription.
+
+See current LearnQuest plans . Plans may change, so check the provider's offer before paying.
+
+## Which learning work is documented?
+
+Learning work | Epic | LearnQuest |
+Math practice | Not stated on the pages we checked | Documented |
+Reading practice | Documented | Documented |
+Teacher or classroom tools | Documented | Documented |
+
+## How do you begin here?
+
+- Create an account as a parent or teacher guide.
+
+- Choose a land and try one stop with your child.
+
+- Open the journal to see the new work. Their old account, purchases, and progress stay with Epic.
+
+## Sources checked
+
+-
+Official source 1
+
+-
+Official source 2
+
+See every comparison .
+
+Edit this page
+Last updated on Dec 20, 2026
+
+---
+
+# Moving from IXL to LearnQuest?
+
+Source: https://learnqai-docs.aoneahsan.com/compare/ixl/
+
+A Pre-K–12 skill practice platform for families and classrooms. Choose IXL for a broad Pre-K–12 skill bank across school subjects. Choose LearnQuest when your child wants short quests and you want to set play limits.
+
+Last checked: 20 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
+
+## What does IXL cost?
+
+The checked membership page does not state a price.
+
+See current LearnQuest plans . Plans may change, so check the provider's offer before paying.
+
+## Which learning work is documented?
+
+Learning work | IXL | LearnQuest |
+Math practice | Documented | Documented |
+Reading practice | Documented | Documented |
+Teacher or classroom tools | Documented | Documented |
+
+## How do you begin here?
+
+- Create an account as a parent or teacher guide.
+
+- Choose a land and try one stop with your child.
+
+- Open the journal to see the new work. Their old account, purchases, and progress stay with IXL.
+
+## Sources checked
+
+-
+Official source 1
+
+See every comparison .
+
+Edit this page
+Last updated on Dec 20, 2026
+
+---
+
+# Moving from Khan Academy Kids to LearnQuest?
+
+Source: https://learnqai-docs.aoneahsan.com/compare/khan-academy-kids/
+
+A free early-learning app with books, games and lessons for ages 2–8. Choose Khan Academy Kids for a free app focused on early learners aged 2–8. Choose LearnQuest if you want a wider age span, quests and guide controls in one web app.
+
+Last checked: 20 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
+
+## What does Khan Academy Kids cost?
+
+Families: free. The mobile app is free for families.
+
+See current LearnQuest plans . Plans may change, so check the provider's offer before paying.
+
+## Which learning work is documented?
+
+Learning work | Khan Academy Kids | LearnQuest |
+Math practice | Documented | Documented |
+Reading practice | Documented | Documented |
+Teacher or classroom tools | Documented | Documented |
+
+## How do you begin here?
+
+- Create an account as a parent or teacher guide.
+
+- Choose a land and try one stop with your child.
+
+- Open the journal to see the new work. Their old account, purchases, and progress stay with Khan Academy Kids.
+
+## Sources checked
+
+-
+Official source 1
+
+See every comparison .
+
+Edit this page
+Last updated on Dec 20, 2026
+
+---
+
+# Moving from Prodigy to LearnQuest?
+
+Source: https://learnqai-docs.aoneahsan.com/compare/prodigy/
+
+A fantasy-style game built around math and English practice. Choose Prodigy if a long-form fantasy game is what gets your child practising math. Choose LearnQuest for shorter stops, a parent-set daily limit and a journal of finished work.
+
+Last checked: 20 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
+
+## What does Prodigy cost?
+
+Math and English content: free. Optional memberships add other content and game features.
+
+See current LearnQuest plans . Plans may change, so check the provider's offer before paying.
+
+## Which learning work is documented?
+
+Learning work | Prodigy | LearnQuest |
+Math practice | Documented | Documented |
+Reading practice | Documented | Documented |
+Teacher or classroom tools | Documented | Documented |
+
+## How do you begin here?
+
+- Create an account as a parent or teacher guide.
+
+- Choose a land and try one stop with your child.
+
+- Open the journal to see the new work. Their old account, purchases, and progress stay with Prodigy.
+
+## Sources checked
+
+-
+Official source 1
+
+-
+Official source 2
+
+See every comparison .
+
+Edit this page
+Last updated on Dec 20, 2026
+
+---
+
+# Moving from Reading Eggs to LearnQuest?
+
+Source: https://learnqai-docs.aoneahsan.com/compare/reading-eggs/
+
+A reading program that also offers math through Mathseeds. Choose Reading Eggs for a reading-led program with a large book library. Choose LearnQuest for short quests across lands and a journal your guide can review.
+
+Last checked: 20 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
+
+## What does Reading Eggs cost?
+
+Reading & Math monthly: $13.99 per month. US home plan for up to four children.
+
+See current LearnQuest plans . Plans may change, so check the provider's offer before paying.
+
+## Which learning work is documented?
+
+Learning work | Reading Eggs | LearnQuest |
+Math practice | Documented | Documented |
+Reading practice | Documented | Documented |
+Teacher or classroom tools | Documented | Documented |
+
+## How do you begin here?
+
+- Create an account as a parent or teacher guide.
+
+- Choose a land and try one stop with your child.
+
+- Open the journal to see the new work. Their old account, purchases, and progress stay with Reading Eggs.
+
+## Sources checked
+
+-
+Official source 1
+
+-
+Official source 2
+
+See every comparison .
+
+Edit this page
+Last updated on Dec 20, 2026
+
+---
+
+# Moving from SplashLearn to LearnQuest?
+
+Source: https://learnqai-docs.aoneahsan.com/compare/splashlearn/
+
+Math and reading games, worksheets and books for children. Choose SplashLearn for a structured math and reading program with live classes. Choose LearnQuest if you want child-sized quests alongside parent and teacher guide controls.
+
+Last checked: 20 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
+
+## What does SplashLearn cost?
+
+The provider shows current prices after sign-in.
+
+See current LearnQuest plans . Plans may change, so check the provider's offer before paying.
+
+## Which learning work is documented?
+
+Learning work | SplashLearn | LearnQuest |
+Math practice | Documented | Documented |
+Reading practice | Documented | Documented |
+Teacher or classroom tools | Documented | Documented |
+
+## How do you begin here?
+
+- Create an account as a parent or teacher guide.
+
+- Choose a land and try one stop with your child.
+
+- Open the journal to see the new work. Their old account, purchases, and progress stay with SplashLearn.
+
+## Sources checked
+
+-
+Official source 1
+
+-
+Official source 2
+
+See every comparison .
+
+Edit this page
+Last updated on Dec 20, 2026
+
+---
+
+# Moving from Starfall to LearnQuest?
+
+Source: https://learnqai-docs.aoneahsan.com/compare/starfall/
+
+Early reading and math activities with home and educator memberships. Choose Starfall for early reading activities and a low-cost annual home membership. Choose LearnQuest if your guide needs progress records and quests for older children too.
+
+Last checked: 20 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
+
+## What does Starfall cost?
+
+Home membership: $35.00 per year. One family household.
+
+See current LearnQuest plans . Plans may change, so check the provider's offer before paying.
+
+## Which learning work is documented?
+
+Learning work | Starfall | LearnQuest |
+Math practice | Documented | Documented |
+Reading practice | Documented | Documented |
+Teacher or classroom tools | Documented | Documented |
+
+## How do you begin here?
+
+- Create an account as a parent or teacher guide.
+
+- Choose a land and try one stop with your child.
+
+- Open the journal to see the new work. Their old account, purchases, and progress stay with Starfall.
+
+## Sources checked
+
+-
+Official source 1
+
+See every comparison .
+
+Edit this page
+Last updated on Dec 20, 2026
+
+---
+
+# Connect LearnQuest to another app
+
+Source: https://learnqai-docs.aoneahsan.com/developers/
+
+A parent or teacher can let another app read their map or make activities for them. There are four ways to do it, and all of them live in Account, Connections .
+
+You want to | Use | Start here |
+Ask Claude, ChatGPT or Cursor about the week | An assistant | Connect an assistant |
+Read your map from your own script | An access key | Use the API |
+Hear about a finished stop right away | A webhook | Receive webhooks |
+See due dates in your calendar | A calendar link | Below |
+
+## What leaves LearnQuest about a child?
+
+Finished stops, and nothing that says whose they are. Each stop carries the land, one to three stars, the day, and a learner id made for your account alone. Another guide of the same child sees a different id.
+
+A name, an age, an avatar, a friend or a cheer never leaves, on any of the four ways.
+
+## What can each plan connect?
+
+| Free | Family and Classroom |
+Access keys | 5 | 25 |
+Webhook addresses | 3 | 20 |
+Connected assistants | 3 | 10 |
+Calendar links | 3 | 10 |
+Requests a day, from keys and assistants together | 5,000 | 50,000 |
+
+Your own numbers are in the Usage tab. A teen's linked account can't make connections.
+
+## Due dates in your calendar
+
+Teachers can make a link that shows every quest they set on its due date. In Connections, open Calendar and choose Make a link . Then paste it where your calendar adds a calendar from a web address.
+
+Google, Apple and Outlook decide how often they look, so a new due date can take hours to show up. Anyone with the link can read those dates. If it gets out, turn it off and make another.
+
+## Keeping it safe
+
+- Turn on two-step sign-in . After that, making or showing a key asks for a fresh code.
+
+- Give each script its own key. You can then turn one off without breaking the others.
+
+- We email you when a key is made, an app connects or a webhook address is added. If it wasn't you, open Connections and turn it off.
+
+Edit this page
+Last updated on Dec 24, 2026
+
+---
+
+# Use the LearnQuest API
+
+Source: https://learnqai-docs.aoneahsan.com/developers/api/
+
+The API reads your map and makes activities over plain HTTPS and JSON. Every address starts with:
+
+```
+https://fwossyjlnhgcptopggin.supabase.co/functions/v1/api/v1
+```
+
+## Make a key
+
+- Open Connections, Keys and choose Make a key .
+
+- Name it after the thing that will use it.
+
+- Tick what it may do, and pick when it ends: 30, 90 or 365 days. Only a key that can't change anything may have no end date.
+
+- Copy it. It starts with lq_pat_ .
+
+Keep it out of web pages and public code. Whoever has the key can do what you ticked.
+
+## Your first request
+
+```
+export LEARNQUEST_KEY="lq_pat_..."
+
+curl "https://fwossyjlnhgcptopggin.supabase.co/functions/v1/api/v1/quests?land.eq=science&limit=5" \
+
+-H "Authorization: Bearer $LEARNQUEST_KEY"
+```
+
+GET /token tells you which key you sent and what it may do. It's a good first call when something is refused.
+
+## What can I read and change?
+
+Address | Read | Make | Change | Delete | Permission |
+/quests | yes | | | | quests:read |
+/activities | yes | | | | quests:read |
+/custom_activities | yes | yes | yes | yes | custom_activities:read , :write , :delete |
+/assignments | yes | yes | | yes | assignments:read , :write , :delete |
+/progress | yes | | | | progress:read |
+
+Add an id to read one record: /progress/{id} . Activities on the map come without their answers.
+
+Tools that read OpenAPI 3.1 can load the full description . It needs no key.
+
+## Filter, sort and turn the page
+
+A filter is a field, a dot and a comparison: land.eq=words , played_on.gte=2026-12-01 , due_on.lte=2027-01-31 . The lands are numbers , words , science , art and code .
+
+A page holds 20 records unless you ask for another limit , up to 50. When there are more, the answer carries a cursor. Send it back as cursor , with the same filters:
+
+```
+{
+
+"data": [
+
+{
+
+"id": "0b6f2c1e-8d1c-4b57-9f0e-2f6f0d7f3a11",
+
+"learner": "7a4e90d2-55b3-4b0e-a0a6-0d5b7a3c9e42",
+
+"land": "science",
+
+"stars": 3,
+
+"played_on": "2026-12-20"
+
+}
+
+],
+
+"meta": { "next_cursor": "eyJ...", "limit": 20 }
+
+}
+```
+
+next_cursor is null on the last page.
+
+## Make a quiz
+
+```
+curl -X POST "https://fwossyjlnhgcptopggin.supabase.co/functions/v1/api/v1/custom_activities" \
+
+-H "Authorization: Bearer $LEARNQUEST_KEY" \
+
+-H "Content-Type: application/json" \
+
+-H "Idempotency-Key: volcano-quiz-1" \
+
+-d '{
+
+"title": "What comes out of a volcano?",
+
+"land": "science",
+
+"age_min": 6,
+
+"age_max": 9,
+
+"questions": [
+
+{ "q": "What is melted rock called once it reaches the surface?",
+
+"options": ["Lava", "Sand", "Ice"],
+
+"answer": 0,
+
+"hint": "It glows." }
+
+]
+
+}'
+```
+
+A quiz has 1 to 20 questions with 2 to 6 answers each. answer is the place of the right one, counted from 0.
+
+It stays a draft until you approve it in LearnQuest. Changing one through the API makes it a draft again, so no child meets a question you haven't read.
+
+The Idempotency-Key is optional. If your request times out, send it again with the same key within 24 hours and you get the first quiz back, not a second one.
+
+## Limits
+
+One key can make 120 requests a minute. Your plan sets the number for the day. Each answer says where you are in ratelimit-limit , ratelimit-remaining and ratelimit-reset , which counts in seconds. After a 429 , wait for the seconds in retry-after .
+
+## When something goes wrong
+
+```
+{
+
+"error": {
+
+"code": "scope_required",
+
+"message": "...",
+
+"correlation_id": "req_4f1c2a9be07d5e63"
+
+}
+
+}
+```
+
+Status | code | What to do |
+400 | invalid_request | Read message . A field is missing or has a value we can't take. |
+401 | invalid_token | The key is wrong, ended or was turned off. |
+403 | scope_required | Make a key with that permission ticked. A key never gains one later. |
+403 | plan_limit | Your plan's room is used up. |
+404 | not_found | It doesn't exist, or it isn't yours. |
+409 | conflict | It's already there, or a LearnQuest rule said no. message says which. |
+413 | payload_too_large | Send less than 64 KB. |
+429 | rate_limited | Wait, then try again. |
+500 | internal | Our side. Send us the correlation_id . |
+
+## Replace a key
+
+Replace gives you a new key and keeps the old one working for 24 hours. Turn off stops a key at once.
+
+You can see a key again for ten minutes after you sign in. With two-step sign-in on, we ask for a fresh code each time.
+
+Edit this page
+Last updated on Dec 24, 2026
+
+---
+
+# Connect Claude, ChatGPT or Cursor
+
+Source: https://learnqai-docs.aoneahsan.com/developers/assistants/
+
+Once an assistant is connected, you can ask it things like "Which land did we play most this week?" or "Make a rhyming quiz for tomorrow." Give it this address:
+
+```
+https://fwossyjlnhgcptopggin.supabase.co/functions/v1/mcp
+```
+
+It's an MCP server, the kind of address these assistants know how to use. The same address with a copy button is in Connections .
+
+## Claude
+
+- Open Claude's settings, then Connectors.
+
+- Choose Add custom connector and paste the address above.
+
+- Sign in to LearnQuest and pick what Claude may see.
+
+## ChatGPT
+
+- Open ChatGPT's settings and find the page for connectors.
+
+- Create a new one with the address above.
+
+- Sign in to LearnQuest and pick what ChatGPT may see.
+
+Some ChatGPT plans don't offer connectors of your own.
+
+## Claude Code
+
+```
+claude mcp add --transport http learnquest https://fwossyjlnhgcptopggin.supabase.co/functions/v1/mcp
+```
+
+Then type /mcp , choose learnquest and sign in.
+
+## Cursor
+
+Open Cursor's settings, then MCP, and add a new server:
+
+```
+{
+
+"mcpServers": {
+
+"learnquest": {
+
+"url": "https://fwossyjlnhgcptopggin.supabase.co/functions/v1/mcp"
+
+}
+
+}
+
+}
+```
+
+## What will it be able to do?
+
+Only what you tick when you connect it. It can read quests, finished stops and your own activities. If you allow it, it can also write a quiz or set a quest for a class.
+
+- A quiz it writes is a draft until you approve it in LearnQuest.
+
+- It can't delete anything by itself. It asks, you get a link to LearnQuest, and you decide there. The link lasts ten minutes.
+
+- It never gets a child's name, age, avatar or friends. A finished stop carries an id in place of a child.
+
+What you type to an assistant goes to the company that makes it, so leave children's names out of your questions too.
+
+## Disconnect it
+
+Open Connections, find it under Connected now and choose Disconnect . It loses access at once.
+
+## It says it isn't connected
+
+- Check that you signed in with the email your LearnQuest account uses.
+
+- Look at how many assistants you have. The Free plan has room for three.
+
+- Remove the connection on both sides, then add it again.
+
+Edit this page
+Last updated on Dec 24, 2026
+
+---
+
+# Receive LearnQuest webhooks
+
+Source: https://learnqai-docs.aoneahsan.com/developers/webhooks/
+
+A webhook is a message we send to your web address the moment something happens. Your script doesn't have to keep asking.
+
+## Add an address
+
+- Open Connections, Webhooks and choose Add an address .
+
+- Give us a public address that starts with https:// . Private networks and redirects are refused.
+
+- Tick what you want to hear about, then copy the secret. It starts with whsec_ .
+
+- Choose Send a test . The answer shows up under What we sent .
+
+## What do you send?
+
+type | When | data holds |
+progress.recorded | A stop is finished | id , learner , land , stars , played_on |
+custom_activity.created | You make an activity | The activity, with its questions |
+custom_activity.updated | An activity changes | The activity, with its questions |
+custom_activity.deleted | An activity is deleted | id |
+assignment.created | A quest is set for a class | id , classroom_id , quest_id , quest_title , due_on , created_at |
+assignment.deleted | An assignment is removed | id |
+
+```
+{
+
+"type": "progress.recorded",
+
+"timestamp": "2026-12-20T15:04:09.000Z",
+
+"data": {
+
+"id": "0b6f2c1e-8d1c-4b57-9f0e-2f6f0d7f3a11",
+
+"learner": "7a4e90d2-55b3-4b0e-a0a6-0d5b7a3c9e42",
+
+"land": "science",
+
+"stars": 3,
+
+"played_on": "2026-12-20"
+
+}
+
+}
+```
+
+learner is the same id the API gives you. It never comes with a name.
+
+## Check that it came from us
+
+Anyone can post to a public address, so check the signature before you read the message. We follow Standard Webhooks , which has ready-made libraries.
+
+In Node:
+
+```
+import { Webhook } from 'standardwebhooks';
+
+const webhook = new Webhook(process.env.LEARNQUEST_WEBHOOK_SECRET);
+
+// rawBody is the text exactly as it arrived, before JSON.parse.
+
+const message = webhook.verify(rawBody, {
+
+'webhook-id': request.headers['webhook-id'],
+
+'webhook-timestamp': request.headers['webhook-timestamp'],
+
+'webhook-signature': request.headers['webhook-signature'],
+
+});
+```
+
+In Python:
+
+```
+import os
+
+from standardwebhooks import Webhook
+
+webhook = Webhook(os.environ["LEARNQUEST_WEBHOOK_SECRET"])
+
+message = webhook.verify(raw_body, headers)
+```
+
+Without a library, take the secret after whsec_ and decode it from base64. Use it to make an HMAC-SHA256 of id.timestamp.body , encode that as base64, and compare it with the part after v1, in webhook-signature . Turn the message away if the timestamp is more than five minutes off.
+
+## Answer quickly
+
+Send any 2xx status within ten seconds and do the slow work afterwards. The same message can arrive twice, so remember each webhook-id and skip one you've already handled.
+
+## What if my address is down?
+
+We try eight times: at once, then after 5 seconds, 5 minutes, 30 minutes, 2 hours, 5 hours, 10 hours and 10 hours more.
+
+After five days without one good answer we stop sending there and email you. An address that answers 410 Gone is stopped straight away. Once yours works again, choose Send again next to the address, and Send it again next to any message you missed.
+
+Edit this page
+Last updated on Dec 24, 2026
+
+---
+
+# Questions about LearnQuest
+
+Source: https://learnqai-docs.aoneahsan.com/faq/
+
+## Does my child need an email address?
+
+No for children under 13. A parent or teacher signs in as a guide, then adds a child profile or uses a class code.
+
+## Can we start for free?
+
+Yes. Free covers daily quests for one or two children, and the public tools need no account. See current plans . Paid purchase actions may be unavailable until production checkout is enabled.
+
+## Can a child message other children?
+
+No. Children send preset cheers or stamps to approved friends. Read how friends work .
+
+## Will old progress transfer from another app?
+
+No. Compare the two paths , then try one LearnQuest stop before changing your routine.
+
+## Does the web app work offline?
+
+The web app requires a connection for account reads. Saved offline packs are an Android feature on eligible plans. Read the offline guide .
+
+Edit this page
+Last updated on Dec 2, 2026
+
+---
+
+# Learning stops
+
+Source: https://learnqai-docs.aoneahsan.com/features/activities/
+
+A stop is one activity on a quest. LearnQuest has math, reading, science and other subject lands with questions and interactive work. Each stop shows the child what to try next; a completed stop lights a lantern in the journal.
+
+## How do I find a stop?
+
+Open Browse to filter published activities by land, age or kind. A guide can also choose a quest that puts stops in order.
+
+A wrong answer does not cost a child a streak. They can try again. Explain-this gives a hint rather than the answer when the plan includes it.
+
+Edit this page
+Last updated on Dec 2, 2026
+
+---
+
+# Lanterns, stamps and the journal
+
+Source: https://learnqai-docs.aoneahsan.com/features/gamification/
+
+A completed stop lights a lantern. Stamps mark milestones in the child's journal. The journal lets a guide revisit what the child actually finished.
+
+## What happens if a child stops?
+
+They can stop. LearnQuest has no penalty for leaving a quest unfinished. A guide sets a daily limit and quiet hours; the app gives a rest stop when that boundary is reached. Set guide controls .
+
+The aim is a short learning path a child can finish, then leave. See the progress guide .
+
+Edit this page
+Last updated on Dec 2, 2026
+
+---
+
+# Quests and lands
+
+Source: https://learnqai-docs.aoneahsan.com/features/learning-paths/
+
+Each subject is a land. A quest is a short path through its stops, with one learning goal. Children can choose a path with their guide and see each completed stop in the journal.
+
+Open Quests to find a land. The first stop is enough for a first visit; there is no need to finish the whole path at once.
+
+If you need practice outside a quest, Browse lets you choose a published stop directly.
+
+Edit this page
+Last updated on Dec 2, 2026
+
+---
+
+# Free tools
+
+Source: https://learnqai-docs.aoneahsan.com/features/learning-tools/
+
+The explorer's toolkit holds small tools for homework and curiosity. Open one, use it, then close it. No account is needed.
+
+LearnQuest hosts 38 of them. Twelve more, such as the word counter and the periodic table, open on ZTools , our sister site. Their cards say “On ZTools”.
+
+The tools sit beside the quests. A child can try a fraction tool, for example, then return to a Number Land stop that uses the same idea. Tool pages explain what is entered and what stays on the device.
+
+## Do tools save progress?
+
+Public tools do not add lanterns to a child's journal. Complete a quest stop to record learning progress.
+
+Edit this page
+Last updated on Dec 25, 2026
+
+---
+
+# Saved packs and appearance
+
+Source: https://learnqai-docs.aoneahsan.com/features/offline-and-themes/
+
+Family plans include offline packs for journeys. Save a pack while connected. The Android app can open that saved content without a connection and queue completed progress until reconnection.
+
+The web app needs a connection for account reads. Its installable PWA does not cache pages in a service worker; when the connection drops it shows an offline screen and checks reachability before returning.
+
+## Can I change the look?
+
+Yes. Use the guide's compass in the header to choose the palette, text size and other appearance options. The choice applies before the page paints.
+
+Edit this page
+Last updated on Dec 2, 2026
+
+---
+
+# Guide a child's journey
+
+Source: https://learnqai-docs.aoneahsan.com/features/parents/
+
+A parent signs in as a guide. Children under 13 use a profile beneath that account, without an email of their own.
+
+## What can I choose?
+
+- Which lands the child can open.
+
+- How long play lasts each day and when quiet hours begin.
+
+- Whether a friend request is approved.
+
+- Which completed stops appear in the child's journal.
+
+You can also make your own activity about what your child is learning this week.
+
+Start in the family area . The journal guide shows where to find the work they finished.
+
+Edit this page
+Last updated on Dec 25, 2026
+
+---
+
+# Friends without open chat
+
+Source: https://learnqai-docs.aoneahsan.com/features/social/
+
+Children cannot type messages to other children in LearnQuest. Friends send preset stamps and cheers. Both guides approve a friendship before the children can connect.
+
+## What can a guide control?
+
+A parent can review friend requests and set the child's social boundaries. Family and class teams and challenges use the same child-safety approach. Read the parent guide and privacy and safety notes .
+
+A child can use quests alone; friends are optional.
+
+Edit this page
+Last updated on Dec 2, 2026
+
+---
+
+# Create a class
+
+Source: https://learnqai-docs.aoneahsan.com/features/teachers/
+
+Teachers sign in as guides and create a class with one join code. Students join without giving LearnQuest an email address.
+
+## What can I do next?
+
+- Add students through the class join flow.
+
+- Assign published stops or quests.
+
+- Read class reports and open a student's completed work.
+
+- Make your own activity , with a picture beside a question if it helps.
+
+Open the teacher area . A generated activity is reviewed by a grown-up before a child sees it.
+
+Edit this page
+Last updated on Dec 25, 2026
+
+---
+
+# Create a guide account
+
+Source: https://learnqai-docs.aoneahsan.com/getting-started/create-account/
+
+Parents and teachers sign in with Google. Children under 13 use a profile under a parent or teacher account, so they do not need their own email address.
+
+## If you are a parent
+
+- Open LearnQuest sign-up and choose Google sign-in.
+
+- Add your child's profile from the family area.
+
+- Set the lands they can open, their daily play limit, and quiet hours in guide controls .
+
+- Pick a first quest .
+
+## If you are a teacher
+
+Sign in as a guide, create a class, and share its join code. Students join through the class flow without an email address. See the classroom guide .
+
+You can browse public pages and use free tools before signing in.
+
+Edit this page
+Last updated on Dec 2, 2026
+
+---
+
+# Try a first stop
+
+Source: https://learnqai-docs.aoneahsan.com/getting-started/quick-start/
+
+Start with one thing your child is curious about. A quest is a short path through a land; each stop asks them to notice, answer or build something.
+
+- Sign in as a guide and choose the child profile.
+
+- Open Quests , choose a land, and pick one path.
+
+- Play the first stop together. If an answer is wrong, try another path through the question.
+
+- Open the journal to see the stop they finished.
+
+It is okay to stop partway through a quest. The next stop will still be there.
+
+Edit this page
+Last updated on Dec 2, 2026
+
+---
+
+# Make your own activity
+
+Source: https://learnqai-docs.aoneahsan.com/guides/make-an-activity/
+
+Write a few questions about what your child is learning this week, and they play them as a normal stop. Parents and teachers can make activities. Children can't.
+
+## How do I make one?
+
+- Sign in and open Activity maker .
+
+- Give it a title and pick the land it belongs to.
+
+- Write a question, its right answer and at least one wrong answer.
+
+- Press Add a question for each one after that.
+
+- Press Save and share . The activity appears under Your activities , where you can open it.
+
+Not sure where to start? Press Ask the AI for a draft , then read it and change it before you save.
+
+## Can a question have a picture?
+
+Yes. Press Add a picture under the question and choose a PNG, JPG or WebP file of up to 10 MB. Then say what the picture shows, because a child using a screen reader hears those words.
+
+LearnQuest makes the picture smaller and removes the details a camera saves in it, such as where the photo was taken.
+
+Photograph things, not faces
+Anyone who has a picture's address can open it. Use objects, drawings and places nobody could recognise your family from.
+
+## How many pictures can I keep?
+
+Plan | Pictures |
+Free | 20 |
+Family | 200 |
+Classroom | 600 |
+
+Take a picture out of its question, or delete the activity, and the file is deleted within about a day.
+
+Edit this page
+Last updated on Dec 25, 2026
+
+---
+
+# Read the child's journal
+
+Source: https://learnqai-docs.aoneahsan.com/guides/track-progress/
+
+The journal records the stops a child finished. A parent or teacher can open the work behind each entry, including the questions the child answered.
+
+## Where do I look?
+
+Sign in as a guide, choose the child or class student, then open their journal or report. If a stop was finished in a saved offline pack, its progress is queued and appears after the device reconnects.
+
+The journal starts with LearnQuest work. Progress from another service does not transfer; see the comparison guide if you are moving from one.
+
+Edit this page
+Last updated on Dec 2, 2026
+
+---
+
+# Turn on two-step sign-in
+
+Source: https://learnqai-docs.aoneahsan.com/guides/two-step-sign-in/
+
+With two-step sign-in on, opening your account takes your Google sign-in and six digits from an app on your phone. Someone who gets into your email still can't open your family's map or your classes.
+
+It's for parents, teachers and teens who sign in with Google. A child using a profile in your account never sees it.
+
+## Set it up
+
+You need an authenticator app. Google Authenticator, Microsoft Authenticator and 1Password all work.
+
+- Open Account, Sign-in and security and choose Set it up .
+
+- Scan the square with the app on your phone. If you can't, open Can't scan it? Type this key .
+
+- Type the six digits the app shows, then choose Turn it on .
+
+- Save the ten recovery codes somewhere that isn't your phone. We can't show them again.
+
+## Do I need a code every time?
+
+You can tick Remember this browser for 7 days when you type a code. After that, Google alone opens LearnQuest in that browser until the seven days are over. Leave it empty on a shared computer.
+
+A few things ask for a fresh code even in a remembered browser: showing a key, connecting an app, making new recovery codes and turning two-step sign-in off.
+
+## I lost my phone
+
+- Sign in with Google and choose I don't have my phone .
+
+- Type one of your recovery codes. Each works once.
+
+- Choose Add your new phone and scan the new square. You get ten new codes, and the old ones stop working.
+
+If you have no codes left, write to the LearnQuest team from the email you sign in with. We check that the account is yours before we turn anything off.
+
+## The code doesn't work
+
+The digits change every 30 seconds, so try the next set. If those fail too, check that your phone sets its clock automatically. A clock that's a minute off makes codes nobody accepts.
+
+## Forget a browser
+
+Remembered browsers , on the same page, lists each one and when it ends. Choose Forget and that browser asks for a code again. Signed in now shows where your account is open.
+
+Edit this page
+Last updated on Dec 24, 2026
+
+---
+
+# Welcome to LearnQuest
+
+Source: https://learnqai-docs.aoneahsan.com/intro/
+
+LearnQuest turns learning into short quests for children aged 1–15. A child explores a land one stop at a time. A parent or teacher guides the path, sets boundaries, and can see the work in a journal.
+
+## Where should you start?
+
+- Parent: Create a guide account , add a child, then try a quest .
+
+- Teacher: Create a class , share its code, and assign a stop.
+
+- Just looking: Open the free tools without an account.
+
+Free covers daily quests for one or two children. Family adds capacity and helpers; Classroom adds class tools. Read the current plans . Purchase actions may be unavailable while the payment provider's production checkout is disabled.
+
+A web connection is needed for sign-in and live account reads. The Android app can use saved offline packs when a plan includes them; queued progress is sent when the device reconnects. Read how offline play works .
+
+Edit this page
+Last updated on Dec 2, 2026
+
+---
+
+# Privacy and child safety
+
+Source: https://learnqai-docs.aoneahsan.com/privacy-and-safety/
+
+Children under 13 use a profile under a parent or teacher guide account. They do not need an email address. A child cannot send free-text messages to another child; friendships require guide approval and use preset cheers.
+
+## Where are the full policies?
+
+Read the current Privacy Policy , Terms , data security notes and account deletion steps . Those pages describe the actual data and provider flow.
+
+A guide can set play limits and quiet hours . Generated content is reviewed before a child receives it.
+
+Edit this page
+Last updated on Dec 2, 2026
