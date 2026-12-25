@@ -19,8 +19,8 @@ const FEATURES: Feature[] = [
     body: 'A child explores a subject land through short math, reading and other learning stops. The first stop is enough for a first visit.',
   },
   {
-    title: '50 learning tools',
-    body: 'Open one of 50 public tools for homework or curiosity. The tools need no account, and a child can return to a quest afterward.',
+    title: 'Free learning tools',
+    body: 'Open a small tool for homework or curiosity. The tools need no account, and a child can return to a quest afterward.',
   },
   {
     title: 'A journal of finished work',
