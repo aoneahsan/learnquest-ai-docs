@@ -30,7 +30,65 @@ Parents choose open lands, daily limits and friends. Teachers create a class wit
 
 Free covers daily quests for one or two children. Family adds more explorers and saved packs; Classroom adds class tools.
 
-Developed with love by the Zaions team · Meet the developer · LinkedIn · GitHub · npm
+Developed with love by the Zaions team · About the developer · LinkedIn · GitHub · npm
+
+---
+
+# Built by Ahsan Mahmood.
+
+Source: https://learnqai-docs.aoneahsan.com/about-developer/
+
+He made LearnQuest because he wanted children to have a healthy app: one where they play, and each game leaves them with something they didn’t know before.
+Visit Ahsan’s portfolio (opens in a new tab) See zaions.com (opens in a new tab)
+
+## What he wants it to be
+
+A lot of what children are given on a screen has no goal. It keeps them there, and that is all it does. Ahsan, who signs his work aoneahsan, wanted the opposite: a place with a system behind it, where playing makes a child a little smarter, more patient and more focused.
+That is why a quest here ends. It takes about ten minutes, a lantern lights, and it’s fine to put the tablet down.
+
+## How it is made
+
+- One set of code, in React and TypeScript, draws the web app and the Android app
+- A family’s records are locked to that family in the database itself
+- Children can’t write messages to each other
+- No third-party ads. Our own other products appear on the grown-ups’ pages only
+
+## The trail so far
+
+- November 10, 2025
+
+### The first LearnQuest
+
+The first lines of code were written, with a home page and activities by age.
+
+- October 30, 2026
+
+### Drawn again from the start
+
+Ahsan reopened the project. Every screen was drawn as a plain page first, before any of it was built.
+
+- October 31, 2026
+
+### A shell for Android
+
+The same map was fitted to Android phones, from the same code.
+
+- December 2, 2026
+
+### Compared in the open
+
+Ten other learning apps were set beside LearnQuest, with their prices, sources and the date of each check.
+
+- December 24, 2026
+
+### The new map went live
+
+The rebuilt LearnQuest replaced the first one. The same day, grown-ups could add two-step sign-in and connect their own tools.
+
+## More from Ahsan and Zaions
+
+LearnQuest has sisters and brothers. See all his projects (opens in a new tab) , or meet the team at zaions.com (opens in a new tab) . He is on GitHub (opens in a new tab) and LinkedIn (opens in a new tab) too.
+See the products Write to the LearnQuest team (opens in a new tab)
 
 ---
 
@@ -44,6 +102,30 @@ The app uses short quests, free tools and a journal. We avoid pressuring a child
 
 Edit this page
 Last updated on Dec 2, 2026
+
+---
+
+# Get LearnQuest.
+
+Source: https://learnqai-docs.aoneahsan.com/apps/
+
+One account, on whatever screen is nearest. These are the places it lives today.
+
+-
+
+## Web app
+
+Today’s quest, the journal and the free tools, in any browser. There is nothing to install, and you can add it to a phone’s home screen from your account page.
+Open LearnQuest (opens in a new tab)
+
+-
+
+## Help docs
+
+Short guides for parents and teachers: make a child’s profile, start a class, set play time, connect another app.
+You’re reading it
+
+Try a first stop
 
 ---
 
@@ -920,6 +1002,841 @@ After five days without one good answer we stop sending there and email you. An 
 
 Edit this page
 Last updated on Dec 24, 2026
+
+---
+
+# Products from Zaions.
+
+Source: https://learnqai-docs.aoneahsan.com/ecosystem/
+
+LearnQuest is one of the things Ahsan Mahmood and the Zaions team have built. Here are the others, with a note on when a parent or a teacher might want one.
+
+-
+
+## Rent Party
+
+Web app
+
+A board-game evening where the sums belong to the game and the box never has to be packed away.
+Visit Rent Party (opens in a new tab) Details about Rent Party
+
+-
+
+## LifeWell
+
+Web app
+
+Keep the things your child said this year next to the grandparents who heard them.
+Visit LifeWell (opens in a new tab) Details about LifeWell
+
+-
+
+## Native Update
+
+For developers
+
+For the grown-up who builds apps: get a fix to every phone without waiting on a store.
+Visit Native Update (opens in a new tab) Details about Native Update
+
+-
+
+## Ahsan Mahmood
+
+Developer
+
+Ahsan Mahmood built LearnQuest. If your school or idea needs an app, this is where to ask him.
+Visit aoneahsan.com (opens in a new tab) Details about Ahsan Mahmood
+
+-
+
+## LabFlow
+
+Web app
+
+What happens to the little tube after a check-up? In a lab that runs LabFlow, every step is written down.
+Visit LabFlow (opens in a new tab) Details about LabFlow
+
+-
+
+## Video Controls Plus
+
+Browser extension
+
+Slow a lesson video down, loop the hard ten seconds, and turn up a quiet teacher.
+Visit Video Controls Plus (opens in a new tab) Details about Video Controls Plus
+
+-
+
+## ZTools
+
+Web app
+
+The odd jobs behind homework: convert the file, count the words, pick a name out of the hat.
+Visit ZTools (opens in a new tab) Details about ZTools
+
+-
+
+## windowsweep
+
+Computer app
+
+For the family PC with no room left for the school project.
+Visit windowsweep (opens in a new tab) Details about windowsweep
+
+-
+
+## AchatAI
+
+Web app
+
+For the grown-ups of a class group who would rather not put a phone number on a list.
+Visit AchatAI (opens in a new tab) Details about AchatAI
+
+-
+
+## ClearHire
+
+Web app
+
+Going back to work after the early years? Write the resume, and let an old employer back it up.
+Visit ClearHire (opens in a new tab) Details about ClearHire
+
+-
+
+## NetCage
+
+Android app
+
+Homework hour: the video app goes offline, and the dictionary doesn’t.
+Visit NetCage (opens in a new tab) Details about NetCage
+
+-
+
+## HabitForge
+
+Web app
+
+Your child has a daily quest. This is for yours: ten minutes of reading, a walk, the piano.
+Visit HabitForge (opens in a new tab) Details about HabitForge
+
+-
+
+## Empora
+
+WordPress plugin
+
+For the parent who runs a small shop: one plugin, and only the parts you switch on.
+Visit Empora (opens in a new tab) Details about Empora
+
+-
+
+## Trizlink
+
+Web app
+
+One short address for the class page that a grown-up can type from a paper letter.
+Visit Trizlink (opens in a new tab) Details about Trizlink
+
+-
+
+## CallVault
+
+Android app
+
+The school office called while you were driving. Listen again to what they said.
+Visit CallVault (opens in a new tab) Details about CallVault
+
+-
+
+## PregnancyPal
+
+Web app
+
+For the months when your child asks how big the baby is this week.
+Visit PregnancyPal (opens in a new tab) Details about PregnancyPal
+
+-
+
+## Tilawah
+
+Web app
+
+Recitation lessons that fit around school, with a parent looking after a younger learner’s profile.
+Visit Tilawah (opens in a new tab) Details about Tilawah
+
+-
+
+## macleanup
+
+Computer app
+
+The family Mac says its disk is full. Read what each cleanup would do before you say yes.
+Visit macleanup (opens in a new tab) Details about macleanup
+
+-
+
+## linux-cleanup
+
+Computer app
+
+For the old laptop that became the homework machine: clear its caches and see a receipt.
+Visit linux-cleanup (opens in a new tab) Details about linux-cleanup
+
+-
+
+## Waylock
+
+Android app
+
+Swimming, the party, the library, home. Put a Saturday’s stops in a sensible order.
+Visit Waylock (opens in a new tab) Details about Waylock
+
+-
+
+## Capacitor Auth Manager
+
+For developers
+
+For an older student whose first app has reached the “Sign in” screen.
+Visit Capacitor Auth Manager (opens in a new tab) Details about Capacitor Auth Manager
+
+-
+
+## Eat This
+
+Android app
+
+What gives a child more iron at lunch? Look it up by nutrient and see what one serving holds.
+Visit Eat This (opens in a new tab) Details about Eat This
+
+-
+
+## SlackVault
+
+Browser extension
+
+For the club or school team on Slack: keep a copy of what was decided, in a place you own.
+Visit SlackVault (opens in a new tab) Details about SlackVault
+
+-
+
+## SMS App
+
+Android app
+
+For a tutor in Pakistan: tell thirty families that class has moved, from your own phone.
+Visit SMS App (opens in a new tab) Details about SMS App
+
+-
+
+## Strata Storage
+
+For developers
+
+For a young coder whose game forgets the high score: one way to save things, wherever it runs.
+Visit Strata Storage (opens in a new tab) Details about Strata Storage
+
+About the developer
+
+---
+
+# AchatAI: a class group without the phone list
+
+Source: https://learnqai-docs.aoneahsan.com/ecosystem/achat/
+
+Products from Zaions / AchatAI
+AchatAI is a messaging app for people you choose. It is for the grown-ups. In LearnQuest, children send stamps and cheers and never messages.
+Visit AchatAI (opens in a new tab)
+
+## How do other parents find me?
+
+By your username, an invite link or a QR code. Pin the code to the noticeboard on parents’ evening, and nobody has to write a number on a sheet that gets passed around.
+
+## Do we need separate groups?
+
+Chats, groups and communities share the one app. A carpool of four and a year group of ninety can both live there, and neither has to hear the other.
+
+## And if someone won’t sign up?
+
+Open an anonymous room. It needs no account, which suits a one-off plan like who brings the cake. Messages wait for anybody who is offline.
+
+All products from Zaions
+
+---
+
+# Ahsan Mahmood: the developer who built LearnQuest
+
+Source: https://learnqai-docs.aoneahsan.com/ecosystem/aoneahsan-portfolio/
+
+Products from Zaions / Ahsan Mahmood
+Ahsan Mahmood is a full-stack developer in Lahore, and LearnQuest is one of the products he designed, built and shipped. His own site shows the rest of them.
+Visit aoneahsan.com (opens in a new tab)
+
+## Who hires him?
+
+People anywhere in the world who need software made: a web app, an Android app or a browser extension. A tutor with an idea and a company with a deadline both start the same way, with a call.
+
+## What does he hand over?
+
+The code repository with its whole history, and a README that lets a second developer carry on. Bugs reported in the first thirty days are repaired at no charge.
+
+## How long has he been doing this?
+
+He has been shipping production software since January 2018. LearnQuest’s own timeline is on our page about the developer, dates included.
+
+All products from Zaions
+
+---
+
+# CallVault: hear that phone call again
+
+Source: https://learnqai-docs.aoneahsan.com/ecosystem/callvault/
+
+Products from Zaions / CallVault
+CallVault records your own calls on an Android phone. It helps on the days when the dates for the trip, the dentist and the parents’ evening all arrive by telephone.
+Visit CallVault (opens in a new tab)
+
+## Can I find one call among many?
+
+Yes. Search the library, open the call and add a note such as “trip money, Friday”. A recording can be exported if someone else needs to hear it.
+
+## Who else has the recordings?
+
+They stay on your phone by default. Private cloud backup exists, and it is off until you switch it on.
+
+## Is it always allowed?
+
+That depends on where you live. Many places ask you to tell the other person, so say so at the start of the call. It also depends on the audio source your phone makes available.
+
+All products from Zaions
+
+---
+
+# Capacitor Auth Manager: a first app with a sign-in button
+
+Source: https://learnqai-docs.aoneahsan.com/ecosystem/capacitor-auth-manager/
+
+Products from Zaions / Capacitor Auth Manager
+Capacitor Auth Manager is a package for developers. It belongs on the desk of a student, or a teacher, whose first app has reached the screen that says “Sign in”.
+Visit Capacitor Auth Manager (opens in a new tab)
+
+## What does it do?
+
+It gives a Capacitor app one call for signing in with Google. The same call works on the web, on Android and on iOS, so the lesson is about your app and not about three sets of instructions.
+
+## Do I need Firebase as well?
+
+No. It isn’t a dependency. That is one account fewer to set up before a club meeting ends.
+
+## Which other sign-ins does it offer?
+
+In version 4, only Google is switched on. Good to know before you draw four buttons.
+
+All products from Zaions
+
+---
+
+# ClearHire: for a parent going back to work
+
+Source: https://learnqai-docs.aoneahsan.com/ecosystem/clearhire/
+
+Products from Zaions / ClearHire
+ClearHire helps with the paperwork of finding a job. After some years at home, the hardest line to write is often the last one before the gap.
+Visit ClearHire (opens in a new tab)
+
+## How do I show that the old job was real?
+
+Ask the company. A past employer can confirm the company, the title and the dates, and their answer appears next to that line. It does the talking about the years before the school run.
+
+## What if I don’t know where to begin?
+
+Start with one of the free career tools. The salary calculator tells you what to ask for, and the resume builder turns your answers into proper PDF and DOCX files.
+
+## Will my present school or boss see it?
+
+Not until you publish. Your profile and your resume link stay private until then, and the application tracker is only ever for you.
+
+All products from Zaions
+
+---
+
+# Eat This: ideas for the lunchbox
+
+Source: https://learnqai-docs.aoneahsan.com/ecosystem/eatthis/
+
+Products from Zaions / Eat This
+Eat This lets you look for food by nutrient, by feeling or by the time of day. It suits a parent standing in front of an open fridge at seven in the morning.
+Visit Eat This (opens in a new tab)
+
+## How do I use it for a lunchbox?
+
+Start from the nutrient and see what a serving of each food gives. Then pick the one that will really be eaten, which only you can know.
+
+## Is it expensive food?
+
+It points out a cheap pick. A good lunch and a small budget are allowed to be friends.
+
+## Can it tell me if my child is ill?
+
+No, and it doesn’t try. It says when a question belongs with a doctor. For anything about a child’s health, start there.
+
+All products from Zaions
+
+---
+
+# Empora: for the parent with a small shop
+
+Source: https://learnqai-docs.aoneahsan.com/ecosystem/empora/
+
+Products from Zaions / Empora
+Empora is a WordPress plugin for shops built with WooCommerce. If you sell handmade toys or run the online school shop in the evenings, it replaces a shelf of separate add-ons.
+Visit Empora (opens in a new tab)
+
+## What can I leave switched off?
+
+Everything you don’t need. The plugin holds many modules, and a shop turns on its own few. A page with twelve hats and one size chart has no use for the rest.
+
+## What’s in it for a very small shop?
+
+Filters, wishlists and product comparison are free modules, and the free ones work without a licence. A grandparent can keep a birthday wishlist without phoning you about it.
+
+## Where do I manage it?
+
+Licences and connected stores sit in a web dashboard. The shop itself stays in WordPress, where you left it.
+
+All products from Zaions
+
+---
+
+# HabitForge: a daily thing of your own
+
+Source: https://learnqai-docs.aoneahsan.com/ecosystem/habitforge/
+
+Products from Zaions / HabitForge
+HabitForge draws a habit as a rope. Children notice what grown-ups repeat, so it helps to have something of your own to keep up beside theirs.
+Visit HabitForge (opens in a new tab)
+
+## Why a rope?
+
+Because it shows the whole story. It gets thicker each day you check in and frays at the place you stopped, and the part you already made still holds.
+
+## What if I miss a day?
+
+Then you missed a day. You don’t return to zero. A missed Tuesday shouldn’t cost anybody their Monday.
+
+## Can we do it together?
+
+Friends can join you in a challenge, which works for two parents and one unread novel. There is a leaderboard, and you may leave it whenever you like.
+
+All products from Zaions
+
+---
+
+# LabFlow: what a lab does with a sample
+
+Source: https://learnqai-docs.aoneahsan.com/ecosystem/labflow/
+
+Products from Zaions / LabFlow
+LabFlow is software that a diagnostic laboratory runs on. Children ask where the tube goes, and this is a fair part of the answer.
+Visit LabFlow (opens in a new tab)
+
+## So where does the tube go?
+
+From the order, to the bench, to a result. The lab’s own system follows it all the way, which is how a sample taken in the morning is still the same patient’s sample in the afternoon.
+
+## Who checks the answer?
+
+A second person has to approve a result before it leaves the lab. If a value is critical, the software asks for a recorded escalation first. Checking your work, it turns out, is a grown-up’s job as well.
+
+## What if a mistake is found later?
+
+The correction becomes a new version, and the first one is kept. A report shared with a family opens as a single frozen page, runs out after a set time and can be withdrawn.
+
+All products from Zaions
+
+---
+
+# LifeWell: where the family stories go
+
+Source: https://learnqai-docs.aoneahsan.com/ecosystem/lifewell/
+
+Products from Zaions / LifeWell
+LifeWell keeps the people in your life and the moments that belong to them. A learning journal shows what a child practised; this is the place for who they were that summer.
+Visit LifeWell (opens in a new tab)
+
+## What would a parent keep here?
+
+A page for each person who matters, with what they told you and what they like. The joke from the car, the first library card, the name of the bear: small things that no school report asks about.
+
+## How do the generations fit together?
+
+On a family tree that grows as the family does. A child working on a “my family” topic can see where a great-aunt belongs before asking what she was like.
+
+## Do we have to use all of it?
+
+No. The health, mind and life-stage parts appear only if you want them. It works on the web and on Android, and what you put in can be exported again.
+
+All products from Zaions
+
+---
+
+# linux-cleanup: for the old homework laptop
+
+Source: https://learnqai-docs.aoneahsan.com/ecosystem/linux-cleanup/
+
+Products from Zaions / linux-cleanup
+linux-cleanup clears cached files from a Linux computer. Plenty of old laptops end up running Linux on a child’s desk, and their disks are rarely large.
+Visit linux-cleanup (opens in a new tab)
+
+## How do I know what will go?
+
+It lists the cache paths it is able to remove and tells you its limits. A scan never deletes, and neither does a dry run.
+
+## How do I know what went?
+
+After a real run, the desktop app gives you a receipt. Keep it, or show a curious child what a computer throws away.
+
+## Does it send anything home?
+
+Your file paths never leave the machine. Choose an AppImage, a .deb, or the command line through npx.
+
+All products from Zaions
+
+---
+
+# macleanup: a cleanup you can read first
+
+Source: https://learnqai-docs.aoneahsan.com/ecosystem/macleanup/
+
+Products from Zaions / macleanup
+macleanup tidies a Mac in twenty-eight numbered sections. Think of it as a book with short chapters: read one, decide, move on.
+Visit macleanup (opens in a new tab)
+
+## What if I’m not technical?
+
+Read before you run. Each section can tell you what it would remove, and a dry run deletes no files, so looking costs nothing but a few minutes.
+
+## Will it ask me first?
+
+Sections that delete something ask by default. Some move files to the Trash and others remove them for good, which is worth knowing before the holiday photos are involved.
+
+## Is there a catch in the free one?
+
+The command line has an MIT licence and no limits. An older student learning the terminal could read how it works as well as use it.
+
+All products from Zaions
+
+---
+
+# Native Update: for the app-builder in the family
+
+Source: https://learnqai-docs.aoneahsan.com/ecosystem/native-update/
+
+Products from Zaions / Native Update
+Native Update is for people who make apps, not for the children who use them. If the school app or the club app is yours to look after, it sends a repair to the copies already installed.
+Visit Native Update (opens in a new tab)
+
+## What does it save me?
+
+The wait between fixing a mistake and people having the fix. A signed update goes to installed copies of the app, so Monday’s broken timetable need not stay broken until a store review ends.
+
+## How careful can a release be?
+
+Send it to a percentage of people, watch, then widen it. If something is wrong, roll it back. That is a habit worth teaching any student who is about to publish a first app.
+
+## Will it fit what I built?
+
+It covers Capacitor, React Native, Flutter and Android projects. Every feature is on the Free plan, so a class project can use the same tools as a company.
+
+All products from Zaions
+
+---
+
+# NetCage: a quiet hour for one app
+
+Source: https://learnqai-docs.aoneahsan.com/ecosystem/netcage/
+
+Products from Zaions / NetCage
+NetCage stops a chosen Android app from reaching the internet while everything else stays online. That is a smaller and kinder step than taking the phone away.
+Visit NetCage (opens in a new tab)
+
+## What does homework hour look like?
+
+A profile with days and times. From five to six on school days the video app can’t connect, the dictionary still can, and at six it all goes back without anyone having to ask.
+
+## Does it work away from home?
+
+A rule can cover Wi-Fi, mobile data or both. Pick both if the phone travels to a grandparent’s house.
+
+## Does it read what my child is doing?
+
+No. It sees an address and a port, never what is inside. It isn’t an ad blocker or a monitor either, so talk about the rule before you set it.
+
+All products from Zaions
+
+---
+
+# PregnancyPal: when the family is about to grow
+
+Source: https://learnqai-docs.aoneahsan.com/ecosystem/pregnancypal/
+
+Products from Zaions / PregnancyPal
+PregnancyPal keeps one record before, during and after a pregnancy. It is for the grown-up who is expecting, on days when there is a lot to remember.
+Visit PregnancyPal (opens in a new tab)
+
+## What goes in it?
+
+Visits, medication, kicks and, later, feeds, kept together. Blood pressure and symptoms have a place too, so a busy week with an older child doesn’t swallow the details.
+
+## Can my partner follow along?
+
+They see what you choose to share. The appointment dates can be shared while your own notes stay yours.
+
+## Does it give medical advice?
+
+It suggests; your doctor advises. There’s a page for the questions you mean to ask, which is useful when they arrive at two in the morning.
+
+All products from Zaions
+
+---
+
+# Rent Party: a family game night you can pause at bedtime
+
+Source: https://learnqai-docs.aoneahsan.com/ecosystem/rentparty/
+
+Products from Zaions / Rent Party
+Rent Party is a property-trading game on a screen. One phone goes round the table, bedtime stops play, and the same game is there next weekend.
+Visit Rent Party (opens in a new tab)
+
+## What happens when bedtime comes first?
+
+You pause. Deeds and money stay exactly where they were, even if the next turn is days away. Nobody has to photograph the board or argue about whose street it was.
+
+## Who can play if only two of you are home?
+
+The empty chairs can go to CPU characters. A cousin in another town can join too, because an online room opens with a code. Around one table, passing a single phone is enough.
+
+## Does somebody have to be the banker?
+
+No. Rent, auctions, building and mortgages are calculated by the game, so a younger player can follow what each choice costs while an older one plans two turns ahead.
+
+All products from Zaions
+
+---
+
+# SlackVault: keep the committee’s history
+
+Source: https://learnqai-docs.aoneahsan.com/ecosystem/slackvault/
+
+Products from Zaions / SlackVault
+SlackVault copies a team’s Slack messages into a Firebase project that the team owns. Parent committees change every year, and what they agreed shouldn’t leave with them.
+Visit SlackVault (opens in a new tab)
+
+## What does it copy?
+
+The messages, threads and reactions your Slack plan still returns. It runs every fifteen minutes while the browser is open and catches up on whatever it missed.
+
+## Could it post something by accident?
+
+No. Every permission it asks for is read-only. Posting, editing and deleting are simply not things it can do.
+
+## How does next year’s committee read it?
+
+Export a channel, or everything, as HTML to open in a browser, or as JSON, CSV or Markdown. There is one plan and it costs nothing.
+
+All products from Zaions
+
+---
+
+# SMS App: tell every family at once
+
+Source: https://learnqai-docs.aoneahsan.com/ecosystem/smsapp/
+
+Products from Zaions / SMS App
+SMS App sends one text to many ordinary Pakistani mobile numbers from your own Android phone. A tuition centre with no office can still reach every home.
+Visit SMS App (opens in a new tab)
+
+## How does a tutor use it?
+
+Choose the families from your contacts, load a CSV file or type the numbers. Write the text once. Nothing is sent until you release it, so there is time to read the date again.
+
+## What if I spot a mistake halfway?
+
+Pause or cancel. The phone leaves gaps between messages, which gives you a moment to notice, and you can carry on from where you stopped.
+
+## Do I have to do it on the phone?
+
+The sending happens there. A web dashboard sits beside the Android app for the days when a keyboard is easier.
+
+All products from Zaions
+
+---
+
+# Strata Storage: so your game remembers the score
+
+Source: https://learnqai-docs.aoneahsan.com/ecosystem/strata-storage/
+
+Products from Zaions / Strata Storage
+Strata Storage is a package for developers that saves data behind one interface. LearnQuest uses it to remember a family’s settings on the device.
+Visit Strata Storage (opens in a new tab)
+
+## What problem does it solve?
+
+A first game often forgets everything when the page closes. Browsers offer several places to save things and phones offer others. Here they share one set of commands.
+
+## Where can it save?
+
+In localStorage, IndexedDB or cookies on the web, and in native storage on iOS and Android. It brings no other packages with it, so there is less to explain in class.
+
+## What about private things?
+
+On a phone, secure values go to the iOS Keychain or are locked with an Android Keystore key. A password still doesn’t belong in a school project.
+
+All products from Zaions
+
+---
+
+# Tilawah: recitation lessons around the school week
+
+Source: https://learnqai-docs.aoneahsan.com/ecosystem/tilawah/
+
+Products from Zaions / Tilawah
+Tilawah teaches Quran recitation through recorded lessons and live sessions. For a family that already keeps an hour for it, the lessons can fit around the school day.
+Visit Tilawah (opens in a new tab)
+
+## How does a younger child take part?
+
+A parent manages the profile. You see to the account and the bookings, and the learner gets on with the lesson.
+
+## Is it all videos?
+
+No. Recorded courses cover Tajweed and Tafseer and keep your place. For the part that needs an ear, a teacher listens to you recite, one to one.
+
+## We live far from the teacher. Does that matter?
+
+Session times appear in your own timezone, so four o’clock after school means your four o’clock.
+
+All products from Zaions
+
+---
+
+# Trizlink: a link that fits on a school letter
+
+Source: https://learnqai-docs.aoneahsan.com/ecosystem/trizlink/
+
+Products from Zaions / Trizlink
+Trizlink makes short links whose last words you choose. Anyone who has copied a long web address from a paper note into a phone will see the point.
+Visit Trizlink (opens in a new tab)
+
+## Why would a teacher want one?
+
+Because class pages move. Change where the link leads and the printed address still works, so September’s letter on the fridge is right in May.
+
+## What about grandparents with a phone?
+
+Each link has its own QR code. Print it beside the words, and they can point the camera instead of typing.
+
+## Can I put several links together?
+
+A bio page holds them in one place: the reading list, the trip form, the class’s LearnQuest join page. It’s free on the web and on Android.
+
+All products from Zaions
+
+---
+
+# Video Controls Plus: for lesson videos that go too fast
+
+Source: https://learnqai-docs.aoneahsan.com/ecosystem/video-controls-plus/
+
+Products from Zaions / Video Controls Plus
+Video Controls Plus adds proper controls to the videos on a web page. It earns its place the first time a science film explains something once, quickly, and moves on.
+Visit Video Controls Plus (opens in a new tab)
+
+## My child says it’s too fast. What now?
+
+Bring the speed down until the words can be followed, or pick two points and let that passage repeat. Hearing one step of long division four times is often all that was missing.
+
+## What if the sound is poor?
+
+Quiet audio can be raised as high as 400 per cent. That helps with an old classroom recording, and with the one speaker who stood too far from the microphone.
+
+## Can we take notes?
+
+Yes, and each note remembers the moment in the video it was written at. Revising for a test becomes a matter of opening the note and landing on the right second.
+
+All products from Zaions
+
+---
+
+# Waylock: Saturday’s stops, in order
+
+Source: https://learnqai-docs.aoneahsan.com/ecosystem/waylock/
+
+Products from Zaions / Waylock
+Waylock plans a route with several stops on Android. It is still in internal testing, so there is nothing to install today, and we would rather say that first.
+Visit Waylock (opens in a new tab)
+
+## What is it for?
+
+A day with more than one place in it. It puts the stops in order and then opens the finished route in Google Maps, which does the driving directions.
+
+## What if one stop has a fixed time?
+
+The party starts at two whatever the map says. Holding one stop in place while the others move round it is planned, and it isn’t in the app yet.
+
+## What can I use now?
+
+The guides on its website are open to read. They explain how to plan a day with many stops, with or without the app.
+
+All products from Zaions
+
+---
+
+# windowsweep: room on the family PC
+
+Source: https://learnqai-docs.aoneahsan.com/ecosystem/windowsweep/
+
+Products from Zaions / windowsweep
+windowsweep frees disk space on a Windows computer. On a machine the whole household shares, what matters most is what it refuses to touch.
+Visit windowsweep (opens in a new tab)
+
+## Could it delete the children’s photos?
+
+It won’t choose any of your own large or old files for you. Documents, saved passwords and browser profiles are refused outright. You would have to pick a personal file yourself, row by row.
+
+## Then what does it remove?
+
+Leftovers: caches from browsers, apps and builds, and what Windows updates leave behind. It names each path first, so you can read the list as you would read a packing list.
+
+## Can I just look?
+
+Please do. The dry run removes nothing at all. Start it from a terminal with npx, or use the desktop app if a black window makes you nervous.
+
+All products from Zaions
+
+---
+
+# ZTools: the drawer of small tools behind homework
+
+Source: https://learnqai-docs.aoneahsan.com/ecosystem/ztools/
+
+Products from Zaions / ZTools
+ZTools gathers more than five hundred small tools on one site. LearnQuest’s own free tools teach a child something; these get a grown-up’s chore finished.
+Visit ZTools (opens in a new tab)
+
+## When would a parent open it?
+
+At nine in the evening, when the project has to be handed in as a different kind of file. Converters, formatters, encoders and generators are all there, one job to a page.
+
+## Is there anything for the classroom?
+
+The random picker is a fair one. Paste the class list, and it draws one name or several, right in the browser. Nobody can say you chose their friend.
+
+## Where does our file go?
+
+Many tools do all of the work inside your browser. Others need a server, and those say so on the page. You know before you add anything.
+
+All products from Zaions
 
 ---
 

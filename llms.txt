@@ -29,6 +29,11 @@ Each subject is a land, each activity a stop, and completed work appears in the 
 - [Updates, renewals and licence checks](https://learnqai-docs.aoneahsan.com/white-label/updates/)
 - [Prices](https://learnqai.aoneahsan.com/white-label/pricing)
 
+## LearnQuest and the team
+- [Get LearnQuest](https://learnqai-docs.aoneahsan.com/apps/)
+- [About the developer, Ahsan Mahmood](https://learnqai-docs.aoneahsan.com/about-developer/)
+- [Products from Zaions](https://learnqai-docs.aoneahsan.com/ecosystem/)
+
 ## Connect another app
 - [Overview, plan limits and what never leaves about a child](https://learnqai-docs.aoneahsan.com/developers/)
 - [Assistants (MCP)](https://learnqai-docs.aoneahsan.com/developers/assistants/)
