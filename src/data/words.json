@@ -1,0 +1,120 @@
+{
+  "ecosystem": {
+    "breadcrumb": "Breadcrumb",
+    "map": "Map",
+    "visit": "Visit {{name}}",
+    "newTab": "(opens in a new tab)",
+    "details": "Details",
+    "forTheGrownUps": "For the grown-ups, also from Zaions",
+    "peelOff": "Peel the last sticker off",
+    "stickNext": "Stick the next one on",
+    "factCount": "{{at}} / {{total}}",
+    "carousel": "carousel",
+    "slide": "slide",
+    "moreFromZaions": "More from Zaions",
+    "theTeamMakesOthers": "The team behind LearnQuest makes other things too. These are for the grown-ups.",
+    "previous": "Previous",
+    "next": "Next",
+    "position": "{{at}} of {{total}}",
+    "play": "Play",
+    "pause": "Pause",
+    "seeAll": "See all products from Zaions",
+    "kind": {
+      "web": "Web app",
+      "android": "Android app",
+      "developers": "For developers",
+      "extension": "Browser extension",
+      "computer": "Computer app",
+      "wordpress": "WordPress plugin",
+      "developer": "Developer"
+    },
+    "aboutName": "about {{name}}"
+  },
+  "list": {
+    "crumb": "Products from Zaions",
+    "forTheGrownUps": "For the grown-ups",
+    "title": "Products from Zaions.",
+    "lede": "LearnQuest is one of the things Ahsan Mahmood and the Zaions team have built. Here are the others, with a note on when a parent or a teacher might want one.",
+    "howToShow": "How to show them",
+    "view": {
+      "grid": "Cards",
+      "list": "List",
+      "table": "Table"
+    },
+    "column": {
+      "product": "Product",
+      "what": "What it is",
+      "when": "When you’d want it",
+      "go": "Go"
+    }
+  },
+  "detail": {
+    "alsoFromZaions": "Also from Zaions",
+    "allProducts": "All products from Zaions",
+    "documentTitle": "{{title}} · LearnQuest"
+  },
+  "apps": {
+    "title": "Get LearnQuest.",
+    "lede": "One account, on whatever screen is nearest. These are the places it lives today."
+  },
+  "platforms": {
+    "title": "Get LearnQuest",
+    "all": "All the ways to get it",
+    "allHint": "Compare them on one page",
+    "web": {
+      "name": "Web app",
+      "hint": "Open it in any browser",
+      "about": "Today’s quest, the journal and the free tools, in any browser. There is nothing to install, and you can add it to a phone’s home screen from your account page.",
+      "action": "Open LearnQuest"
+    },
+    "docs": {
+      "name": "Help docs",
+      "hint": "Guides for parents and teachers",
+      "about": "Short guides for parents and teachers: make a child’s profile, start a class, set play time, connect another app.",
+      "action": "Read the docs"
+    },
+    "reading": "You’re reading it"
+  },
+  "about": {
+    "crumb": "About the developer",
+    "title": "Built by Ahsan Mahmood.",
+    "lede": "He made LearnQuest because he wanted children to have a healthy app: one where they play, and each game leaves them with something they didn’t know before.",
+    "visitPortfolio": "Visit Ahsan’s portfolio",
+    "seeZaions": "See zaions.com",
+    "whatHeWants": "What he wants it to be",
+    "aScreenWithNoGoal": "A lot of what children are given on a screen has no goal. It keeps them there, and that is all it does. Ahsan, who signs his work aoneahsan, wanted the opposite: a place with a system behind it, where playing makes a child a little smarter, more patient and more focused.",
+    "aQuestEnds": "That is why a quest here ends. It takes about ten minutes, a lantern lights, and it’s fine to put the tablet down.",
+    "howItIsMade": "How it is made",
+    "oneSetOfCode": "One set of code, in React and TypeScript, draws the web app and the Android app",
+    "recordsLocked": "A family’s records are locked to that family in the database itself",
+    "noMessages": "Children can’t write messages to each other",
+    "noThirdPartyAds": "No third-party ads. Our own other products appear on the grown-ups’ pages only",
+    "theTrailSoFar": "The trail so far",
+    "trail": {
+      "first": {
+        "title": "The first LearnQuest",
+        "body": "The first lines of code were written, with a home page and activities by age."
+      },
+      "drawnAgain": {
+        "title": "Drawn again from the start",
+        "body": "Ahsan reopened the project. Every screen was drawn as a plain page first, before any of it was built."
+      },
+      "android": {
+        "title": "A shell for Android",
+        "body": "The same map was fitted to Android phones, from the same code."
+      },
+      "compared": {
+        "title": "Compared in the open",
+        "body": "Ten other learning apps were set beside LearnQuest, with their prices, sources and the date of each check."
+      },
+      "live": {
+        "title": "The new map went live",
+        "body": "The rebuilt LearnQuest replaced the first one. The same day, grown-ups could add two-step sign-in and connect their own tools."
+      }
+    },
+    "moreFrom": "More from Ahsan and Zaions",
+    "sistersAndBrothers": "LearnQuest has sisters and brothers. See <0>all his projects</0>, or meet the team at <1>zaions.com</1>. He is on <2>GitHub</2> and <3>LinkedIn</3> too.",
+    "seeTheProducts": "See the products",
+    "writeToTheTeam": "Write to the LearnQuest team"
+  }
+}

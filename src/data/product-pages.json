@@ -1,0 +1,452 @@
+{
+  "rentparty": {
+    "title": "Rent Party: a family game night you can pause at bedtime",
+    "intro": "Rent Party is a property-trading game on a screen. One phone goes round the table, bedtime stops play, and the same game is there next weekend.",
+    "sections": [
+      {
+        "heading": "What happens when bedtime comes first?",
+        "body": "You pause. Deeds and money stay exactly where they were, even if the next turn is days away. Nobody has to photograph the board or argue about whose street it was."
+      },
+      {
+        "heading": "Who can play if only two of you are home?",
+        "body": "The empty chairs can go to CPU characters. A cousin in another town can join too, because an online room opens with a code. Around one table, passing a single phone is enough."
+      },
+      {
+        "heading": "Does somebody have to be the banker?",
+        "body": "No. Rent, auctions, building and mortgages are calculated by the game, so a younger player can follow what each choice costs while an older one plans two turns ahead."
+      }
+    ]
+  },
+  "lifewell": {
+    "title": "LifeWell: where the family stories go",
+    "intro": "LifeWell keeps the people in your life and the moments that belong to them. A learning journal shows what a child practised; this is the place for who they were that summer.",
+    "sections": [
+      {
+        "heading": "What would a parent keep here?",
+        "body": "A page for each person who matters, with what they told you and what they like. The joke from the car, the first library card, the name of the bear: small things that no school report asks about."
+      },
+      {
+        "heading": "How do the generations fit together?",
+        "body": "On a family tree that grows as the family does. A child working on a “my family” topic can see where a great-aunt belongs before asking what she was like."
+      },
+      {
+        "heading": "Do we have to use all of it?",
+        "body": "No. The health, mind and life-stage parts appear only if you want them. It works on the web and on Android, and what you put in can be exported again."
+      }
+    ]
+  },
+  "native-update": {
+    "title": "Native Update: for the app-builder in the family",
+    "intro": "Native Update is for people who make apps, not for the children who use them. If the school app or the club app is yours to look after, it sends a repair to the copies already installed.",
+    "sections": [
+      {
+        "heading": "What does it save me?",
+        "body": "The wait between fixing a mistake and people having the fix. A signed update goes to installed copies of the app, so Monday’s broken timetable need not stay broken until a store review ends."
+      },
+      {
+        "heading": "How careful can a release be?",
+        "body": "Send it to a percentage of people, watch, then widen it. If something is wrong, roll it back. That is a habit worth teaching any student who is about to publish a first app."
+      },
+      {
+        "heading": "Will it fit what I built?",
+        "body": "It covers Capacitor, React Native, Flutter and Android projects. Every feature is on the Free plan, so a class project can use the same tools as a company."
+      }
+    ]
+  },
+  "aoneahsan-portfolio": {
+    "title": "Ahsan Mahmood: the developer who built LearnQuest",
+    "intro": "Ahsan Mahmood is a full-stack developer in Lahore, and LearnQuest is one of the products he designed, built and shipped. His own site shows the rest of them.",
+    "sections": [
+      {
+        "heading": "Who hires him?",
+        "body": "People anywhere in the world who need software made: a web app, an Android app or a browser extension. A tutor with an idea and a company with a deadline both start the same way, with a call."
+      },
+      {
+        "heading": "What does he hand over?",
+        "body": "The code repository with its whole history, and a README that lets a second developer carry on. Bugs reported in the first thirty days are repaired at no charge."
+      },
+      {
+        "heading": "How long has he been doing this?",
+        "body": "He has been shipping production software since January 2018. LearnQuest’s own timeline is on our page about the developer, dates included."
+      }
+    ]
+  },
+  "labflow": {
+    "title": "LabFlow: what a lab does with a sample",
+    "intro": "LabFlow is software that a diagnostic laboratory runs on. Children ask where the tube goes, and this is a fair part of the answer.",
+    "sections": [
+      {
+        "heading": "So where does the tube go?",
+        "body": "From the order, to the bench, to a result. The lab’s own system follows it all the way, which is how a sample taken in the morning is still the same patient’s sample in the afternoon."
+      },
+      {
+        "heading": "Who checks the answer?",
+        "body": "A second person has to approve a result before it leaves the lab. If a value is critical, the software asks for a recorded escalation first. Checking your work, it turns out, is a grown-up’s job as well."
+      },
+      {
+        "heading": "What if a mistake is found later?",
+        "body": "The correction becomes a new version, and the first one is kept. A report shared with a family opens as a single frozen page, runs out after a set time and can be withdrawn."
+      }
+    ]
+  },
+  "video-controls-plus": {
+    "title": "Video Controls Plus: for lesson videos that go too fast",
+    "intro": "Video Controls Plus adds proper controls to the videos on a web page. It earns its place the first time a science film explains something once, quickly, and moves on.",
+    "sections": [
+      {
+        "heading": "My child says it’s too fast. What now?",
+        "body": "Bring the speed down until the words can be followed, or pick two points and let that passage repeat. Hearing one step of long division four times is often all that was missing."
+      },
+      {
+        "heading": "What if the sound is poor?",
+        "body": "Quiet audio can be raised as high as 400 per cent. That helps with an old classroom recording, and with the one speaker who stood too far from the microphone."
+      },
+      {
+        "heading": "Can we take notes?",
+        "body": "Yes, and each note remembers the moment in the video it was written at. Revising for a test becomes a matter of opening the note and landing on the right second."
+      }
+    ]
+  },
+  "ztools": {
+    "title": "ZTools: the drawer of small tools behind homework",
+    "intro": "ZTools gathers more than five hundred small tools on one site. LearnQuest’s own free tools teach a child something; these get a grown-up’s chore finished.",
+    "sections": [
+      {
+        "heading": "When would a parent open it?",
+        "body": "At nine in the evening, when the project has to be handed in as a different kind of file. Converters, formatters, encoders and generators are all there, one job to a page."
+      },
+      {
+        "heading": "Is there anything for the classroom?",
+        "body": "The random picker is a fair one. Paste the class list, and it draws one name or several, right in the browser. Nobody can say you chose their friend."
+      },
+      {
+        "heading": "Where does our file go?",
+        "body": "Many tools do all of the work inside your browser. Others need a server, and those say so on the page. You know before you add anything."
+      }
+    ]
+  },
+  "windowsweep": {
+    "title": "windowsweep: room on the family PC",
+    "intro": "windowsweep frees disk space on a Windows computer. On a machine the whole household shares, what matters most is what it refuses to touch.",
+    "sections": [
+      {
+        "heading": "Could it delete the children’s photos?",
+        "body": "It won’t choose any of your own large or old files for you. Documents, saved passwords and browser profiles are refused outright. You would have to pick a personal file yourself, row by row."
+      },
+      {
+        "heading": "Then what does it remove?",
+        "body": "Leftovers: caches from browsers, apps and builds, and what Windows updates leave behind. It names each path first, so you can read the list as you would read a packing list."
+      },
+      {
+        "heading": "Can I just look?",
+        "body": "Please do. The dry run removes nothing at all. Start it from a terminal with npx, or use the desktop app if a black window makes you nervous."
+      }
+    ]
+  },
+  "achat": {
+    "title": "AchatAI: a class group without the phone list",
+    "intro": "AchatAI is a messaging app for people you choose. It is for the grown-ups. In LearnQuest, children send stamps and cheers and never messages.",
+    "sections": [
+      {
+        "heading": "How do other parents find me?",
+        "body": "By your username, an invite link or a QR code. Pin the code to the noticeboard on parents’ evening, and nobody has to write a number on a sheet that gets passed around."
+      },
+      {
+        "heading": "Do we need separate groups?",
+        "body": "Chats, groups and communities share the one app. A carpool of four and a year group of ninety can both live there, and neither has to hear the other."
+      },
+      {
+        "heading": "And if someone won’t sign up?",
+        "body": "Open an anonymous room. It needs no account, which suits a one-off plan like who brings the cake. Messages wait for anybody who is offline."
+      }
+    ]
+  },
+  "clearhire": {
+    "title": "ClearHire: for a parent going back to work",
+    "intro": "ClearHire helps with the paperwork of finding a job. After some years at home, the hardest line to write is often the last one before the gap.",
+    "sections": [
+      {
+        "heading": "How do I show that the old job was real?",
+        "body": "Ask the company. A past employer can confirm the company, the title and the dates, and their answer appears next to that line. It does the talking about the years before the school run."
+      },
+      {
+        "heading": "What if I don’t know where to begin?",
+        "body": "Start with one of the free career tools. The salary calculator tells you what to ask for, and the resume builder turns your answers into proper PDF and DOCX files."
+      },
+      {
+        "heading": "Will my present school or boss see it?",
+        "body": "Not until you publish. Your profile and your resume link stay private until then, and the application tracker is only ever for you."
+      }
+    ]
+  },
+  "netcage": {
+    "title": "NetCage: a quiet hour for one app",
+    "intro": "NetCage stops a chosen Android app from reaching the internet while everything else stays online. That is a smaller and kinder step than taking the phone away.",
+    "sections": [
+      {
+        "heading": "What does homework hour look like?",
+        "body": "A profile with days and times. From five to six on school days the video app can’t connect, the dictionary still can, and at six it all goes back without anyone having to ask."
+      },
+      {
+        "heading": "Does it work away from home?",
+        "body": "A rule can cover Wi-Fi, mobile data or both. Pick both if the phone travels to a grandparent’s house."
+      },
+      {
+        "heading": "Does it read what my child is doing?",
+        "body": "No. It sees an address and a port, never what is inside. It isn’t an ad blocker or a monitor either, so talk about the rule before you set it."
+      }
+    ]
+  },
+  "habitforge": {
+    "title": "HabitForge: a daily thing of your own",
+    "intro": "HabitForge draws a habit as a rope. Children notice what grown-ups repeat, so it helps to have something of your own to keep up beside theirs.",
+    "sections": [
+      {
+        "heading": "Why a rope?",
+        "body": "Because it shows the whole story. It gets thicker each day you check in and frays at the place you stopped, and the part you already made still holds."
+      },
+      {
+        "heading": "What if I miss a day?",
+        "body": "Then you missed a day. You don’t return to zero. A missed Tuesday shouldn’t cost anybody their Monday."
+      },
+      {
+        "heading": "Can we do it together?",
+        "body": "Friends can join you in a challenge, which works for two parents and one unread novel. There is a leaderboard, and you may leave it whenever you like."
+      }
+    ]
+  },
+  "empora": {
+    "title": "Empora: for the parent with a small shop",
+    "intro": "Empora is a WordPress plugin for shops built with WooCommerce. If you sell handmade toys or run the online school shop in the evenings, it replaces a shelf of separate add-ons.",
+    "sections": [
+      {
+        "heading": "What can I leave switched off?",
+        "body": "Everything you don’t need. The plugin holds many modules, and a shop turns on its own few. A page with twelve hats and one size chart has no use for the rest."
+      },
+      {
+        "heading": "What’s in it for a very small shop?",
+        "body": "Filters, wishlists and product comparison are free modules, and the free ones work without a licence. A grandparent can keep a birthday wishlist without phoning you about it."
+      },
+      {
+        "heading": "Where do I manage it?",
+        "body": "Licences and connected stores sit in a web dashboard. The shop itself stays in WordPress, where you left it."
+      }
+    ]
+  },
+  "trizlink": {
+    "title": "Trizlink: a link that fits on a school letter",
+    "intro": "Trizlink makes short links whose last words you choose. Anyone who has copied a long web address from a paper note into a phone will see the point.",
+    "sections": [
+      {
+        "heading": "Why would a teacher want one?",
+        "body": "Because class pages move. Change where the link leads and the printed address still works, so September’s letter on the fridge is right in May."
+      },
+      {
+        "heading": "What about grandparents with a phone?",
+        "body": "Each link has its own QR code. Print it beside the words, and they can point the camera instead of typing."
+      },
+      {
+        "heading": "Can I put several links together?",
+        "body": "A bio page holds them in one place: the reading list, the trip form, the class’s LearnQuest join page. It’s free on the web and on Android."
+      }
+    ]
+  },
+  "callvault": {
+    "title": "CallVault: hear that phone call again",
+    "intro": "CallVault records your own calls on an Android phone. It helps on the days when the dates for the trip, the dentist and the parents’ evening all arrive by telephone.",
+    "sections": [
+      {
+        "heading": "Can I find one call among many?",
+        "body": "Yes. Search the library, open the call and add a note such as “trip money, Friday”. A recording can be exported if someone else needs to hear it."
+      },
+      {
+        "heading": "Who else has the recordings?",
+        "body": "They stay on your phone by default. Private cloud backup exists, and it is off until you switch it on."
+      },
+      {
+        "heading": "Is it always allowed?",
+        "body": "That depends on where you live. Many places ask you to tell the other person, so say so at the start of the call. It also depends on the audio source your phone makes available."
+      }
+    ]
+  },
+  "pregnancypal": {
+    "title": "PregnancyPal: when the family is about to grow",
+    "intro": "PregnancyPal keeps one record before, during and after a pregnancy. It is for the grown-up who is expecting, on days when there is a lot to remember.",
+    "sections": [
+      {
+        "heading": "What goes in it?",
+        "body": "Visits, medication, kicks and, later, feeds, kept together. Blood pressure and symptoms have a place too, so a busy week with an older child doesn’t swallow the details."
+      },
+      {
+        "heading": "Can my partner follow along?",
+        "body": "They see what you choose to share. The appointment dates can be shared while your own notes stay yours."
+      },
+      {
+        "heading": "Does it give medical advice?",
+        "body": "It suggests; your doctor advises. There’s a page for the questions you mean to ask, which is useful when they arrive at two in the morning."
+      }
+    ]
+  },
+  "tilawah": {
+    "title": "Tilawah: recitation lessons around the school week",
+    "intro": "Tilawah teaches Quran recitation through recorded lessons and live sessions. For a family that already keeps an hour for it, the lessons can fit around the school day.",
+    "sections": [
+      {
+        "heading": "How does a younger child take part?",
+        "body": "A parent manages the profile. You see to the account and the bookings, and the learner gets on with the lesson."
+      },
+      {
+        "heading": "Is it all videos?",
+        "body": "No. Recorded courses cover Tajweed and Tafseer and keep your place. For the part that needs an ear, a teacher listens to you recite, one to one."
+      },
+      {
+        "heading": "We live far from the teacher. Does that matter?",
+        "body": "Session times appear in your own timezone, so four o’clock after school means your four o’clock."
+      }
+    ]
+  },
+  "macleanup": {
+    "title": "macleanup: a cleanup you can read first",
+    "intro": "macleanup tidies a Mac in twenty-eight numbered sections. Think of it as a book with short chapters: read one, decide, move on.",
+    "sections": [
+      {
+        "heading": "What if I’m not technical?",
+        "body": "Read before you run. Each section can tell you what it would remove, and a dry run deletes no files, so looking costs nothing but a few minutes."
+      },
+      {
+        "heading": "Will it ask me first?",
+        "body": "Sections that delete something ask by default. Some move files to the Trash and others remove them for good, which is worth knowing before the holiday photos are involved."
+      },
+      {
+        "heading": "Is there a catch in the free one?",
+        "body": "The command line has an MIT licence and no limits. An older student learning the terminal could read how it works as well as use it."
+      }
+    ]
+  },
+  "linux-cleanup": {
+    "title": "linux-cleanup: for the old homework laptop",
+    "intro": "linux-cleanup clears cached files from a Linux computer. Plenty of old laptops end up running Linux on a child’s desk, and their disks are rarely large.",
+    "sections": [
+      {
+        "heading": "How do I know what will go?",
+        "body": "It lists the cache paths it is able to remove and tells you its limits. A scan never deletes, and neither does a dry run."
+      },
+      {
+        "heading": "How do I know what went?",
+        "body": "After a real run, the desktop app gives you a receipt. Keep it, or show a curious child what a computer throws away."
+      },
+      {
+        "heading": "Does it send anything home?",
+        "body": "Your file paths never leave the machine. Choose an AppImage, a .deb, or the command line through npx."
+      }
+    ]
+  },
+  "waylock": {
+    "title": "Waylock: Saturday’s stops, in order",
+    "intro": "Waylock plans a route with several stops on Android. It is still in internal testing, so there is nothing to install today, and we would rather say that first.",
+    "sections": [
+      {
+        "heading": "What is it for?",
+        "body": "A day with more than one place in it. It puts the stops in order and then opens the finished route in Google Maps, which does the driving directions."
+      },
+      {
+        "heading": "What if one stop has a fixed time?",
+        "body": "The party starts at two whatever the map says. Holding one stop in place while the others move round it is planned, and it isn’t in the app yet."
+      },
+      {
+        "heading": "What can I use now?",
+        "body": "The guides on its website are open to read. They explain how to plan a day with many stops, with or without the app."
+      }
+    ]
+  },
+  "capacitor-auth-manager": {
+    "title": "Capacitor Auth Manager: a first app with a sign-in button",
+    "intro": "Capacitor Auth Manager is a package for developers. It belongs on the desk of a student, or a teacher, whose first app has reached the screen that says “Sign in”.",
+    "sections": [
+      {
+        "heading": "What does it do?",
+        "body": "It gives a Capacitor app one call for signing in with Google. The same call works on the web, on Android and on iOS, so the lesson is about your app and not about three sets of instructions."
+      },
+      {
+        "heading": "Do I need Firebase as well?",
+        "body": "No. It isn’t a dependency. That is one account fewer to set up before a club meeting ends."
+      },
+      {
+        "heading": "Which other sign-ins does it offer?",
+        "body": "In version 4, only Google is switched on. Good to know before you draw four buttons."
+      }
+    ]
+  },
+  "eatthis": {
+    "title": "Eat This: ideas for the lunchbox",
+    "intro": "Eat This lets you look for food by nutrient, by feeling or by the time of day. It suits a parent standing in front of an open fridge at seven in the morning.",
+    "sections": [
+      {
+        "heading": "How do I use it for a lunchbox?",
+        "body": "Start from the nutrient and see what a serving of each food gives. Then pick the one that will really be eaten, which only you can know."
+      },
+      {
+        "heading": "Is it expensive food?",
+        "body": "It points out a cheap pick. A good lunch and a small budget are allowed to be friends."
+      },
+      {
+        "heading": "Can it tell me if my child is ill?",
+        "body": "No, and it doesn’t try. It says when a question belongs with a doctor. For anything about a child’s health, start there."
+      }
+    ]
+  },
+  "slackvault": {
+    "title": "SlackVault: keep the committee’s history",
+    "intro": "SlackVault copies a team’s Slack messages into a Firebase project that the team owns. Parent committees change every year, and what they agreed shouldn’t leave with them.",
+    "sections": [
+      {
+        "heading": "What does it copy?",
+        "body": "The messages, threads and reactions your Slack plan still returns. It runs every fifteen minutes while the browser is open and catches up on whatever it missed."
+      },
+      {
+        "heading": "Could it post something by accident?",
+        "body": "No. Every permission it asks for is read-only. Posting, editing and deleting are simply not things it can do."
+      },
+      {
+        "heading": "How does next year’s committee read it?",
+        "body": "Export a channel, or everything, as HTML to open in a browser, or as JSON, CSV or Markdown. There is one plan and it costs nothing."
+      }
+    ]
+  },
+  "smsapp": {
+    "title": "SMS App: tell every family at once",
+    "intro": "SMS App sends one text to many ordinary Pakistani mobile numbers from your own Android phone. A tuition centre with no office can still reach every home.",
+    "sections": [
+      {
+        "heading": "How does a tutor use it?",
+        "body": "Choose the families from your contacts, load a CSV file or type the numbers. Write the text once. Nothing is sent until you release it, so there is time to read the date again."
+      },
+      {
+        "heading": "What if I spot a mistake halfway?",
+        "body": "Pause or cancel. The phone leaves gaps between messages, which gives you a moment to notice, and you can carry on from where you stopped."
+      },
+      {
+        "heading": "Do I have to do it on the phone?",
+        "body": "The sending happens there. A web dashboard sits beside the Android app for the days when a keyboard is easier."
+      }
+    ]
+  },
+  "strata-storage": {
+    "title": "Strata Storage: so your game remembers the score",
+    "intro": "Strata Storage is a package for developers that saves data behind one interface. LearnQuest uses it to remember a family’s settings on the device.",
+    "sections": [
+      {
+        "heading": "What problem does it solve?",
+        "body": "A first game often forgets everything when the page closes. Browsers offer several places to save things and phones offer others. Here they share one set of commands."
+      },
+      {
+        "heading": "Where can it save?",
+        "body": "In localStorage, IndexedDB or cookies on the web, and in native storage on iOS and Android. It brings no other packages with it, so there is less to explain in class."
+      },
+      {
+        "heading": "What about private things?",
+        "body": "On a phone, secure values go to the iOS Keychain or are locked with an Android Keystore key. A password still doesn’t belong in a school project."
+      }
+    ]
+  }
+}

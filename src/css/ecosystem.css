@@ -1,0 +1,270 @@
+/* Our other products, the ways to get LearnQuest, and the page about its developer. */
+.lq-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.lq-page {
+  padding-block: 3rem 4rem;
+}
+.lq-page.lq-page--words {
+  max-width: 48rem;
+}
+.lq-page h2 {
+  margin-top: 2rem;
+}
+.lq-lede {
+  max-width: 42rem;
+  font-size: 1.15rem;
+}
+.lq-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  align-items: center;
+}
+.lq-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+  margin: 0 0 2rem;
+  padding: 0;
+  list-style: none;
+}
+.lq-grid--two {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+}
+.lq-grid > li:not(.lq-card) {
+  display: grid;
+}
+.lq-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  height: 100%;
+  padding: 1.1rem;
+  border: 1.5px solid var(--ifm-color-emphasis-300);
+  border-radius: 8px;
+  background: var(--ifm-background-surface-color);
+  color: var(--ifm-font-color-base);
+}
+.lq-card__top {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.lq-page .lq-card__name,
+.lq-card__name {
+  margin: 0;
+  color: inherit;
+  font-size: 1.25rem;
+}
+.lq-card__kind {
+  margin: 0.1rem 0 0;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.9rem;
+}
+.lq-card__line {
+  flex: 1;
+  margin: 0;
+}
+.lq-card__go {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.25rem;
+  padding-top: 0.4rem;
+  border-top: 1.5px dashed var(--ifm-color-emphasis-300);
+}
+.lq-card__go a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+}
+.lq-mark {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 6px;
+  background: #fff;
+  border: 1px solid var(--ifm-color-emphasis-300);
+}
+.lq-here {
+  margin: 0;
+  font-weight: 600;
+}
+.lq-views {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+.lq-views button {
+  min-height: 2.75rem;
+  padding: 0 1.1rem;
+  border: 1.5px solid var(--ifm-color-primary);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--ifm-color-primary);
+  font: 600 1rem var(--ifm-font-family-base);
+  cursor: pointer;
+}
+.lq-views button[aria-pressed='true'] {
+  background: var(--ifm-color-primary);
+  color: #fff;
+}
+[data-theme='dark'] .lq-views button[aria-pressed='true'] {
+  color: #0b282a;
+}
+.lq-list {
+  margin: 0 0 2rem;
+  padding: 0;
+  list-style: none;
+}
+.lq-list li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.5rem 1rem;
+  padding-block: 1rem;
+  border-bottom: 1px solid var(--ifm-color-emphasis-300);
+}
+.lq-list h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+.lq-list p {
+  margin: 0;
+}
+.lq-list .lq-card__go {
+  grid-column: 2;
+  border: 0;
+  padding: 0;
+}
+.lq-table {
+  position: relative;
+  overflow-x: auto;
+  margin-bottom: 2rem;
+}
+.lq-table table {
+  display: table;
+  width: 100%;
+  min-width: 46rem;
+  margin: 0;
+}
+.lq-table th {
+  text-align: start;
+}
+.lq-table .lq-card__go {
+  border: 0;
+  padding: 0;
+}
+.lq-trail {
+  margin: 0 0 2rem;
+  padding-inline-start: 1.5rem;
+  border-inline-start: 2px dashed var(--ifm-color-primary);
+  list-style: none;
+}
+.lq-trail li {
+  margin-bottom: 1.5rem;
+}
+.lq-trail time {
+  color: var(--ifm-color-emphasis-700);
+}
+.lq-trail h3,
+.lq-trail p {
+  margin: 0;
+}
+
+.lq-postcards {
+  padding-block: 3rem;
+  background: #0b282a;
+  color: #eafafa;
+}
+[data-theme='dark'] .lq-postcards {
+  background: #d9efee;
+  color: #0b282a;
+}
+.lq-postcards__head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: end;
+  justify-content: space-between;
+}
+.lq-postcards__head h2,
+.lq-postcards__head p {
+  margin: 0;
+}
+.lq-postcards__tools {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.lq-postcards__tools span {
+  min-width: 4.5rem;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.lq-postcards__tools button {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  color: #0b282a;
+  cursor: pointer;
+}
+.lq-postcards button:focus-visible,
+.lq-postcards a:focus-visible,
+.lq-postcards__track:focus-visible {
+  outline: 3px solid #f4c44a;
+  outline-offset: 2px;
+}
+.lq-postcards svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.lq-back,
+[dir='rtl'] .lq-on {
+  transform: scaleX(-1);
+}
+[dir='rtl'] .lq-back {
+  transform: none;
+}
+.lq-postcards__track {
+  position: relative;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 100%;
+  gap: 1rem;
+  margin-block: 1.5rem;
+  overflow-x: auto;
+  scroll-snap-type: inline mandatory;
+  scrollbar-width: none;
+}
+.lq-postcards__track > * {
+  min-width: 0;
+  scroll-snap-align: start;
+}
+@media (min-width: 40rem) {
+  .lq-postcards__track {
+    grid-auto-columns: calc((100% - 1rem) / 2);
+  }
+}
+@media (min-width: 64rem) {
+  .lq-postcards__track {
+    grid-auto-columns: calc((100% - 2rem) / 3);
+  }
+}

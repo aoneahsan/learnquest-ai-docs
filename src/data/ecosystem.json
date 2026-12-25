@@ -1,0 +1,272 @@
+{
+  "sourceCommit": "1463147e",
+  "vendored": "2026-12-24",
+  "products": [
+    {
+      "id": "rentparty",
+      "name": "Rent Party",
+      "url": "https://rentparty.aoneahsan.com",
+      "mainOrder": 1,
+      "category": "web-app",
+      "platforms": [
+        "playStore"
+      ],
+      "card": "A board-game evening where the sums belong to the game and the box never has to be packed away."
+    },
+    {
+      "id": "lifewell",
+      "name": "LifeWell",
+      "url": "https://lifewell.aoneahsan.com",
+      "mainOrder": 2,
+      "category": "web-app",
+      "platforms": [
+        "playStore"
+      ],
+      "card": "Keep the things your child said this year next to the grandparents who heard them."
+    },
+    {
+      "id": "native-update",
+      "name": "Native Update",
+      "url": "https://nativeupdate.aoneahsan.com",
+      "mainOrder": 3,
+      "category": "saas-package",
+      "platforms": [
+        "npm",
+        "npmReactNative",
+        "pubDev"
+      ],
+      "card": "For the grown-up who builds apps: get a fix to every phone without waiting on a store."
+    },
+    {
+      "id": "aoneahsan-portfolio",
+      "name": "Ahsan Mahmood",
+      "url": "https://aoneahsan.com",
+      "kind": "developer",
+      "visitName": "aoneahsan.com",
+      "mainOrder": 4,
+      "category": "web-app",
+      "platforms": [
+        "playStore"
+      ],
+      "card": "Ahsan Mahmood built LearnQuest. If your school or idea needs an app, this is where to ask him."
+    },
+    {
+      "id": "labflow",
+      "name": "LabFlow",
+      "url": "https://labflow.aoneahsan.com",
+      "mainOrder": 5,
+      "category": "web-app",
+      "platforms": [
+        "playStore"
+      ],
+      "card": "What happens to the little tube after a check-up? In a lab that runs LabFlow, every step is written down."
+    },
+    {
+      "id": "video-controls-plus",
+      "name": "Video Controls Plus",
+      "url": "https://vcpeai.aoneahsan.com",
+      "mainOrder": 6,
+      "category": "browser-extension",
+      "platforms": [
+        "chromeWebStore"
+      ],
+      "card": "Slow a lesson video down, loop the hard ten seconds, and turn up a quiet teacher."
+    },
+    {
+      "id": "ztools",
+      "name": "ZTools",
+      "url": "https://ztools.zaions.com",
+      "mainOrder": 7,
+      "category": "web-app",
+      "platforms": [
+        "chromeWebStore",
+        "playStore"
+      ],
+      "card": "The odd jobs behind homework: convert the file, count the words, pick a name out of the hat."
+    },
+    {
+      "id": "windowsweep",
+      "name": "windowsweep",
+      "url": "https://windowsweep.aoneahsan.com",
+      "mainOrder": 8,
+      "category": "desktop-app-cli",
+      "platforms": [],
+      "card": "For the family PC with no room left for the school project."
+    },
+    {
+      "id": "achat",
+      "name": "AchatAI",
+      "url": "https://achat.aoneahsan.com",
+      "mainOrder": 9,
+      "category": "web-app",
+      "platforms": [
+        "playStore"
+      ],
+      "card": "For the grown-ups of a class group who would rather not put a phone number on a list."
+    },
+    {
+      "id": "clearhire",
+      "name": "ClearHire",
+      "url": "https://clearhire.aoneahsan.com",
+      "mainOrder": 10,
+      "category": "web-app",
+      "platforms": [
+        "playStore"
+      ],
+      "card": "Going back to work after the early years? Write the resume, and let an old employer back it up."
+    },
+    {
+      "id": "netcage",
+      "name": "NetCage",
+      "url": "https://netcage.aoneahsan.com",
+      "mainOrder": 11,
+      "category": "mobile-app",
+      "platforms": [],
+      "card": "Homework hour: the video app goes offline, and the dictionary doesn’t."
+    },
+    {
+      "id": "habitforge",
+      "name": "HabitForge",
+      "url": "https://habitforge.aoneahsan.com",
+      "mainOrder": 12,
+      "category": "web-app",
+      "platforms": [
+        "playStore"
+      ],
+      "card": "Your child has a daily quest. This is for yours: ten minutes of reading, a walk, the piano."
+    },
+    {
+      "id": "empora",
+      "name": "Empora",
+      "url": "https://empora.aoneahsan.com",
+      "mainOrder": 13,
+      "category": "wordpress-plugin-saas",
+      "platforms": [],
+      "card": "For the parent who runs a small shop: one plugin, and only the parts you switch on."
+    },
+    {
+      "id": "trizlink",
+      "name": "Trizlink",
+      "url": "https://trizlink.com",
+      "mainOrder": 14,
+      "category": "web-app",
+      "platforms": [
+        "playStore"
+      ],
+      "card": "One short address for the class page that a grown-up can type from a paper letter."
+    },
+    {
+      "id": "callvault",
+      "name": "CallVault",
+      "url": "https://callvault.aoneahsan.com",
+      "mainOrder": 15,
+      "category": "mobile-app",
+      "platforms": [],
+      "card": "The school office called while you were driving. Listen again to what they said."
+    },
+    {
+      "id": "pregnancypal",
+      "name": "PregnancyPal",
+      "url": "https://pregnancypal.aoneahsan.com",
+      "mainOrder": 16,
+      "category": "web-app",
+      "platforms": [
+        "playStore"
+      ],
+      "card": "For the months when your child asks how big the baby is this week."
+    },
+    {
+      "id": "tilawah",
+      "name": "Tilawah",
+      "url": "https://tilawah.aoneahsan.com",
+      "mainOrder": 17,
+      "category": "web-app",
+      "platforms": [],
+      "card": "Recitation lessons that fit around school, with a parent looking after a younger learner’s profile."
+    },
+    {
+      "id": "macleanup",
+      "name": "macleanup",
+      "url": "https://macleanup.aoneahsan.com",
+      "mainOrder": 18,
+      "category": "desktop-app-cli",
+      "platforms": [
+        "github",
+        "npm"
+      ],
+      "card": "The family Mac says its disk is full. Read what each cleanup would do before you say yes."
+    },
+    {
+      "id": "linux-cleanup",
+      "name": "linux-cleanup",
+      "url": "https://linux-cleanup.aoneahsan.com",
+      "mainOrder": 19,
+      "category": "desktop-app-cli",
+      "platforms": [
+        "desktop",
+        "github",
+        "npm",
+        "web"
+      ],
+      "card": "For the old laptop that became the homework machine: clear its caches and see a receipt."
+    },
+    {
+      "id": "waylock",
+      "name": "Waylock",
+      "url": "https://waylock.aoneahsan.com",
+      "mainOrder": 20,
+      "category": "mobile-app",
+      "platforms": [],
+      "card": "Swimming, the party, the library, home. Put a Saturday’s stops in a sensible order."
+    },
+    {
+      "id": "capacitor-auth-manager",
+      "name": "Capacitor Auth Manager",
+      "url": "https://www.npmjs.com/package/capacitor-auth-manager",
+      "category": "package",
+      "platforms": [
+        "npm"
+      ],
+      "card": "For an older student whose first app has reached the “Sign in” screen."
+    },
+    {
+      "id": "eatthis",
+      "name": "Eat This",
+      "url": "https://eatthis.aoneahsan.com",
+      "category": "mobile-app",
+      "platforms": [
+        "playStore"
+      ],
+      "card": "What gives a child more iron at lunch? Look it up by nutrient and see what one serving holds."
+    },
+    {
+      "id": "slackvault",
+      "name": "SlackVault",
+      "url": "https://slackvault.aoneahsan.com",
+      "kind": "browser-extension",
+      "category": "other",
+      "platforms": [],
+      "card": "For the club or school team on Slack: keep a copy of what was decided, in a place you own."
+    },
+    {
+      "id": "smsapp",
+      "name": "SMS App",
+      "url": "https://smsapp.aoneahsan.com",
+      "category": "mobile-app",
+      "platforms": [
+        "playStore"
+      ],
+      "card": "For a tutor in Pakistan: tell thirty families that class has moved, from your own phone."
+    },
+    {
+      "id": "strata-storage",
+      "name": "Strata Storage",
+      "url": "https://stratastorage.aoneahsan.com",
+      "category": "package",
+      "platforms": [
+        "npm"
+      ],
+      "card": "For a young coder whose game forgets the high score: one way to save things, wherever it runs."
+    }
+  ]
+}

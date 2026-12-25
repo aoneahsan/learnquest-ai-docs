@@ -48,14 +48,14 @@ function HomepageHeader(): ReactNode {
         <h1 className={styles.heroTitle}>{siteConfig.title}</h1>
         <p className={styles.heroTagline}>{siteConfig.tagline}</p>
         <div className={styles.buttons}>
-          <Link className="button button--primary button--lg" to="/getting-started/quick-start">
+          <a className="button button--primary button--lg" href={`${APP_URL}/home`} target="_blank" rel="noopener">
+            Open LearnQuest
+          </a>
+          <Link className="button button--secondary button--lg" to="/getting-started/quick-start">
             Try a first stop
           </Link>
-          <Link className="button button--secondary button--lg" to="/intro">
-            Read the Docs
-          </Link>
-          <Link className="button button--outline button--lg" href={APP_URL}>
-            Open the App
+          <Link className="button button--outline button--primary button--lg" to="/intro">
+            Read the docs
           </Link>
         </div>
       </div>
@@ -88,7 +88,7 @@ function AuthorStrip(): ReactNode {
       <div className="container">
         <p>
           Developed with love by the Zaions team ·{' '}
-          <Link href="https://aoneahsan.com">Meet the developer</Link> ·{' '}
+          <Link to="/about-developer/">About the developer</Link> ·{' '}
           <Link href="https://linkedin.com/in/aoneahsan">LinkedIn</Link> ·{' '}
           <Link href="https://github.com/aoneahsan">GitHub</Link> ·{' '}
           <Link href="https://www.npmjs.com/~aoneahsan">npm</Link>

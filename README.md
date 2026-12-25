@@ -3,9 +3,12 @@
 The public guide to **[LearnQuest](https://learnqai.aoneahsan.com)**: short daily learning quests for children aged 1 to
 15, with a journal for the parents and teachers beside them. Built with [Docusaurus](https://docusaurus.io/).
 
-- **Read the docs:** https://learnqai-docs.aoneahsan.com
-- **Open the app:** https://learnqai.aoneahsan.com
-- **Made by:** [Ahsan Mahmood](https://aoneahsan.com)
+## 📦 Available on
+
+| Where | Link |
+|---|---|
+| Web app | [learnqai.aoneahsan.com](https://learnqai.aoneahsan.com) · [All apps](https://learnqai.aoneahsan.com/apps) |
+| Docs | [learnqai-docs.aoneahsan.com](https://learnqai-docs.aoneahsan.com) |
 
 ## Work on it
 
@@ -34,6 +37,14 @@ static/               robots.txt, llms.txt, CNAME, brand images
 docusaurus.config.ts  site settings, navigation, structured data
 sidebars.ts           page order
 ```
+
+## 🌐 More from Zaions
+
+The team behind LearnQuest makes other apps, extensions and developer tools:
+[see them all](https://learnqai.aoneahsan.com/ecosystem).
+
+LearnQuest is developed with love by the Zaions team.
+[About the developer](https://learnqai.aoneahsan.com/about-developer).
 
 ## Licence
 

@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { themes as prismThemes } from 'prism-react-renderer';
-import type { Config, LoadContext } from '@docusaurus/types';
+import type { Config, LoadContext, PluginContentLoadedActions } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
 // ---------------------------------------------------------------------------
@@ -114,6 +114,27 @@ const config: Config = {
   },
   themes: ['@docusaurus/theme-mermaid'],
   plugins: [
+    function productPages(context: LoadContext) {
+      const read = (file: string) => JSON.parse(readFileSync(join(context.siteDir, 'src/data', file), 'utf8'));
+      return {
+        name: 'product-pages',
+        async contentLoaded({ actions }: { actions: PluginContentLoadedActions }) {
+          const words = read('product-pages.json');
+          for (const product of read('ecosystem.json').products as { id: string }[]) {
+            if (product.id === 'learnquest') continue;
+            await actions.createData(`${product.id}.json`, JSON.stringify({ product, words: words[product.id] }));
+            actions.addRoute({
+              path: `/ecosystem/${product.id}/`,
+              component: '@site/src/components/ecosystem/ProductPage.tsx',
+              // The alias, not createData's answer: that is a path on this machine, and it would ship.
+              modules: { page: `@generated/product-pages/default/${product.id}.json` },
+              exact: true,
+              metadata: { sourceFilePath: 'src/data/product-pages.json' },
+            });
+          }
+        },
+      };
+    },
     function noLocalPaths(context: LoadContext) {
       return {
         name: 'no-local-paths',
@@ -157,7 +178,7 @@ const config: Config = {
           breadcrumbs: true,
         },
         blog: false,
-        theme: { customCss: './src/css/custom.css' },
+        theme: { customCss: ['./src/css/custom.css', './src/css/ecosystem.css'] },
         sitemap: { changefreq: 'weekly', priority: 0.7, lastmod: 'date' },
       } satisfies Preset.Options,
     ],
@@ -200,8 +221,16 @@ const config: Config = {
       items: [
         { type: 'docSidebar', sidebarId: 'mainSidebar', position: 'left', label: 'Docs' },
         { to: '/getting-started/quick-start', label: 'Quick Start', position: 'left' },
-        { to: '/about-the-author', label: 'Our team', position: 'right' },
-        { href: APP_URL, label: 'Open the App', position: 'right' },
+        {
+          type: 'dropdown',
+          label: 'Get LearnQuest',
+          position: 'right',
+          items: [
+            { href: `${APP_URL}/home`, label: 'Web app: open it in any browser', rel: 'noopener' },
+            { to: '/', label: 'Help docs: you’re reading them', activeBaseRegex: '^$' },
+            { to: '/apps', label: 'All the ways to get it' },
+          ],
+        },
         { href: 'https://github.com/aoneahsan/learnquest-ai-docs', label: 'GitHub', position: 'right' },
       ],
     },
@@ -219,24 +248,27 @@ const config: Config = {
           ],
         },
         {
-          title: 'Product',
+          title: 'Get LearnQuest',
           items: [
-            { label: 'Open the App', href: APP_URL },
+            { label: 'Web app', href: `${APP_URL}/home`, rel: 'noopener' },
+            { label: 'All the ways to get it', to: '/apps' },
+            { label: 'White-label', to: '/white-label' },
             { label: 'Learning Tools', to: '/features/learning-tools' },
             { label: 'For Parents', to: '/features/parents' },
           ],
         },
         {
-          title: 'Built by Ahsan Mahmood',
+          title: 'Made by Zaions',
           items: [
-            { label: 'aoneahsan.com', href: 'https://aoneahsan.com' },
-            { label: 'LinkedIn', href: 'https://linkedin.com/in/aoneahsan' },
-            { label: 'GitHub', href: 'https://github.com/aoneahsan' },
-            { label: 'npm packages', href: 'https://www.npmjs.com/~aoneahsan' },
+            { label: 'About the developer', to: '/about-developer' },
+            { label: 'Our team', to: '/about-the-author' },
+            { label: 'Products from Zaions', to: '/ecosystem' },
+            { label: 'aoneahsan.com', href: 'https://aoneahsan.com', rel: 'noopener' },
+            { label: 'zaions.com', href: 'https://zaions.com', rel: 'noopener' },
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Ahsan Mahmood. Developed with love by the Zaions team.`,
+      copyright: `© ${new Date().getFullYear()} LearnQuest. LearnQuest — developed with love by the Zaions team.`,
     },
     prism: {
       theme: prismThemes.github,
