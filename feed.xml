@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>LearnQuest Guides</title>
+    <link>https://learnqai-docs.aoneahsan.com/</link>
+    <description>New and changed guides to LearnQuest, for parents and teachers.</description>
+    <language>en</language>
+    <lastBuildDate>Fri, 25 Dec 2026 09:19:22 GMT</lastBuildDate>
+    <atom:link href="https://learnqai-docs.aoneahsan.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>White-label LearnQuest</title>
+      <link>https://learnqai-docs.aoneahsan.com/white-label/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/white-label/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:19:22 GMT</pubDate>
+      <description>What a white-label LearnQuest licence covers, who does what, what stays with LearnQuest, and how a licence differs from buying the whole product.</description>
+    </item>
+    <item>
+      <title>Set up your white-label site</title>
+      <link>https://learnqai-docs.aoneahsan.com/white-label/setup/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/white-label/setup/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:19:22 GMT</pubDate>
+      <description>How a white-label LearnQuest goes from order to open in five steps, and what to have ready first, including your logo, your colours and a web address.</description>
+    </item>
+    <item>
+      <title>Updates, renewals and licence checks</title>
+      <link>https://learnqai-docs.aoneahsan.com/white-label/updates/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/white-label/updates/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:19:22 GMT</pubDate>
+      <description>What a white-label update includes, what happens after the first six months, how to renew, and how anyone can check that a LearnQuest licence is real.</description>
+    </item>
+    <item>
+      <title>Guide a child's journey</title>
+      <link>https://learnqai-docs.aoneahsan.com/features/parents/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/features/parents/</guid>
+      <pubDate>Fri, 25 Dec 2026 08:45:26 GMT</pubDate>
+      <description>Add your children, choose which lands are open, set a daily limit, approve friends and read the journal. Everything a parent can do in LearnQuest.</description>
+    </item>
+    <item>
+      <title>Create a class with one code</title>
+      <link>https://learnqai-docs.aoneahsan.com/features/teachers/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/features/teachers/</guid>
+      <pubDate>Fri, 25 Dec 2026 08:45:26 GMT</pubDate>
+      <description>Make a LearnQuest class, share one code with your students, assign a quest and read who finished and who is stuck. The first class of 30 is free.</description>
+    </item>
+    <item>
+      <title>Make your own activity</title>
+      <link>https://learnqai-docs.aoneahsan.com/guides/make-an-activity/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/guides/make-an-activity/</guid>
+      <pubDate>Fri, 25 Dec 2026 08:45:26 GMT</pubDate>
+      <description>Write your own LearnQuest activity for a child or a class, put a picture beside a question and share it. A free account can keep up to 20 pictures.</description>
+    </item>
+    <item>
+      <title>Free learning tools for kids</title>
+      <link>https://learnqai-docs.aoneahsan.com/features/learning-tools/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/features/learning-tools/</guid>
+      <pubDate>Fri, 25 Dec 2026 07:58:12 GMT</pubDate>
+      <description>Phonics cards, a fraction calculator, a map of the planets and more: the free LearnQuest tools open in the browser, with no account and nothing to install.</description>
+    </item>
+    <item>
+      <title>Use the LearnQuest API</title>
+      <link>https://learnqai-docs.aoneahsan.com/developers/api/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/developers/api/</guid>
+      <pubDate>Thu, 24 Dec 2026 16:48:40 GMT</pubDate>
+      <description>Make an access key, read quests and finished stops, and make a quiz with the LearnQuest API. Pages, limits and errors are explained with examples.</description>
+    </item>
+    <item>
+      <title>Connect Claude, ChatGPT or Cursor</title>
+      <link>https://learnqai-docs.aoneahsan.com/developers/assistants/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/developers/assistants/</guid>
+      <pubDate>Thu, 24 Dec 2026 16:48:40 GMT</pubDate>
+      <description>Connect Claude, ChatGPT, Claude Code or Cursor to your LearnQuest account, choose what the assistant may see about your map, and disconnect it again.</description>
+    </item>
+    <item>
+      <title>Connect LearnQuest to another app</title>
+      <link>https://learnqai-docs.aoneahsan.com/developers/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/developers/</guid>
+      <pubDate>Thu, 24 Dec 2026 16:48:40 GMT</pubDate>
+      <description>Four ways to let another app read your LearnQuest map: access keys, assistants, webhooks and calendars, and what never leaves about a child.</description>
+    </item>
+    <item>
+      <title>Receive LearnQuest webhooks</title>
+      <link>https://learnqai-docs.aoneahsan.com/developers/webhooks/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/developers/webhooks/</guid>
+      <pubDate>Thu, 24 Dec 2026 16:48:40 GMT</pubDate>
+      <description>Get a signed message when a child finishes a stop or an assignment is set. Check that it really came from LearnQuest, and see when we send it again.</description>
+    </item>
+    <item>
+      <title>Turn on two-step sign-in</title>
+      <link>https://learnqai-docs.aoneahsan.com/guides/two-step-sign-in/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/guides/two-step-sign-in/</guid>
+      <pubDate>Thu, 24 Dec 2026 16:48:40 GMT</pubDate>
+      <description>Add a six-digit code from your phone to your LearnQuest sign-in, save your recovery codes, and find out how to get back in if you ever lose the phone.</description>
+    </item>
+    <item>
+      <title>Moving from ABCmouse to LearnQuest</title>
+      <link>https://learnqai-docs.aoneahsan.com/compare/abcmouse/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/compare/abcmouse/</guid>
+      <pubDate>Sun, 20 Dec 2026 13:58:51 GMT</pubDate>
+      <description>Thinking of moving from ABCmouse? Here are both prices, what each app does and where we checked it, then a first LearnQuest stop to try with your child.</description>
+    </item>
+    <item>
+      <title>Moving from Adventure Academy to LearnQuest</title>
+      <link>https://learnqai-docs.aoneahsan.com/compare/adventure-academy/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/compare/adventure-academy/</guid>
+      <pubDate>Sun, 20 Dec 2026 13:58:51 GMT</pubDate>
+      <description>Adventure Academy is a big online world and LearnQuest is a short daily quest. See both prices, the sources we checked, and a first stop you can try.</description>
+    </item>
+    <item>
+      <title>Moving from Duolingo ABC to LearnQuest</title>
+      <link>https://learnqai-docs.aoneahsan.com/compare/duolingo-abc/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/compare/duolingo-abc/</guid>
+      <pubDate>Sun, 20 Dec 2026 13:58:51 GMT</pubDate>
+      <description>Duolingo ABC teaches first reading. LearnQuest adds math, science, art and coding. See prices with their sources and dates, then try a first stop.</description>
+    </item>
+    <item>
+      <title>Moving from Epic to LearnQuest</title>
+      <link>https://learnqai-docs.aoneahsan.com/compare/epic/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/compare/epic/</guid>
+      <pubDate>Sun, 20 Dec 2026 13:58:51 GMT</pubDate>
+      <description>Epic is a library of children’s books and LearnQuest is a short daily quest. See what each one costs, where we checked, and how to try a first stop.</description>
+    </item>
+    <item>
+      <title>Compare learning apps</title>
+      <link>https://learnqai-docs.aoneahsan.com/compare/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/compare/</guid>
+      <pubDate>Sun, 20 Dec 2026 13:58:51 GMT</pubDate>
+      <description>Ten learning apps beside LearnQuest, each with its price, its features and the date we checked, so a parent or a teacher can choose with open eyes.</description>
+    </item>
+    <item>
+      <title>Moving from IXL to LearnQuest</title>
+      <link>https://learnqai-docs.aoneahsan.com/compare/ixl/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/compare/ixl/</guid>
+      <pubDate>Sun, 20 Dec 2026 13:58:51 GMT</pubDate>
+      <description>IXL is practice by school grade and LearnQuest is a short daily quest. See both prices, the sources and dates we checked, and a first stop to try.</description>
+    </item>
+    <item>
+      <title>Moving from Khan Academy Kids to LearnQuest</title>
+      <link>https://learnqai-docs.aoneahsan.com/compare/khan-academy-kids/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/compare/khan-academy-kids/</guid>
+      <pubDate>Sun, 20 Dec 2026 13:58:51 GMT</pubDate>
+      <description>Khan Academy Kids is free and made for young children. See how it sits beside LearnQuest, with dated sources, then try a first stop with your child.</description>
+    </item>
+    <item>
+      <title>Moving from Prodigy to LearnQuest</title>
+      <link>https://learnqai-docs.aoneahsan.com/compare/prodigy/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/compare/prodigy/</guid>
+      <pubDate>Sun, 20 Dec 2026 13:58:51 GMT</pubDate>
+      <description>Prodigy is a math and English game. LearnQuest covers five subjects in short stops. See prices with their sources and dates, then try a first stop.</description>
+    </item>
+  </channel>
+</rss>

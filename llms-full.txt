@@ -6,29 +6,64 @@
 
 Source: https://learnqai-docs.aoneahsan.com/
 
-### One stop at a time
+## Start here
 
-A child explores a subject land through short math, reading and other learning stops. The first stop is enough for a first visit.
+- I’m a parent Try one stop beside your child. It takes about two minutes.
+- I’m a teacher Make a class, share one code and assign the first quest.
+- I’m just looking Open a free tool. No account, nothing to install.
 
-### Free learning tools
+## Guides for the grown-ups
 
-Open a small tool for homework or curiosity. The tools need no account, and a child can return to a quest afterward.
+### Quests and lands
 
-### A journal of finished work
+How a quest is put together, and how to pick one for your child’s age.
 
-Each completed stop lights a lantern. A guide can open the journal and see the questions a child answered.
+### Setting the limits
 
-### Quests through lands
+Open lands, daily minutes, quiet hours and who can be a friend.
 
-A quest is a short path through one subject land. Children can stop partway through and return without pressure.
+### Reading the journal
 
-### Guides hold the compass
+Which stops were finished and what your child answered.
 
-Parents choose open lands, daily limits and friends. Teachers create a class with one code, assign stops and read reports.
+### Making an activity
 
-### Start free, grow carefully
+Write your own questions and put a picture beside one.
 
-Free covers daily quests for one or two children. Family adds more explorers and saved packs; Classroom adds class tools.
+### Packs for a journey
+
+What works without a connection, and how to change the look.
+
+### Keeping children safe
+
+No open chat, no email for a child, and what we keep.
+
+New here? Read the welcome page , or see what each plan costs .
+
+## Questions people ask first
+
+### Is LearnQuest free?
+
+Yes, to start. The Free plan covers daily quests for up to two children, and the free tools need no account at all.
+
+### What ages is it for?
+
+Children from 1 to 15. Every quest shows the ages it was written for, so you can choose by age or by land.
+
+### Does my child need an email address?
+
+No. You sign in with Google as the grown-up, then add a child by first name and picture. In a class, students join with a code.
+
+### Can children talk to strangers?
+
+No. There is no chat. Friends send ready-made cheers, and the grown-ups on both sides approve a friendship first.
+
+### Which plan fits a school class?
+
+Try one class of up to 30 students on Free. Classroom raises that to ten classes and 300 students, with reports and co-teachers.
+
+More answers
+Last updated December 25, 2026
 
 Developed with love by the Zaions team · About the developer · LinkedIn · GitHub · npm
 
@@ -1260,6 +1295,9 @@ Chats, groups and communities share the one app. A carpool of four and a year gr
 
 Open an anonymous room. It needs no account, which suits a one-off plan like who brings the cake. Messages wait for anybody who is offline.
 
+## More products
+
+ClearHire NetCage HabitForge Empora
 All products from Zaions
 
 ---
@@ -1284,6 +1322,9 @@ The code repository with its whole history, and a README that lets a second deve
 
 He has been shipping production software since January 2018. LearnQuest’s own timeline is on our page about the developer, dates included.
 
+## More products
+
+LabFlow Video Controls Plus ZTools windowsweep
 All products from Zaions
 
 ---
@@ -1308,6 +1349,9 @@ They stay on your phone by default. Private cloud backup exists, and it is off u
 
 That depends on where you live. Many places ask you to tell the other person, so say so at the start of the call. It also depends on the audio source your phone makes available.
 
+## More products
+
+PregnancyPal Tilawah macleanup linux-cleanup
 All products from Zaions
 
 ---
@@ -1332,6 +1376,9 @@ No. It isn’t a dependency. That is one account fewer to set up before a club m
 
 In version 4, only Google is switched on. Good to know before you draw four buttons.
 
+## More products
+
+Eat This SlackVault SMS App Strata Storage
 All products from Zaions
 
 ---
@@ -1356,6 +1403,9 @@ Start with one of the free career tools. The salary calculator tells you what to
 
 Not until you publish. Your profile and your resume link stay private until then, and the application tracker is only ever for you.
 
+## More products
+
+NetCage HabitForge Empora Trizlink
 All products from Zaions
 
 ---
@@ -1380,6 +1430,9 @@ It points out a cheap pick. A good lunch and a small budget are allowed to be fr
 
 No, and it doesn’t try. It says when a question belongs with a doctor. For anything about a child’s health, start there.
 
+## More products
+
+SlackVault SMS App Strata Storage Rent Party
 All products from Zaions
 
 ---
@@ -1404,6 +1457,9 @@ Filters, wishlists and product comparison are free modules, and the free ones wo
 
 Licences and connected stores sit in a web dashboard. The shop itself stays in WordPress, where you left it.
 
+## More products
+
+Trizlink CallVault PregnancyPal Tilawah
 All products from Zaions
 
 ---
@@ -1428,6 +1484,9 @@ Then you missed a day. You don’t return to zero. A missed Tuesday shouldn’t 
 
 Friends can join you in a challenge, which works for two parents and one unread novel. There is a leaderboard, and you may leave it whenever you like.
 
+## More products
+
+Empora Trizlink CallVault PregnancyPal
 All products from Zaions
 
 ---
@@ -1452,6 +1511,9 @@ A second person has to approve a result before it leaves the lab. If a value is 
 
 The correction becomes a new version, and the first one is kept. A report shared with a family opens as a single frozen page, runs out after a set time and can be withdrawn.
 
+## More products
+
+Video Controls Plus ZTools windowsweep AchatAI
 All products from Zaions
 
 ---
@@ -1476,6 +1538,9 @@ On a family tree that grows as the family does. A child working on a “my famil
 
 No. The health, mind and life-stage parts appear only if you want them. It works on the web and on Android, and what you put in can be exported again.
 
+## More products
+
+Native Update Ahsan Mahmood LabFlow Video Controls Plus
 All products from Zaions
 
 ---
@@ -1500,6 +1565,9 @@ After a real run, the desktop app gives you a receipt. Keep it, or show a curiou
 
 Your file paths never leave the machine. Choose an AppImage, a .deb, or the command line through npx.
 
+## More products
+
+Waylock Capacitor Auth Manager Eat This SlackVault
 All products from Zaions
 
 ---
@@ -1524,6 +1592,9 @@ Sections that delete something ask by default. Some move files to the Trash and 
 
 The command line has an MIT licence and no limits. An older student learning the terminal could read how it works as well as use it.
 
+## More products
+
+linux-cleanup Waylock Capacitor Auth Manager Eat This
 All products from Zaions
 
 ---
@@ -1548,6 +1619,9 @@ Send it to a percentage of people, watch, then widen it. If something is wrong, 
 
 It covers Capacitor, React Native, Flutter and Android projects. Every feature is on the Free plan, so a class project can use the same tools as a company.
 
+## More products
+
+Ahsan Mahmood LabFlow Video Controls Plus ZTools
 All products from Zaions
 
 ---
@@ -1572,6 +1646,9 @@ A rule can cover Wi-Fi, mobile data or both. Pick both if the phone travels to a
 
 No. It sees an address and a port, never what is inside. It isn’t an ad blocker or a monitor either, so talk about the rule before you set it.
 
+## More products
+
+HabitForge Empora Trizlink CallVault
 All products from Zaions
 
 ---
@@ -1596,6 +1673,9 @@ They see what you choose to share. The appointment dates can be shared while you
 
 It suggests; your doctor advises. There’s a page for the questions you mean to ask, which is useful when they arrive at two in the morning.
 
+## More products
+
+Tilawah macleanup linux-cleanup Waylock
 All products from Zaions
 
 ---
@@ -1620,6 +1700,9 @@ The empty chairs can go to CPU characters. A cousin in another town can join too
 
 No. Rent, auctions, building and mortgages are calculated by the game, so a younger player can follow what each choice costs while an older one plans two turns ahead.
 
+## More products
+
+LifeWell Native Update Ahsan Mahmood LabFlow
 All products from Zaions
 
 ---
@@ -1644,6 +1727,9 @@ No. Every permission it asks for is read-only. Posting, editing and deleting are
 
 Export a channel, or everything, as HTML to open in a browser, or as JSON, CSV or Markdown. There is one plan and it costs nothing.
 
+## More products
+
+SMS App Strata Storage Rent Party LifeWell
 All products from Zaions
 
 ---
@@ -1668,6 +1754,9 @@ Pause or cancel. The phone leaves gaps between messages, which gives you a momen
 
 The sending happens there. A web dashboard sits beside the Android app for the days when a keyboard is easier.
 
+## More products
+
+Strata Storage Rent Party LifeWell Native Update
 All products from Zaions
 
 ---
@@ -1692,6 +1781,9 @@ In localStorage, IndexedDB or cookies on the web, and in native storage on iOS a
 
 On a phone, secure values go to the iOS Keychain or are locked with an Android Keystore key. A password still doesn’t belong in a school project.
 
+## More products
+
+Rent Party LifeWell Native Update Ahsan Mahmood
 All products from Zaions
 
 ---
@@ -1716,6 +1808,9 @@ No. Recorded courses cover Tajweed and Tafseer and keep your place. For the part
 
 Session times appear in your own timezone, so four o’clock after school means your four o’clock.
 
+## More products
+
+macleanup linux-cleanup Waylock Capacitor Auth Manager
 All products from Zaions
 
 ---
@@ -1740,6 +1835,9 @@ Each link has its own QR code. Print it beside the words, and they can point the
 
 A bio page holds them in one place: the reading list, the trip form, the class’s LearnQuest join page. It’s free on the web and on Android.
 
+## More products
+
+CallVault PregnancyPal Tilawah macleanup
 All products from Zaions
 
 ---
@@ -1764,6 +1862,9 @@ Quiet audio can be raised as high as 400 per cent. That helps with an old classr
 
 Yes, and each note remembers the moment in the video it was written at. Revising for a test becomes a matter of opening the note and landing on the right second.
 
+## More products
+
+ZTools windowsweep AchatAI ClearHire
 All products from Zaions
 
 ---
@@ -1788,6 +1889,9 @@ The party starts at two whatever the map says. Holding one stop in place while t
 
 The guides on its website are open to read. They explain how to plan a day with many stops, with or without the app.
 
+## More products
+
+Capacitor Auth Manager Eat This SlackVault SMS App
 All products from Zaions
 
 ---
@@ -1812,6 +1916,9 @@ Leftovers: caches from browsers, apps and builds, and what Windows updates leave
 
 Please do. The dry run removes nothing at all. Start it from a terminal with npx, or use the desktop app if a black window makes you nervous.
 
+## More products
+
+AchatAI ClearHire NetCage HabitForge
 All products from Zaions
 
 ---
@@ -1836,6 +1943,9 @@ The random picker is a fair one. Paste the class list, and it draws one name or 
 
 Many tools do all of the work inside your browser. Others need a server, and those say so on the page. You know before you add anything.
 
+## More products
+
+windowsweep AchatAI ClearHire NetCage
 All products from Zaions
 
 ---
@@ -1850,7 +1960,7 @@ No for children under 13. A parent or teacher signs in as a guide, then adds a c
 
 ## Can we start for free?
 
-Yes. Free covers daily quests for one or two children, and the public tools need no account. See current plans . Paid purchase actions may be unavailable until production checkout is enabled.
+Yes. Free covers daily quests for one or two children, and the public tools need no account. See current plans .
 
 ## Can a child message other children?
 
@@ -1863,6 +1973,10 @@ No. Compare the two paths , then try one LearnQuest stop before changing your ro
 ## Does the web app work offline?
 
 The web app requires a connection for account reads. Saved offline packs are an Android feature on eligible plans. Read the offline guide .
+
+## Can we run LearnQuest under our own name?
+
+Yes, with a white-label licence. See how one is set up , and what an update includes .
 
 Edit this page
 Last updated on Dec 2, 2026
@@ -2190,7 +2304,7 @@ LearnQuest turns learning into short quests for children aged 1–15. A child ex
 
 - Just looking: Open the free tools without an account.
 
-Free covers daily quests for one or two children. Family adds capacity and helpers; Classroom adds class tools. Read the current plans . Purchase actions may be unavailable while the payment provider's production checkout is disabled.
+Free covers daily quests for one or two children. Family adds capacity and helpers; Classroom adds class tools. Read the current plans .
 
 A web connection is needed for sign-in and live account reads. The Android app can use saved offline packs when a plan includes them; queued progress is sent when the device reconnects. Read how offline play works .
 
