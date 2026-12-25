@@ -33,7 +33,8 @@
         "heading": "Do we have to use all of it?",
         "body": "No. The health, mind and life-stage parts appear only if you want them. It works on the web and on Android, and what you put in can be exported again."
       }
-    ]
+    ],
+    "description": "LifeWell keeps the people in your life and the moments that belong to them. A journal shows what a child practised; this keeps who they were that summer."
   },
   "native-update": {
     "title": "Native Update: for the app-builder in the family",
@@ -51,7 +52,8 @@
         "heading": "Will it fit what I built?",
         "body": "It covers Capacitor, React Native, Flutter and Android projects. Every feature is on the Free plan, so a class project can use the same tools as a company."
       }
-    ]
+    ],
+    "description": "Native Update is for people who make apps. If the school app or the club app is yours to look after, it sends a repair to the copies already installed."
   },
   "aoneahsan-portfolio": {
     "title": "Ahsan Mahmood: the developer who built LearnQuest",
@@ -87,7 +89,8 @@
         "heading": "What if a mistake is found later?",
         "body": "The correction becomes a new version, and the first one is kept. A report shared with a family opens as a single frozen page, runs out after a set time and can be withdrawn."
       }
-    ]
+    ],
+    "description": "LabFlow is software that a diagnostic laboratory runs on. Children often ask where the tube goes next, and this is a fair part of the answer."
   },
   "video-controls-plus": {
     "title": "Video Controls Plus: for lesson videos that go too fast",
@@ -105,7 +108,8 @@
         "heading": "Can we take notes?",
         "body": "Yes, and each note remembers the moment in the video it was written at. Revising for a test becomes a matter of opening the note and landing on the right second."
       }
-    ]
+    ],
+    "description": "Video Controls Plus adds proper controls to videos on a web page. It earns its place when a science film explains something once, quickly, and moves on."
   },
   "ztools": {
     "title": "ZTools: the drawer of small tools behind homework",
@@ -141,7 +145,8 @@
         "heading": "Can I just look?",
         "body": "Please do. The dry run removes nothing at all. Start it from a terminal with npx, or use the desktop app if a black window makes you nervous."
       }
-    ]
+    ],
+    "description": "windowsweep frees disk space on a Windows computer. On a machine the whole household shares, what matters most is what it refuses to touch at all."
   },
   "achat": {
     "title": "AchatAI: a class group without the phone list",
@@ -231,7 +236,8 @@
         "heading": "Where do I manage it?",
         "body": "Licences and connected stores sit in a web dashboard. The shop itself stays in WordPress, where you left it."
       }
-    ]
+    ],
+    "description": "Empora is a WordPress plugin for shops built with WooCommerce. For handmade toys or an evening school shop, it replaces a shelf of separate add-ons."
   },
   "trizlink": {
     "title": "Trizlink: a link that fits on a school letter",
@@ -267,7 +273,8 @@
         "heading": "Is it always allowed?",
         "body": "That depends on where you live. Many places ask you to tell the other person, so say so at the start of the call. It also depends on the audio source your phone makes available."
       }
-    ]
+    ],
+    "description": "CallVault records your own calls on an Android phone, for the days when dates for the trip, the dentist and parents’ evening all come by telephone."
   },
   "pregnancypal": {
     "title": "PregnancyPal: when the family is about to grow",
@@ -303,7 +310,8 @@
         "heading": "We live far from the teacher. Does that matter?",
         "body": "Session times appear in your own timezone, so four o’clock after school means your four o’clock."
       }
-    ]
+    ],
+    "description": "Tilawah teaches Quran recitation through recorded lessons and live sessions, so the lessons can fit around the school day and the family’s own hour."
   },
   "macleanup": {
     "title": "macleanup: a cleanup you can read first",
@@ -321,7 +329,8 @@
         "heading": "Is there a catch in the free one?",
         "body": "The command line has an MIT licence and no limits. An older student learning the terminal could read how it works as well as use it."
       }
-    ]
+    ],
+    "description": "macleanup tidies a Mac in twenty-eight numbered sections. Think of it as a book with short chapters: read one, decide what should go, and move on."
   },
   "linux-cleanup": {
     "title": "linux-cleanup: for the old homework laptop",
@@ -375,7 +384,8 @@
         "heading": "Which other sign-ins does it offer?",
         "body": "In version 4, only Google is switched on. Good to know before you draw four buttons."
       }
-    ]
+    ],
+    "description": "Capacitor Auth Manager is a package for developers. It suits a student, or a teacher, whose first app has reached the screen that says “Sign in”."
   },
   "eatthis": {
     "title": "Eat This: ideas for the lunchbox",
@@ -411,7 +421,8 @@
         "heading": "How does next year’s committee read it?",
         "body": "Export a channel, or everything, as HTML to open in a browser, or as JSON, CSV or Markdown. There is one plan and it costs nothing."
       }
-    ]
+    ],
+    "description": "SlackVault copies a team’s Slack messages into a project the team owns. Parent committees change every year; what they agreed shouldn’t leave too."
   },
   "smsapp": {
     "title": "SMS App: tell every family at once",

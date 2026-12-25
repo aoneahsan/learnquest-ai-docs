@@ -2,7 +2,7 @@
 id: updates
 title: Updates, renewals and licence checks
 sidebar_label: Updates and licence checks
-description: What a white-label update includes, what happens after the first six months, how to renew, and how anyone can check that a licence is real.
+description: "What a white-label update includes, what happens after the first six months, how to renew, and how anyone can check that a LearnQuest licence is real."
 ---
 
 # Updates, renewals and licence checks

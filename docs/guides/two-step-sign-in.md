@@ -1,7 +1,7 @@
 ---
 id: two-step-sign-in
 title: Turn on two-step sign-in
-description: Add a six-digit code from your phone to your LearnQuest sign-in, save your recovery codes, and get back in when you lose your phone.
+description: "Add a six-digit code from your phone to your LearnQuest sign-in, save your recovery codes, and find out how to get back in if you ever lose the phone."
 ---
 
 # Turn on two-step sign-in

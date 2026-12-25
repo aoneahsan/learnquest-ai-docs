@@ -5,14 +5,18 @@ import Layout from '@theme/Layout';
 import owner from '../../data/owner.json';
 import words from '../../data/words.json';
 import { Mark, OwnLink } from './Card';
-import { fill, type Product } from './roster';
+import { fill, neighborsOf, type Product } from './roster';
 
 interface Words {
   title: string;
   intro: string;
+  /** The search description, where the intro is too long or too short to be one. */
+  description?: string;
   sections: { heading: string; body: string }[];
 }
 
+/** The longest title that still leaves room for “ | LearnQuest” in a search result. */
+const TITLE_ROOM = 47;
 const SITE = 'https://learnqai-docs.aoneahsan.com';
 
 /** One of our other products; the route and its words come from the plugin in docusaurus.config.ts. */
@@ -35,8 +39,9 @@ export default function ProductPage({ page }: { page: { product: Product; words:
     ],
   };
   return (
-    <Layout title={text.title} description={text.intro}>
+    <Layout title={text.title} description={text.description ?? text.intro}>
       <Head>
+        {text.title.length > TITLE_ROOM ? <title>{text.title}</title> : null}
         <script type="application/ld+json">{JSON.stringify(ld)}</script>
       </Head>
       <main className="container lq-page lq-page--words">
@@ -57,6 +62,14 @@ export default function ProductPage({ page }: { page: { product: Product; words:
             <p>{s.body}</p>
           </section>
         ))}
+        <h2>{words.detail.others}</h2>
+        <p className="lq-row">
+          {neighborsOf(product).map((other) => (
+            <Link key={other.id} to={`/ecosystem/${other.id}/`}>
+              {other.name}
+            </Link>
+          ))}
+        </p>
         <p>
           <Link to="/ecosystem/">{words.detail.allProducts}</Link>
         </p>

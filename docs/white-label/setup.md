@@ -2,7 +2,7 @@
 id: setup
 title: Set up your white-label site
 sidebar_label: Setting up
-description: How a white-label LearnQuest goes from order to open, in five steps, and what to have ready, including your logo, colours and web address.
+description: "How a white-label LearnQuest goes from order to open in five steps, and what to have ready first, including your logo, your colours and a web address."
 ---
 
 # Set up your white-label site

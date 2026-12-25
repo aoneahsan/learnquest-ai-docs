@@ -1,7 +1,7 @@
 ---
 id: gamification
 title: Lanterns, stamps and the journal
-description: Learn how LearnQuest records completed stops without pressuring children to keep playing.
+description: "How lanterns and stamps work in LearnQuest, what the journal shows a parent or teacher, and why a missed day never takes anything away from a child."
 ---
 
 # Lanterns, stamps and the journal

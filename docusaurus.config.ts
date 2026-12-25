@@ -3,6 +3,8 @@ import { join } from 'node:path';
 import { themes as prismThemes } from 'prism-react-renderer';
 import type { Config, LoadContext, PluginContentLoadedActions } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
+import facts from './seo/project.seo.json';
+import feed from './src/plugins/feed';
 
 // ---------------------------------------------------------------------------
 // LearnQuest — Documentation site config
@@ -14,8 +16,8 @@ const SITE_URL = 'https://learnqai-docs.aoneahsan.com';
 const APP_URL = 'https://learnqai.aoneahsan.com';
 
 const config: Config = {
-  title: 'LearnQuest Guides',
-  tagline: 'One short learning stop at a time, with parents and teachers as guides.',
+  title: 'LearnQuest',
+  tagline: facts.definition,
   favicon: 'img/favicon.svg',
 
   url: SITE_URL,
@@ -31,6 +33,10 @@ const config: Config = {
   // JSON-LD) help Google Rich Results, Perplexity, ChatGPT, and Claude extract
   // structured entity data when citing this documentation.
   headTags: [
+    {
+      tagName: 'link',
+      attributes: { rel: 'alternate', type: 'application/rss+xml', title: 'LearnQuest Guides', href: '/feed.xml' },
+    },
     {
       tagName: 'meta',
       attributes: { name: 'application-name', content: 'LearnQuest Guides' },
@@ -114,6 +120,7 @@ const config: Config = {
   },
   themes: ['@docusaurus/theme-mermaid'],
   plugins: [
+    feed,
     function productPages(context: LoadContext) {
       const read = (file: string) => JSON.parse(readFileSync(join(context.siteDir, 'src/data', file), 'utf8'));
       return {
@@ -195,7 +202,7 @@ const config: Config = {
       { name: 'twitter:card', content: 'summary_large_image' },
       { name: 'twitter:creator', content: '@aoneahsan' },
       { property: 'og:type', content: 'website' },
-      { property: 'og:site_name', content: 'LearnQuest Guides' },
+      { property: 'og:site_name', content: 'LearnQuest' },
       { property: 'og:locale', content: 'en_US' },
       { property: 'og:image:width', content: '1200' },
       { property: 'og:image:height', content: '630' },

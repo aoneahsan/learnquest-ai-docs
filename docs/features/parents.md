@@ -1,7 +1,7 @@
 ---
 id: parents
 title: Guide a child's journey
-description: Add child profiles, choose open lands, set play limits and review completed LearnQuest stops.
+description: "Add your children, choose which lands are open, set a daily limit, approve friends and read the journal. Everything a parent can do in LearnQuest."
 ---
 
 # Guide a child's journey

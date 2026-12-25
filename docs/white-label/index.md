@@ -2,7 +2,7 @@
 id: index
 title: White-label LearnQuest
 sidebar_label: What you get
-description: What a white-label LearnQuest licence covers, who does what, what stays with LearnQuest, and how a licence differs from buying the product.
+description: "What a white-label LearnQuest licence covers, who does what, what stays with LearnQuest, and how a licence differs from buying the whole product."
 ---
 
 # White-label LearnQuest

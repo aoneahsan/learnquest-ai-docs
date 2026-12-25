@@ -1,7 +1,7 @@
 ---
 id: about-the-author
 title: About the LearnQuest team
-description: Why the LearnQuest team builds short learning quests with parents and teachers as guides.
+description: "The people behind LearnQuest: why we build short learning quests for children, and why a parent or a teacher always walks beside them as the guide."
 ---
 
 # About the LearnQuest team

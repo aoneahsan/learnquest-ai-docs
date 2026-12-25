@@ -35,7 +35,7 @@ const linked = (line: string): ReactNode[] =>
 
 export default function AboutDeveloper(): ReactNode {
   return (
-    <Layout title="About Ahsan Mahmood, who built LearnQuest" description="Why Ahsan Mahmood built LearnQuest, what he wants it to be for children and the grown-ups beside them, and the dates it grew by.">
+    <Layout title="About Ahsan Mahmood, who built LearnQuest" description="Why Ahsan Mahmood built LearnQuest, what he wants it to be for children and for the grown-ups beside them, and the dates it grew by along the way.">
       <Head>
         <script type="application/ld+json">{JSON.stringify(LD)}</script>
       </Head>

@@ -1,7 +1,8 @@
 ---
 id: activities
-title: Learning stops
-description: How LearnQuest activities become short stops in a child's quest.
+title: "Learning stops, and how they work"
+sidebar_label: Learning stops
+description: "What a LearnQuest stop is: a few questions, about two minutes, a hint when it’s hard and a lantern at the end. See how stops join up into a quest."
 ---
 
 # Learning stops

@@ -1,7 +1,8 @@
 ---
 id: quick-start
-title: Try a first stop
-description: Choose a LearnQuest land and complete one short learning stop with your child.
+title: "Try a first LearnQuest stop"
+sidebar_label: Try a first stop
+description: "Pick a land, open a quest and finish one short LearnQuest stop beside your child. It takes about two minutes, and the next stop waits until tomorrow."
 ---
 
 # Try a first stop

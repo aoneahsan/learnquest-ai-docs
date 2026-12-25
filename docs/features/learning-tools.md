@@ -1,7 +1,8 @@
 ---
 id: learning-tools
-title: Free tools
-description: Use LearnQuest's public learning tools without making an account.
+title: "Free learning tools for kids"
+sidebar_label: Free tools
+description: "Phonics cards, a fraction calculator, a map of the planets and more: the free LearnQuest tools open in the browser, with no account and nothing to install."
 ---
 
 # Free tools

@@ -1,7 +1,8 @@
 ---
 id: teachers
-title: Create a class
-description: Create a LearnQuest class, share one code, assign stops and review class reports.
+title: "Create a class with one code"
+sidebar_label: Create a class
+description: "Make a LearnQuest class, share one code with your students, assign a quest and read who finished and who is stuck. The first class of 30 is free."
 ---
 
 # Create a class

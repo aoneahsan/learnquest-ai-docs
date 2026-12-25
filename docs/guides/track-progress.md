@@ -1,7 +1,7 @@
 ---
 id: track-progress
 title: Read the child's journal
-description: See completed LearnQuest stops, lanterns and the questions a child answered.
+description: "Open the LearnQuest journal to see which stops your child finished, the questions they answered and where they’d like some help, one week at a time."
 ---
 
 # Read the child's journal

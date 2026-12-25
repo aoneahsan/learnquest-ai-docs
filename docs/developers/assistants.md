@@ -2,7 +2,7 @@
 id: assistants
 title: Connect Claude, ChatGPT or Cursor
 sidebar_label: Assistants
-description: Connect Claude, ChatGPT, Claude Code or Cursor to LearnQuest, choose what it may see, and disconnect it again.
+description: "Connect Claude, ChatGPT, Claude Code or Cursor to your LearnQuest account, choose what the assistant may see about your map, and disconnect it again."
 ---
 
 # Connect Claude, ChatGPT or Cursor

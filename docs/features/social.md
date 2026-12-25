@@ -1,7 +1,7 @@
 ---
 id: social
 title: Friends without open chat
-description: LearnQuest friends use guide approval and preset cheers rather than child-written messages.
+description: "LearnQuest friends can’t type messages to each other. They send ready-made cheers, and a grown-up approves every friend first. Here is how it works."
 ---
 
 # Friends without open chat

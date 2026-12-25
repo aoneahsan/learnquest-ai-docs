@@ -2,7 +2,7 @@
 id: api
 title: Use the LearnQuest API
 sidebar_label: The API
-description: Make an access key, read quests and finished stops, make a quiz, and handle pages, limits and errors in the LearnQuest API.
+description: "Make an access key, read quests and finished stops, and make a quiz with the LearnQuest API. Pages, limits and errors are explained with examples."
 ---
 
 # Use the LearnQuest API

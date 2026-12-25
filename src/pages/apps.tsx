@@ -18,7 +18,7 @@ const LD = {
 
 export default function Apps(): ReactNode {
   return (
-    <Layout title={words.platforms.title} description="Every place LearnQuest is available today: the web app, which also installs on a phone, and these help docs for parents and teachers.">
+    <Layout title="Get LearnQuest: every way to open it" description="Every place you can use LearnQuest today: the web app, which also installs on a phone or a computer, and these help docs for parents and teachers.">
       <Head>
         <script type="application/ld+json">{JSON.stringify(LD)}</script>
       </Head>

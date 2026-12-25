@@ -3,7 +3,7 @@ id: index
 slug: /developers
 title: Connect LearnQuest to another app
 sidebar_label: Overview
-description: Four ways to let another app read your LearnQuest map, what each one can do, and what never leaves about a child.
+description: "Four ways to let another app read your LearnQuest map: access keys, assistants, webhooks and calendars, and what never leaves about a child."
 ---
 
 # Connect LearnQuest to another app

@@ -2,7 +2,7 @@
 id: webhooks
 title: Receive LearnQuest webhooks
 sidebar_label: Webhooks
-description: Get a signed message when a stop is finished or an assignment is set, check that it came from LearnQuest, and see when we try again.
+description: "Get a signed message when a child finishes a stop or an assignment is set. Check that it really came from LearnQuest, and see when we send it again."
 ---
 
 # Receive LearnQuest webhooks

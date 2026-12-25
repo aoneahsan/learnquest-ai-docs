@@ -20,12 +20,13 @@
   "platforms": ["Web browser"],
   "pages": {
     "pricing": "/pricing",
+    "features": "/features",
     "download": "/apps",
     "about": "/about",
     "ecosystem": "/ecosystem",
     "changelog": "/feed",
     "compare": "/compare",
-    "faq": "/pricing"
+    "faq": "/"
   },
   "pricing": [
     {
@@ -66,7 +67,11 @@
   "images": {
     "logo": "/icons/pwa-512.png",
     "og": "/og-image.png",
-    "screenshots": []
+    "screenshots": [
+      "/walkthrough/step-2.webp",
+      "/walkthrough/step-3.webp",
+      "/walkthrough/step-5.webp"
+    ]
   },
   "alternatives": [
     {

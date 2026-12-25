@@ -1,7 +1,7 @@
 ---
 id: create-account
 title: Create a guide account
-description: Sign in to LearnQuest with Google, add a child profile or create a class, and set the first boundaries.
+description: "Sign in to LearnQuest with Google, then add a child or make a class. Set the first limits before anyone plays. No child needs an email address."
 ---
 
 # Create a guide account

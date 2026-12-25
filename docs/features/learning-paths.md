@@ -1,7 +1,8 @@
 ---
 id: learning-paths
-title: Quests and lands
-description: "Choose a LearnQuest quest: a short path of learning stops in one subject land."
+title: "Quests and the five lands"
+sidebar_label: Quests and lands
+description: "A quest is a short path of learning stops through one land, such as Number Peaks or Word Woods. See how to pick one that fits your child’s age."
 ---
 
 # Quests and lands

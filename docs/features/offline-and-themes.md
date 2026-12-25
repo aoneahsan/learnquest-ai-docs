@@ -1,7 +1,7 @@
 ---
 id: offline-and-themes
 title: Saved packs and appearance
-description: Learn how LearnQuest offline packs, queued progress and appearance controls work.
+description: "Save a LearnQuest pack for a journey, see how finished stops are sent when you’re back online, and set the colors, text size and typeface that suit you."
 ---
 
 # Saved packs and appearance

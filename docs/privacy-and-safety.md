@@ -1,7 +1,7 @@
 ---
 id: privacy-and-safety
 title: Privacy and child safety
-description: LearnQuest guide approval, child profiles and the links to current privacy and account deletion policies.
+description: "How LearnQuest keeps children safe: no open chat, no email for a child, friends a grown-up approves, and how to download or delete what we keep."
 ---
 
 # Privacy and child safety

@@ -1,7 +1,7 @@
 ---
 id: make-an-activity
 title: Make your own activity
-description: Write a LearnQuest activity for your child or class, put a picture beside a question, and share it. Free accounts can keep 20 pictures.
+description: "Write your own LearnQuest activity for a child or a class, put a picture beside a question and share it. A free account can keep up to 20 pictures."
 ---
 
 # Make your own activity
