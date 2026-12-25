@@ -1979,7 +1979,7 @@ The web app requires a connection for account reads. Saved offline packs are an 
 Yes, with a white-label licence. See how one is set up , and what an update includes .
 
 Edit this page
-Last updated on Dec 2, 2026
+Last updated on Dec 25, 2026
 
 ---
 
@@ -2309,7 +2309,7 @@ Free covers daily quests for one or two children. Family adds capacity and helpe
 A web connection is needed for sign-in and live account reads. The Android app can use saved offline packs when a plan includes them; queued progress is sent when the device reconnects. Read how offline play works .
 
 Edit this page
-Last updated on Dec 2, 2026
+Last updated on Dec 25, 2026
 
 ---
 
