@@ -31,7 +31,7 @@ const sidebars: SidebarsConfig = {
       type: 'category',
       label: 'Guides',
       collapsed: true,
-      items: ['guides/track-progress', 'guides/two-step-sign-in'],
+      items: ['guides/track-progress', 'guides/make-an-activity', 'guides/two-step-sign-in'],
     },
     {
       type: 'category',

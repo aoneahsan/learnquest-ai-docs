@@ -15,4 +15,6 @@ A parent signs in as a guide. Children under 13 use a profile beneath that accou
 - Whether a friend request is approved.
 - Which completed stops appear in the child's journal.
 
+You can also [make your own activity](/guides/make-an-activity) about what your child is learning this week.
+
 Start in the [family area](https://learnqai.aoneahsan.com/for-parents). The [journal guide](/guides/track-progress) shows where to find the work they finished.

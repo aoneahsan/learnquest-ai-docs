@@ -13,6 +13,6 @@ Teachers sign in as guides and create a class with one join code. Students join 
 1. Add students through the class join flow.
 2. Assign published stops or quests.
 3. Read class reports and open a student's completed work.
-4. Draft an activity or worksheet for review when the plan includes the maker.
+4. [Make your own activity](/guides/make-an-activity), with a picture beside a question if it helps.
 
 [Open the teacher area](https://learnqai.aoneahsan.com/for-teachers). A generated activity is reviewed by a grown-up before a child sees it.

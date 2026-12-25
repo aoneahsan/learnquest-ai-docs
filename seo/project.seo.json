@@ -1,0 +1,189 @@
+{
+  "id": "learnquest",
+  "name": "LearnQuest",
+  "alternateNames": ["LearnQuest app", "LearnQuest learning app"],
+  "kind": "product",
+  "tagline": "Every day, a small quest worth finishing.",
+  "definition": "LearnQuest turns learning into a quest for kids aged 1–15: bite-size activities, free tools and daily quests, with parents and teachers guiding the journey and seeing exactly what was learned.",
+  "description": "Learning app for kids aged 1 to 15: short daily quests in math, reading, science, art and coding, and a journal that shows parents what was learned.",
+  "primaryKeyword": "learning app for kids",
+  "secondaryKeywords": [
+    "educational games for kids",
+    "learning quests for kids",
+    "math activities for kids",
+    "reading activities for kids",
+    "free learning tools for kids",
+    "classroom activities with a join code"
+  ],
+  "audience": "Children aged 1 to 15, with the parents and teachers who guide them.",
+  "category": "EducationalApplication",
+  "platforms": ["Web browser"],
+  "pages": {
+    "pricing": "/pricing",
+    "download": "/apps",
+    "about": "/about",
+    "ecosystem": "/ecosystem",
+    "changelog": "/feed",
+    "compare": "/compare",
+    "faq": "/pricing"
+  },
+  "pricing": [
+    {
+      "name": "Free",
+      "price": 0,
+      "currency": "USD",
+      "unit": null,
+      "includes": "Daily quests for up to 2 children, the weekly journal and every free tool"
+    },
+    {
+      "name": "Family",
+      "price": 5.99,
+      "currency": "USD",
+      "unit": "month",
+      "includes": "Up to 5 children, 300 Explain-this hints and 30 story quests a month, offline packs and the worksheet maker"
+    },
+    {
+      "name": "Classroom",
+      "price": 9.99,
+      "currency": "USD",
+      "unit": "month per teacher",
+      "includes": "Up to 10 classes and 300 students, assignments, class reports, co-teachers and everything in Family"
+    }
+  ],
+  "releaseDate": "2026-12-24",
+  "version": "2.0.0",
+  "themeColor": "#00686e",
+  "author": {
+    "name": "Ahsan Mahmood",
+    "url": "https://aoneahsan.com",
+    "sameAs": ["https://github.com/aoneahsan", "https://www.linkedin.com/in/aoneahsan"]
+  },
+  "publisher": {
+    "name": "Zaions",
+    "url": "https://zaions.com",
+    "logo": "https://zaions.com/assets/logos/zaions-mark.png"
+  },
+  "images": {
+    "logo": "/icons/pwa-512.png",
+    "og": "/og-image.png",
+    "screenshots": []
+  },
+  "alternatives": [
+    {
+      "name": "Khan Academy Kids",
+      "comparePath": "/compare/khan-academy-kids",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "ABCmouse",
+      "comparePath": "/compare/abcmouse",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Prodigy",
+      "comparePath": "/compare/prodigy",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "IXL",
+      "comparePath": "/compare/ixl",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "SplashLearn",
+      "comparePath": "/compare/splashlearn",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Reading Eggs",
+      "comparePath": "/compare/reading-eggs",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Starfall",
+      "comparePath": "/compare/starfall",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Epic",
+      "comparePath": "/compare/epic",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Adventure Academy",
+      "comparePath": "/compare/adventure-academy",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Duolingo ABC",
+      "comparePath": "/compare/duolingo-abc",
+      "factsCheckedOn": "2026-12-20"
+    }
+  ],
+  "facts": [
+    {
+      "label": "Ages",
+      "value": "1 to 15",
+      "source": "/about",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "label": "Price",
+      "value": "Free for up to 2 children; Family $5.99 a month; Classroom $9.99 a month per teacher",
+      "source": "/pricing",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "label": "Runs on",
+      "value": "Any modern web browser",
+      "source": "/apps",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "label": "Ads",
+      "value": "No third-party ads",
+      "source": "/safety",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "label": "Child accounts",
+      "value": "Children never need an email address",
+      "source": "/safety",
+      "checkedOn": "2026-12-25"
+    }
+  ],
+  "related": ["lifewell", "achat", "ztools"],
+  "retired": ["50 free tools"],
+  "privatePaths": [
+    "/account",
+    "/activity-builder",
+    "/admin",
+    "/auth",
+    "/billing",
+    "/checkout",
+    "/dashboard",
+    "/friends",
+    "/my-badges",
+    "/notifications",
+    "/onboarding",
+    "/parent/dashboard",
+    "/profile",
+    "/teacher"
+  ],
+  "locales": ["en"],
+  "socials": ["https://www.linkedin.com/in/aoneahsan"],
+  "sites": {
+    "product": {
+      "origin": "https://learnqai.aoneahsan.com",
+      "indexNowKey": "ecd99d4d2a12fb6e7e3b9af3cd642eee",
+      "touchIcon": "/apple-touch-icon.png"
+    },
+    "docs": {
+      "origin": "https://learnqai-docs.aoneahsan.com",
+      "indexNowKey": "1c0a7e2dd3c9d83e97b50e2086238b31",
+      "touchIcon": "/img/apple-touch-icon.png",
+      "ecosystem": "/ecosystem/"
+    }
+  },
+  "lastReviewed": "2026-12-25"
+}
