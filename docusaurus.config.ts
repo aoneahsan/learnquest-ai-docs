@@ -4,6 +4,7 @@ import { themes as prismThemes } from 'prism-react-renderer';
 import type { Config, LoadContext, PluginContentLoadedActions } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import facts from './seo/project.seo.json';
+import codeColorsOnDemand from './src/plugins/code-colors-on-demand';
 import feed from './src/plugins/feed';
 import { textChangedOn } from './src/plugins/text-dates';
 
@@ -26,6 +27,8 @@ const config: Config = {
 
   organizationName: 'aoneahsan',
   projectName: 'learnquest-ai-docs',
+
+  clientModules: ['./src/clientModules/layOutInTurns.ts'],
 
   onBrokenLinks: 'throw',
   onBrokenAnchors: 'warn',
@@ -116,7 +119,6 @@ const config: Config = {
   trailingSlash: true,
 
   markdown: {
-    mermaid: true,
     hooks: { onBrokenMarkdownLinks: 'throw' },
     parseFrontMatter: async (params) => {
       const page = await params.defaultParseFrontMatter(params);
@@ -125,8 +127,8 @@ const config: Config = {
       return page;
     },
   },
-  themes: ['@docusaurus/theme-mermaid'],
   plugins: [
+    codeColorsOnDemand,
     feed,
     function productPages(context: LoadContext) {
       const read = (file: string) => JSON.parse(readFileSync(join(context.siteDir, 'src/data', file), 'utf8'));

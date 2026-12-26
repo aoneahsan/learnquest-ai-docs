@@ -83,3 +83,11 @@
 .nu-author-card a {
   font-weight: 600;
 }
+
+/* Far blocks: what is below the first screens is laid out in turns (`clientModules/layOutInTurns.ts`) */
+@media screen {
+  html:not([data-laid-out]) [data-far]:not([data-laid-out]) {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 32rem;
+  }
+}

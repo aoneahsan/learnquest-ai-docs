@@ -41,6 +41,7 @@ export function Postcards(): ReactNode {
   return (
     <section
       className="lq-postcards"
+      data-far=""
       aria-roledescription={w.carousel}
       aria-label={w.moreFromZaions}
       onPointerEnter={() => setOver(true)}

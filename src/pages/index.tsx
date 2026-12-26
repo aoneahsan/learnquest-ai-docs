@@ -8,7 +8,13 @@ import styles from './index.module.css';
 
 const APP_URL = facts.sites.product.origin;
 
-const DATE = new Intl.DateTimeFormat('en-US', { dateStyle: 'long', timeZone: 'UTC' });
+const MONTHS = 'January February March April May June July August September October November December'.split(' ');
+
+/** “December 25, 2026” from `2026-12-25`. The browser's own date formatter costs a phone more than the rest of the page. */
+function longDate(iso: string): string {
+  const [year, month, day] = iso.split('-').map(Number);
+  return `${MONTHS[month - 1]} ${day}, ${year}`;
+}
 
 const START = [
   { to: '/getting-started/quick-start/', who: 'I’m a parent', what: 'Try one stop beside your child. It takes about two minutes.' },
@@ -70,7 +76,7 @@ function StartHere(): ReactNode {
 
 function Guides(): ReactNode {
   return (
-    <section className={styles.featuresWrap}>
+    <section className={styles.featuresWrap} data-far="">
       <div className="container">
         <h2 id="guides">Guides for the grown-ups</h2>
         <div className={styles.guides}>
@@ -97,7 +103,7 @@ function Guides(): ReactNode {
 
 function Questions(): ReactNode {
   return (
-    <section className={clsx('container', styles.block)}>
+    <section className={clsx('container', styles.block)} data-far="">
       <h2 id="questions">Questions people ask first</h2>
       {QUESTIONS.map(({ q, a }, i) => (
         <div key={q}>
@@ -108,7 +114,7 @@ function Questions(): ReactNode {
       <p>
         <Link to="/faq/">More answers</Link>
       </p>
-      <p className={styles.dated}>Last updated {DATE.format(new Date(facts.lastReviewed))}</p>
+      <p className={styles.dated}>Last updated {longDate(facts.lastReviewed)}</p>
     </section>
   );
 }
