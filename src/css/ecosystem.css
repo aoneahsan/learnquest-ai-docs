@@ -96,7 +96,7 @@
 }
 .lq-here {
   margin: 0;
-  font-weight: 600;
+  font-weight: 700;
 }
 .lq-views {
   display: flex;
@@ -111,7 +111,7 @@
   border-radius: 8px;
   background: transparent;
   color: var(--ifm-color-primary);
-  font: 600 1rem var(--ifm-font-family-base);
+  font: 700 1rem var(--ifm-font-family-base);
   cursor: pointer;
 }
 .lq-views button[aria-pressed='true'] {

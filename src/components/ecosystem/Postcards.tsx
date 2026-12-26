@@ -70,7 +70,7 @@ export function Postcards(): ReactNode {
         </div>
         <div className="lq-postcards__track" ref={track} tabIndex={0} role="group" aria-label={w.moreFromZaions} aria-live={held ? 'polite' : 'off'}>
           {MAIN_PRODUCTS.map((product, i) => (
-            <div key={product.id} role="group" aria-roledescription={w.slide} aria-label={fill(w.position, { at: i + 1, total })}>
+            <div key={product.id} data-far="" role="group" aria-roledescription={w.slide} aria-label={fill(w.position, { at: i + 1, total })}>
               <Card product={product} />
             </div>
           ))}
