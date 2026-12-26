@@ -4,7 +4,7 @@
  "checklist": "1.0.0",
  "runs": {
   "docs-live": {
-   "verdict": "GATE SEO: FAIL (2 open, 0 waived, 0 not run, 10 waiting on consoles)",
+   "verdict": "GATE SEO: PASS (0 open, 0 waived, 0 not run, 10 waiting on consoles)",
    "pages": 64,
    "of": 64,
    "results": [
@@ -209,15 +209,8 @@
     {
      "id": "SEO-34",
      "severity": "major",
-     "status": "fail",
-     "count": 1,
-     "evidence": [
-      {
-       "url": "https://learnqai-docs.aoneahsan.com/",
-       "measured": "TBT 281",
-       "expected": "LCP 2.5 s, TBT 200 ms"
-      }
-     ]
+     "status": "pass",
+     "count": 0
     },
     {
      "id": "SEO-35",
@@ -234,15 +227,8 @@
     {
      "id": "SEO-37",
      "severity": "major",
-     "status": "fail",
-     "count": 1,
-     "evidence": [
-      {
-       "url": "docs/search-consoles/fix-log.md",
-       "measured": "no submission logged since the pages of 2026-12-25",
-       "expected": "seo-submit after the deploy"
-      }
-     ]
+     "status": "pass",
+     "count": 0
     },
     {
      "id": "SEO-38",
