@@ -21,7 +21,7 @@ You need an authenticator app. Google Authenticator, Microsoft Authenticator and
 
 ## Do I need a code every time?
 
-You can tick **Remember this browser for 7 days** when you type a code. After that, Google alone opens LearnQuest in that browser until the seven days are over. Leave it empty on a shared computer.
+You can tick **Remember this browser for 30 days** when you type a code. After that, Google alone opens LearnQuest in that browser until the 30 days are over. Leave it empty on a shared computer.
 
 A few things ask for a fresh code even in a remembered browser: showing a key, connecting an app, making new recovery codes and turning two-step sign-in off.
 
