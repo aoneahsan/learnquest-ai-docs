@@ -1,0 +1,114 @@
+{
+  "site": {
+    "siteDescription": "Guias das missões do LearnQuest, das ferramentas grátis, dos controles da família, das turmas e do diário da criança.",
+    "appDescription": "Missões curtas de aprendizado para crianças de 1 a 15 anos, com ferramentas grátis e com mães, pais e professores guiando a jornada.",
+    "feedTitle": "Guias do LearnQuest",
+    "feedDescription": "Guias novos e atualizados do LearnQuest, para famílias e professores.",
+    "language": "Idioma: {{name}}",
+    "months": [
+      "janeiro",
+      "fevereiro",
+      "março",
+      "abril",
+      "maio",
+      "junho",
+      "julho",
+      "agosto",
+      "setembro",
+      "outubro",
+      "novembro",
+      "dezembro"
+    ],
+    "date": "{{month}} {{day}}, {{year}}",
+    "docsName": "Guias do LearnQuest"
+  },
+  "home": {
+    "title": "Guias para pais e professores",
+    "description": "Guias do LearnQuest para famílias e professores: comece pela primeira parada, defina limites, crie uma turma, leia o diário e ache respostas.",
+    "heading": "Guias do LearnQuest",
+    "tagline": "O LearnQuest transforma o aprendizado em missão para crianças de 1 a 15 anos: atividades curtinhas, ferramentas grátis e missões diárias, com pais e professores guiando a jornada e vendo exatamente o que foi aprendido.",
+    "tryAFirstStop": "Experimentar a primeira parada",
+    "openLearnQuest": "Abrir o LearnQuest",
+    "startHere": "Comece aqui",
+    "start": {
+      "quick-start": {
+        "who": "Sou mãe ou pai",
+        "what": "Faça uma parada ao lado da criança. Leva cerca de dois minutos."
+      },
+      "teachers": {
+        "who": "Dou aulas",
+        "what": "Crie uma turma, passe um código e escolha a primeira missão."
+      },
+      "learning-tools": {
+        "who": "Só estou olhando",
+        "what": "Abra uma ferramenta grátis. Sem conta, sem nada para instalar."
+      }
+    },
+    "guidesTitle": "Guias para os adultos",
+    "guides": {
+      "learning-paths": {
+        "title": "Missões e terras",
+        "body": "Como uma missão é montada e como escolher uma para a idade da criança."
+      },
+      "parents": {
+        "title": "Como definir os limites",
+        "body": "Terras abertas, minutos por dia, horário de silêncio e quem pode ser amigo."
+      },
+      "track-progress": {
+        "title": "Como ler o diário",
+        "body": "Que paradas foram concluídas e o que a criança respondeu."
+      },
+      "make-an-activity": {
+        "title": "Como criar uma atividade",
+        "body": "Escreva suas próprias perguntas e ponha uma imagem ao lado de uma delas."
+      },
+      "offline-and-themes": {
+        "title": "Pacotes para uma viagem",
+        "body": "O que funciona sem conexão e como mudar a aparência."
+      },
+      "privacy-and-safety": {
+        "title": "Como protegemos as crianças",
+        "body": "Sem bate-papo aberto, sem e-mail para a criança, e o que guardamos."
+      }
+    },
+    "newHere": "É a sua primeira vez aqui? <0>Leia a página de boas-vindas</0> ou veja <1>quanto custa cada plano</1>.",
+    "questionsTitle": "O que as pessoas perguntam primeiro",
+    "questions": [
+      {
+        "q": "O LearnQuest é grátis?",
+        "a": "Sim, para começar. O plano Grátis inclui missões diárias para até duas crianças, e as ferramentas grátis não precisam de conta nenhuma."
+      },
+      {
+        "q": "Para que idades é?",
+        "a": "Crianças de 1 a 15 anos. Cada missão mostra as idades para as quais foi escrita, então você pode escolher por idade ou por terra."
+      },
+      {
+        "q": "A criança precisa de um endereço de e-mail?",
+        "a": "Não. Você, que é o adulto, entra com o Google e depois adiciona a criança com o primeiro nome e uma figura. Em uma turma, os alunos entram com um código."
+      },
+      {
+        "q": "As crianças podem falar com desconhecidos?",
+        "a": "Não. Não há bate-papo. Os amigos mandam aplausos prontos, e antes disso os adultos dos dois lados aprovam a amizade."
+      },
+      {
+        "q": "Que plano serve para uma turma da escola?",
+        "a": "Experimente uma turma de até 30 alunos no Grátis. O Sala de aula aumenta isso para dez turmas e 300 alunos, com relatórios e professores auxiliares."
+      }
+    ],
+    "moreAnswers": "Mais respostas",
+    "lastUpdated": "Última atualização: {{date}}",
+    "developed": "Desenvolvido com carinho pela equipe da Zaions",
+    "aboutTheDeveloper": "Sobre o desenvolvedor"
+  },
+  "apps": {
+    "title": "Baixe ou abra o LearnQuest: todos os caminhos",
+    "description": "Todos os lugares onde você usa o LearnQuest hoje: o app web, que também se instala no celular ou no computador, e estes guias para famílias e professores."
+  },
+  "about": {
+    "title": "Sobre Ahsan Mahmood, que criou o LearnQuest",
+    "description": "Por que Ahsan Mahmood criou o LearnQuest, o que ele quer que o app seja para as crianças e para os adultos ao lado delas, e as datas do caminho."
+  },
+  "ecosystem": {
+    "description": "Os outros apps, extensões e ferramentas para desenvolvedores da equipe do LearnQuest, com uma nota sobre quando cada um serve a famílias ou professores."
+  }
+}
