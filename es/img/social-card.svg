@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#fdf6e3"/>
+  <rect width="1200" height="20" fill="#00686e"/>
+  <rect y="610" width="1200" height="20" fill="#00686e"/>
+  <g transform="translate(96 150) scale(5)">
+    <rect width="64" height="64" rx="14" fill="#00686e"/>
+    <g fill="none" stroke="#fdf6e3" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M32 8v5.5M22.5 15h19l3.3 5.6v26.6L40.8 54H23.2l-4-6.8V20.6z"/>
+      <path d="M26 58h12"/>
+    </g>
+    <path fill="#f4c44a" d="M32 23l3.3 8.9L32 40.8l-3.3-8.9z"/>
+    <path fill="#fdf6e3" opacity=".6" d="M23.2 31.9l8.8-3.2 8.8 3.2-8.8 3.2z"/>
+  </g>
+  <text x="470" y="270" font-family="Atkinson Hyperlegible Next" font-size="104" font-weight="700" fill="#0b3b3f">LearnQuest</text>
+  <text x="470" y="352" font-family="Atkinson Hyperlegible Next" font-size="42" fill="#0b3b3f">Learning that feels</text>
+  <text x="470" y="404" font-family="Atkinson Hyperlegible Next" font-size="42" fill="#0b3b3f">like a quest.</text>
+</svg>

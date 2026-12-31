@@ -779,7 +779,7 @@ Google, Apple and Outlook decide how often they look, so a new due date can take
 - We email you when a key is made, an app connects or a webhook address is added. If it wasn't you, open Connections and turn it off.
 
 Edit this page
-Last updated on Dec 24, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -2074,14 +2074,14 @@ No. Compare the two paths , then try one LearnQuest stop before changing your ro
 
 ## Does the web app work offline?
 
-The web app requires a connection for account reads. Saved offline packs are an Android feature on eligible plans. Read the offline guide .
+Save a quest before a journey and it keeps playing when the connection drops, as long as LearnQuest stays open. The lanterns are sent home once you’re online again. The Android app, on its way, will open saved quests with no connection at all. Read the offline guide .
 
 ## Can we run LearnQuest under our own name?
 
 Yes, with a white-label licence. See how one is set up , and what an update includes .
 
 Edit this page
-Last updated on Dec 25, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -2142,14 +2142,14 @@ The explorer's toolkit holds small tools for homework and curiosity. Open one, u
 
 LearnQuest hosts 38 of them. Twelve more, such as the word counter and the periodic table, open on ZTools , our sister site. Their cards say “On ZTools”.
 
-The tools sit beside the quests. A child can try a fraction tool, for example, then return to a Number Land stop that uses the same idea. Tool pages explain what is entered and what stays on the device.
+The tools sit beside the quests. A child can try a fraction tool, for example, then return to a Number Peaks stop that uses the same idea. Tool pages explain what is entered and what stays on the device.
 
 ## Do tools save progress?
 
 Public tools do not add lanterns to a child's journal. Complete a quest stop to record learning progress.
 
 Edit this page
-Last updated on Dec 25, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -2157,7 +2157,7 @@ Last updated on Dec 25, 2026
 
 Source: https://learnqai-docs.aoneahsan.com/features/offline-and-themes/
 
-Family plans include offline packs for journeys. Save a pack while connected. The Android app can open that saved content without a connection and queue completed progress until reconnection.
+Save a quest before a journey and it keeps playing when the connection drops, as long as LearnQuest stays open. The lanterns are sent home once you’re online again. The Android app, on its way, will open saved quests with no connection at all.
 
 The web app needs a connection for account reads. Its installable PWA does not cache pages in a service worker; when the connection drops it shows an offline screen and checks reachability before returning.
 
@@ -2166,7 +2166,7 @@ The web app needs a connection for account reads. Its installable PWA does not c
 Yes. Use the guide's compass in the header to choose the palette, text size and other appearance options. The choice applies before the page paints.
 
 Edit this page
-Last updated on Dec 2, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -2408,10 +2408,10 @@ LearnQuest turns learning into short quests for children aged 1–15. A child ex
 
 Free covers daily quests for one or two children. Family adds capacity and helpers; Classroom adds class tools. Read the current plans .
 
-A web connection is needed for sign-in and live account reads. The Android app can use saved offline packs when a plan includes them; queued progress is sent when the device reconnects. Read how offline play works .
+Save a quest before a journey and it keeps playing when the connection drops, as long as LearnQuest stays open. The lanterns are sent home once you’re online again. The Android app, on its way, will open saved quests with no connection at all. Read how offline play works .
 
 Edit this page
-Last updated on Dec 25, 2026
+Last updated on Jan 1, 2027
 
 ---
 

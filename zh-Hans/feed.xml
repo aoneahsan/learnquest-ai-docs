@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>LearnQuest 指南</title>
+    <link>https://learnqai-docs.aoneahsan.com/zh-Hans/</link>
+    <description>写给家长和老师的 LearnQuest 指南，包括新写的和改过的。</description>
+    <language>zh-Hans</language>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://learnqai-docs.aoneahsan.com/zh-Hans/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>关于 LearnQuest 团队</title>
+      <link>https://learnqai-docs.aoneahsan.com/zh-Hans/about-the-author/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/zh-Hans/about-the-author/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>LearnQuest 背后的人：我们为什么给孩子做短短的学习探险，又为什么总有家长或老师作为向导走在旁边。</description>
+    </item>
+    <item>
+      <title>从 ABCmouse 换到 LearnQuest</title>
+      <link>https://learnqai-docs.aoneahsan.com/zh-Hans/compare/abcmouse/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/zh-Hans/compare/abcmouse/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>想从 ABCmouse 换过来？这里有两边的价格、各自能做什么、我们在哪里查到的，还有一个可以和孩子一起试的 LearnQuest 站点。</description>
+    </item>
+    <item>
+      <title>从 Adventure Academy 换到 LearnQuest</title>
+      <link>https://learnqai-docs.aoneahsan.com/zh-Hans/compare/adventure-academy/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/zh-Hans/compare/adventure-academy/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Adventure Academy 是一个很大的在线世界，LearnQuest 是每天一段短短的探险。看看两边的价格、我们查过的来源，再试第一个站点。</description>
+    </item>
+    <item>
+      <title>从 Duolingo ABC 换到 LearnQuest</title>
+      <link>https://learnqai-docs.aoneahsan.com/zh-Hans/compare/duolingo-abc/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/zh-Hans/compare/duolingo-abc/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Duolingo ABC 教孩子开始阅读。LearnQuest 还有数学、科学、艺术和编程。看看带来源和日期的价格，再试第一个站点。</description>
+    </item>
+    <item>
+      <title>从 Epic 换到 LearnQuest</title>
+      <link>https://learnqai-docs.aoneahsan.com/zh-Hans/compare/epic/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/zh-Hans/compare/epic/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Epic 是一个儿童图书馆，LearnQuest 是每天一段短短的探险。看看各自的价格、我们在哪里查到的，以及怎样试第一个站点。</description>
+    </item>
+    <item>
+      <title>比较学习应用</title>
+      <link>https://learnqai-docs.aoneahsan.com/zh-Hans/compare/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/zh-Hans/compare/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>LearnQuest 与十款学习应用的比较，每款都有价格、功能和我们核查的日期，让家长或老师看清楚再选。</description>
+    </item>
+    <item>
+      <title>从 IXL 换到 LearnQuest</title>
+      <link>https://learnqai-docs.aoneahsan.com/zh-Hans/compare/ixl/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/zh-Hans/compare/ixl/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>IXL 是按年级做的练习，LearnQuest 是每天一段短短的探险。看看两边的价格、我们查过的来源和日期，再试第一个站点。</description>
+    </item>
+    <item>
+      <title>从 Khan Academy Kids 换到 LearnQuest</title>
+      <link>https://learnqai-docs.aoneahsan.com/zh-Hans/compare/khan-academy-kids/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/zh-Hans/compare/khan-academy-kids/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Khan Academy Kids 免费，专为年幼的孩子制作。看看它和 LearnQuest 有什么不同，来源都标有日期，再和孩子试第一个站点。</description>
+    </item>
+    <item>
+      <title>从 Prodigy 换到 LearnQuest</title>
+      <link>https://learnqai-docs.aoneahsan.com/zh-Hans/compare/prodigy/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/zh-Hans/compare/prodigy/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Prodigy 是数学和英语游戏。LearnQuest 用短短的站点涵盖五个学科。看看带来源和日期的价格，再试第一个站点。</description>
+    </item>
+    <item>
+      <title>从 Reading Eggs 换到 LearnQuest</title>
+      <link>https://learnqai-docs.aoneahsan.com/zh-Hans/compare/reading-eggs/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/zh-Hans/compare/reading-eggs/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Reading Eggs 一步一步教阅读。LearnQuest 是涵盖五个学科的短短探险。看看标有日期的价格和来源，再试第一个站点。</description>
+    </item>
+    <item>
+      <title>从 SplashLearn 换到 LearnQuest</title>
+      <link>https://learnqai-docs.aoneahsan.com/zh-Hans/compare/splashlearn/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/zh-Hans/compare/splashlearn/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>SplashLearn 和 LearnQuest 都用短小的游戏来教。看看各自的价格、我们查过的来源和日期，以及今天怎样试第一个站点。</description>
+    </item>
+    <item>
+      <title>从 Starfall 换到 LearnQuest</title>
+      <link>https://learnqai-docs.aoneahsan.com/zh-Hans/compare/starfall/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/zh-Hans/compare/starfall/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Starfall 是一个开办多年的学习阅读网站。把它的价格和功能与 LearnQuest 放在一起看，来源都标有日期，再一起试第一个站点。</description>
+    </item>
+    <item>
+      <title>使用 LearnQuest API</title>
+      <link>https://learnqai-docs.aoneahsan.com/zh-Hans/developers/api/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/zh-Hans/developers/api/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>用 LearnQuest API 生成访问密钥、读取探险和已完成的站点，并制作测验。分页、限额和错误都配有示例说明。</description>
+    </item>
+    <item>
+      <title>连接 Claude、ChatGPT 或 Cursor</title>
+      <link>https://learnqai-docs.aoneahsan.com/zh-Hans/developers/assistants/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/zh-Hans/developers/assistants/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>把 Claude、ChatGPT、Claude Code 或 Cursor 连接到你的 LearnQuest 账号，选择助手可以看到地图的哪些内容，也可以再断开。</description>
+    </item>
+    <item>
+      <title>把 LearnQuest 连接到其他应用</title>
+      <link>https://learnqai-docs.aoneahsan.com/zh-Hans/developers/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/zh-Hans/developers/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>让其他应用读取 LearnQuest 地图的四种方式：访问密钥、助手、Webhook 和日历，以及关于孩子的哪些内容绝不会离开。</description>
+    </item>
+    <item>
+      <title>接收 LearnQuest Webhook</title>
+      <link>https://learnqai-docs.aoneahsan.com/zh-Hans/developers/webhooks/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/zh-Hans/developers/webhooks/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>孩子完成站点或布置作业时，收到一条带签名的消息。检查它是否真的来自 LearnQuest，并了解我们什么时候会再次发送。</description>
+    </item>
+    <item>
+      <title>关于 LearnQuest 的问题</title>
+      <link>https://learnqai-docs.aoneahsan.com/zh-Hans/faq/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/zh-Hans/faq/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>给家长和老师的简短回答：不用孩子的邮箱也能登录、免费工具、方案、班级码、朋友和离线包。</description>
+    </item>
+    <item>
+      <title>学习站点怎样运作</title>
+      <link>https://learnqai-docs.aoneahsan.com/zh-Hans/features/activities/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/zh-Hans/features/activities/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>LearnQuest 的站点是什么：几道题，大约两分钟，难的时候有提示，最后点亮一盏灯笼。看看站点怎样连成一段探险。</description>
+    </item>
+    <item>
+      <title>灯笼、印章和旅行日志</title>
+      <link>https://learnqai-docs.aoneahsan.com/zh-Hans/features/gamification/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/zh-Hans/features/gamification/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>灯笼和印章在 LearnQuest 里怎样运作，旅行日志给家长或老师看什么，以及为什么漏掉一天，孩子也不会失去任何东西。</description>
+    </item>
+    <item>
+      <title>探险和五片大陆</title>
+      <link>https://learnqai-docs.aoneahsan.com/zh-Hans/features/learning-paths/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/zh-Hans/features/learning-paths/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>探险是穿过一片大陆的一条短短的学习小路，比如数字山峰或词语森林。看看怎样选一段适合孩子年龄的。</description>
+    </item>
+  </channel>
+</rss>

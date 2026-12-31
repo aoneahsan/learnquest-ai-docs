@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>LearnQuestガイド</title>
+    <link>https://learnqai-docs.aoneahsan.com/ja/</link>
+    <description>LearnQuestの新しいガイドと変更したガイド。保護者と先生のために。</description>
+    <language>ja</language>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://learnqai-docs.aoneahsan.com/ja/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>LearnQuestチームについて</title>
+      <link>https://learnqai-docs.aoneahsan.com/ja/about-the-author/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/ja/about-the-author/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>LearnQuestを作る人たち。お子さんのために短い学びのクエストを作る理由と、そのとなりを保護者や先生がガイドとして歩く理由。</description>
+    </item>
+    <item>
+      <title>ABCmouseからLearnQuestへの引っ越し</title>
+      <link>https://learnqai-docs.aoneahsan.com/ja/compare/abcmouse/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/ja/compare/abcmouse/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>ABCmouseからの引っ越しをお考えですか？ 両方の価格、それぞれのアプリでできること、確認した場所を紹介します。そのあと、お子さんと最初のストップを試せます。</description>
+    </item>
+    <item>
+      <title>Adventure AcademyからLearnQuestへの引っ越し</title>
+      <link>https://learnqai-docs.aoneahsan.com/ja/compare/adventure-academy/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/ja/compare/adventure-academy/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Adventure Academyは大きなオンラインの世界、LearnQuestは毎日の短いクエスト。両方の価格と確認した情報源、試せる最初のストップを紹介します。</description>
+    </item>
+    <item>
+      <title>Duolingo ABCからLearnQuestへの引っ越し</title>
+      <link>https://learnqai-docs.aoneahsan.com/ja/compare/duolingo-abc/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/ja/compare/duolingo-abc/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Duolingo ABCは読み始めを教え、LearnQuestは算数、理科、アート、コーディングを加えます。出典と日付つきの価格を見て、最初のストップを試せます。</description>
+    </item>
+    <item>
+      <title>EpicからLearnQuestへの引っ越し</title>
+      <link>https://learnqai-docs.aoneahsan.com/ja/compare/epic/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/ja/compare/epic/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Epicはお子さん向けの本の図書館、LearnQuestは毎日の短いクエスト。それぞれの料金、確認した場所、最初のストップの試し方を紹介します。</description>
+    </item>
+    <item>
+      <title>学習アプリをくらべる</title>
+      <link>https://learnqai-docs.aoneahsan.com/ja/compare/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/ja/compare/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>LearnQuestと10の学習アプリをくらべました。価格、機能、確認した日付つきなので、保護者も先生も、よくわかったうえで選べます。</description>
+    </item>
+    <item>
+      <title>IXLからLearnQuestへの引っ越し</title>
+      <link>https://learnqai-docs.aoneahsan.com/ja/compare/ixl/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/ja/compare/ixl/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>IXLは学年ごとの練習、LearnQuestは毎日の短いクエスト。両方の価格、確認した情報源と日付、試せる最初のストップを紹介します。</description>
+    </item>
+    <item>
+      <title>Khan Academy KidsからLearnQuestへの引っ越し</title>
+      <link>https://learnqai-docs.aoneahsan.com/ja/compare/khan-academy-kids/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/ja/compare/khan-academy-kids/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Khan Academy Kidsは無料で、幼いお子さん向けです。LearnQuestとのちがいを日付つきの出典で見て、お子さんと最初のストップを試せます。</description>
+    </item>
+    <item>
+      <title>ProdigyからLearnQuestへの引っ越し</title>
+      <link>https://learnqai-docs.aoneahsan.com/ja/compare/prodigy/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/ja/compare/prodigy/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Prodigyは算数と英語のゲーム、LearnQuestは5つの教科を短いストップで。出典と日付つきの価格を見て、最初のストップを試せます。</description>
+    </item>
+    <item>
+      <title>Reading EggsからLearnQuestへの引っ越し</title>
+      <link>https://learnqai-docs.aoneahsan.com/ja/compare/reading-eggs/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/ja/compare/reading-eggs/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Reading Eggsは読み方を順を追って教え、LearnQuestは5つの教科の短いクエストです。日付つきの価格と出典を見て、最初のストップを試せます。</description>
+    </item>
+    <item>
+      <title>SplashLearnからLearnQuestへの引っ越し</title>
+      <link>https://learnqai-docs.aoneahsan.com/ja/compare/splashlearn/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/ja/compare/splashlearn/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>SplashLearnもLearnQuestも、短いゲームで教えます。それぞれの料金、確認した情報源と日付、今日試せる最初のストップを紹介します。</description>
+    </item>
+    <item>
+      <title>StarfallからLearnQuestへの引っ越し</title>
+      <link>https://learnqai-docs.aoneahsan.com/ja/compare/starfall/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/ja/compare/starfall/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Starfallは、長く続く読み方学習のサイトです。価格と機能を、日付つきの出典でLearnQuestとくらべて、いっしょに最初のストップを試せます。</description>
+    </item>
+    <item>
+      <title>LearnQuest APIを使う</title>
+      <link>https://learnqai-docs.aoneahsan.com/ja/developers/api/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/ja/developers/api/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>アクセスキーを作り、クエストと終えたストップを読み取り、LearnQuest APIでクイズを作ります。ページ送り、上限、エラーを例つきで説明します。</description>
+    </item>
+    <item>
+      <title>Claude、ChatGPT、Cursorをつなぐ</title>
+      <link>https://learnqai-docs.aoneahsan.com/ja/developers/assistants/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/ja/developers/assistants/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Claude、ChatGPT、Claude Code、CursorをLearnQuestのアカウントにつなぎ、地図の何を見せるかを選び、連携を解除する方法です。</description>
+    </item>
+    <item>
+      <title>LearnQuestをほかのアプリにつなぐ</title>
+      <link>https://learnqai-docs.aoneahsan.com/ja/developers/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/ja/developers/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>ほかのアプリにLearnQuestの地図を見せる4つの方法。アクセスキー、アシスタント、Webhook、カレンダーと、お子さんについて決して外に出ない情報。</description>
+    </item>
+    <item>
+      <title>LearnQuestのWebhookを受け取る</title>
+      <link>https://learnqai-docs.aoneahsan.com/ja/developers/webhooks/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/ja/developers/webhooks/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>お子さんがストップを終えたときや、課題が出されたときに、署名つきのメッセージを受け取ります。LearnQuestから来たかの確認と、再送の時期も説明します。</description>
+    </item>
+    <item>
+      <title>LearnQuestについての質問</title>
+      <link>https://learnqai-docs.aoneahsan.com/ja/faq/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/ja/faq/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>保護者と先生への短い答え。お子さんのメールなしのログイン、無料ツール、プラン、クラスコード、ともだち、オフラインパックについて。</description>
+    </item>
+    <item>
+      <title>学びのストップとそのしくみ</title>
+      <link>https://learnqai-docs.aoneahsan.com/ja/features/activities/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/ja/features/activities/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>LearnQuestのストップとは。問題がいくつか、時間は2分ほど、むずかしいときはヒント、終わりにランタン。ストップがつながってクエストになるしくみです。</description>
+    </item>
+    <item>
+      <title>ランタン、スタンプ、ジャーナル</title>
+      <link>https://learnqai-docs.aoneahsan.com/ja/features/gamification/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/ja/features/gamification/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>LearnQuestのランタンとスタンプのしくみ、ジャーナルで保護者や先生にわかること、そして1日休んでも何もなくならない理由。</description>
+    </item>
+    <item>
+      <title>クエストと5つのランド</title>
+      <link>https://learnqai-docs.aoneahsan.com/ja/features/learning-paths/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/ja/features/learning-paths/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>クエストは、「かずの山」や「ことばの森」のような1つのランドを通る、短い学びの道です。お子さんの年齢に合うものの選び方を紹介します。</description>
+    </item>
+  </channel>
+</rss>

@@ -5,8 +5,36 @@
     <link>https://learnqai-docs.aoneahsan.com/</link>
     <description>New and changed guides to LearnQuest, for parents and teachers.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://learnqai-docs.aoneahsan.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Questions about LearnQuest</title>
+      <link>https://learnqai-docs.aoneahsan.com/faq/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/faq/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Short answers for parents and teachers about LearnQuest: signing in without a child’s email, free tools, plans, class codes, friends and offline packs.</description>
+    </item>
+    <item>
+      <title>Free learning tools for kids</title>
+      <link>https://learnqai-docs.aoneahsan.com/features/learning-tools/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/features/learning-tools/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Phonics cards, a fraction calculator, a map of the planets and more: the free LearnQuest tools open in the browser, with no account and nothing to install.</description>
+    </item>
+    <item>
+      <title>Saved packs and appearance</title>
+      <link>https://learnqai-docs.aoneahsan.com/features/offline-and-themes/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/features/offline-and-themes/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Save a LearnQuest pack for a journey, see how finished stops are sent when you’re back online, and set the colors, text size and typeface that suit you.</description>
+    </item>
+    <item>
+      <title>Welcome to LearnQuest</title>
+      <link>https://learnqai-docs.aoneahsan.com/intro/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/intro/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>New to LearnQuest? Start here: what a quest is, how a parent or a teacher guides it, what the Free plan covers and which guide you should read first.</description>
+    </item>
     <item>
       <title>Moving from ABCmouse to LearnQuest</title>
       <link>https://learnqai-docs.aoneahsan.com/compare/abcmouse/</link>
@@ -85,6 +113,13 @@
       <description>Starfall is a long-running site for learning to read. See its price and features beside LearnQuest, with dated sources, and try a first stop together.</description>
     </item>
     <item>
+      <title>Connect LearnQuest to another app</title>
+      <link>https://learnqai-docs.aoneahsan.com/developers/</link>
+      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/developers/</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Four ways to let another app read your LearnQuest map: access keys, assistants, webhooks and calendars, and what never leaves about a child.</description>
+    </item>
+    <item>
       <title>Try a first LearnQuest stop</title>
       <link>https://learnqai-docs.aoneahsan.com/getting-started/quick-start/</link>
       <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/getting-started/quick-start/</guid>
@@ -99,20 +134,6 @@
       <description>Add a six-digit code from your phone to your LearnQuest sign-in, save your recovery codes, and find out how to get back in if you ever lose the phone.</description>
     </item>
     <item>
-      <title>Questions about LearnQuest</title>
-      <link>https://learnqai-docs.aoneahsan.com/faq/</link>
-      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/faq/</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Short answers for parents and teachers about LearnQuest: signing in without a child’s email, free tools, plans, class codes, friends and offline packs.</description>
-    </item>
-    <item>
-      <title>Free learning tools for kids</title>
-      <link>https://learnqai-docs.aoneahsan.com/features/learning-tools/</link>
-      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/features/learning-tools/</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Phonics cards, a fraction calculator, a map of the planets and more: the free LearnQuest tools open in the browser, with no account and nothing to install.</description>
-    </item>
-    <item>
       <title>Guide a child's journey</title>
       <link>https://learnqai-docs.aoneahsan.com/features/parents/</link>
       <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/features/parents/</guid>
@@ -125,27 +146,6 @@
       <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/features/teachers/</guid>
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
       <description>Make a LearnQuest class, share one code with your students, assign a quest and read who finished and who is stuck. The first class of 30 is free.</description>
-    </item>
-    <item>
-      <title>Make your own activity</title>
-      <link>https://learnqai-docs.aoneahsan.com/guides/make-an-activity/</link>
-      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/guides/make-an-activity/</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Write your own LearnQuest activity for a child or a class, put a picture beside a question and share it. A free account can keep up to 20 pictures.</description>
-    </item>
-    <item>
-      <title>Welcome to LearnQuest</title>
-      <link>https://learnqai-docs.aoneahsan.com/intro/</link>
-      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/intro/</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-      <description>New to LearnQuest? Start here: what a quest is, how a parent or a teacher guides it, what the Free plan covers and which guide you should read first.</description>
-    </item>
-    <item>
-      <title>White-label LearnQuest</title>
-      <link>https://learnqai-docs.aoneahsan.com/white-label/</link>
-      <guid isPermaLink="true">https://learnqai-docs.aoneahsan.com/white-label/</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-      <description>What a white-label LearnQuest licence covers, who does what, what stays with LearnQuest, and how a licence differs from buying the whole product.</description>
     </item>
   </channel>
 </rss>
