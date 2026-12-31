@@ -7,7 +7,7 @@ import facts from './seo/project.seo.json';
 import codeColorsOnDemand from './src/plugins/code-colors-on-demand';
 import feed from './src/plugins/feed';
 import guideLists from './src/plugins/guide-lists';
-import { textChangedOn } from './src/plugins/text-dates';
+import { textChangedOn } from './src/plugins/text-dates.ts';
 
 // ---------------------------------------------------------------------------
 // LearnQuest — Documentation site config
