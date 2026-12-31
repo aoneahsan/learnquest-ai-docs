@@ -335,7 +335,7 @@
    ]
   },
   "docs-live": {
-   "verdict": "GATE SEO: FAIL (1 open, 0 waived, 0 not run, 10 waiting on consoles)",
+   "verdict": "GATE SEO: PASS (0 open, 0 waived, 0 not run, 10 waiting on consoles)",
    "pages": 66,
    "of": 66,
    "results": [
@@ -558,15 +558,8 @@
     {
      "id": "SEO-37",
      "severity": "major",
-     "status": "fail",
-     "count": 1,
-     "evidence": [
-      {
-       "url": "https://learnqai-docs.aoneahsan.com/feed/",
-       "measured": "5 of 66 addresses are new or changed since the last submission",
-       "expected": "seo-submit after the deploy"
-      }
-     ]
+     "status": "pass",
+     "count": 0
     },
     {
      "id": "SEO-38",
