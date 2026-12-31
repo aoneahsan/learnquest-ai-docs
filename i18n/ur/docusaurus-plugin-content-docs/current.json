@@ -1,0 +1,30 @@
+{
+  "version.label": {
+    "message": "اگلا",
+    "description": "The label for version current"
+  },
+  "sidebar.mainSidebar.category.Getting Started": {
+    "message": "شروعات",
+    "description": "The label for category 'Getting Started' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Features": {
+    "message": "خصوصیات",
+    "description": "The label for category 'Features' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Guides": {
+    "message": "گائیڈز",
+    "description": "The label for category 'Guides' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Connect another app": {
+    "message": "کوئی اور ایپ جوڑیں",
+    "description": "The label for category 'Connect another app' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.White-label and licensing": {
+    "message": "وائٹ لیبل اور لائسنس",
+    "description": "The label for category 'White-label and licensing' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Compare learning apps": {
+    "message": "سیکھنے کی ایپس کا موازنہ",
+    "description": "The label for category 'Compare learning apps' in sidebar 'mainSidebar'"
+  }
+}
