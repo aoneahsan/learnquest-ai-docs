@@ -394,7 +394,7 @@ Free of third-party ads | Not stated | Yes |
 ## Sources checked
 
 -
-www.getepic.com
+getepic.com
 
 -
 apps.apple.com
@@ -449,10 +449,10 @@ Free of third-party ads | Not stated | Yes |
 ## Sources checked
 
 -
-www.ixl.com , page 1
+ixl.com, page 1
 
 -
-www.ixl.com , page 2
+ixl.com, page 2
 
 -
 apps.apple.com
@@ -557,13 +557,13 @@ Free of third-party ads | Not stated | Yes |
 ## Sources checked
 
 -
-www.prodigygame.com , page 1
+prodigygame.com, page 1
 
 -
-www.prodigygame.com , page 2
+prodigygame.com, page 2
 
 -
-www.prodigygame.com , page 3
+prodigygame.com, page 3
 
 See every comparison .
 
@@ -670,7 +670,7 @@ Free of third-party ads | Yes | Yes |
 apps.apple.com
 
 -
-www.splashlearn.com
+splashlearn.com
 
 See every comparison .
 
@@ -723,7 +723,7 @@ Free of third-party ads | Yes | Yes |
 store.starfall.com
 
 -
-www.starfall.com
+starfall.com
 
 -
 apps.apple.com
