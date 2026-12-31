@@ -1,0 +1,30 @@
+{
+  "version.label": {
+    "message": "التالي",
+    "description": "The label for version current"
+  },
+  "sidebar.mainSidebar.category.Getting Started": {
+    "message": "البداية",
+    "description": "The label for category 'Getting Started' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Features": {
+    "message": "المزايا",
+    "description": "The label for category 'Features' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Guides": {
+    "message": "الأدلة",
+    "description": "The label for category 'Guides' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Connect another app": {
+    "message": "ربط تطبيق آخر",
+    "description": "The label for category 'Connect another app' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.White-label and licensing": {
+    "message": "العلامة البيضاء والتراخيص",
+    "description": "The label for category 'White-label and licensing' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Compare learning apps": {
+    "message": "مقارنة تطبيقات التعلّم",
+    "description": "The label for category 'Compare learning apps' in sidebar 'mainSidebar'"
+  }
+}

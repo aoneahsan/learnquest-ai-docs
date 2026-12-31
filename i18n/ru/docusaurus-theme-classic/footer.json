@@ -1,0 +1,86 @@
+{
+  "link.title.Documentation": {
+    "message": "Документация",
+    "description": "The title of the footer links column with title=Documentation in the footer"
+  },
+  "link.title.Get LearnQuest": {
+    "message": "Установить LearnQuest",
+    "description": "The title of the footer links column with title=Get LearnQuest in the footer"
+  },
+  "link.title.Made by Zaions": {
+    "message": "Сделано в Zaions",
+    "description": "The title of the footer links column with title=Made by Zaions in the footer"
+  },
+  "link.item.label.Introduction": {
+    "message": "Введение",
+    "description": "The label of footer link with label=Introduction linking to /intro"
+  },
+  "link.item.label.Getting Started": {
+    "message": "Первые шаги",
+    "description": "The label of footer link with label=Getting Started linking to /getting-started/create-account"
+  },
+  "link.item.label.Quick Start": {
+    "message": "Быстрый старт",
+    "description": "The label of footer link with label=Quick Start linking to /getting-started/quick-start"
+  },
+  "link.item.label.FAQ": {
+    "message": "Вопросы и ответы",
+    "description": "The label of footer link with label=FAQ linking to /faq"
+  },
+  "link.item.label.Compare learning apps": {
+    "message": "Сравнение обучающих приложений",
+    "description": "The label of footer link with label=Compare learning apps linking to /compare"
+  },
+  "link.item.label.Every page": {
+    "message": "Все страницы",
+    "description": "The label of footer link with label=Every page linking to /sitemap"
+  },
+  "link.item.label.Newest guides": {
+    "message": "Новые руководства",
+    "description": "The label of footer link with label=Newest guides linking to /feed"
+  },
+  "link.item.label.Web app": {
+    "message": "Веб-приложение",
+    "description": "The label of footer link with label=Web app linking to https://learnqai.aoneahsan.com/sign-in"
+  },
+  "link.item.label.All the ways to get it": {
+    "message": "Все способы",
+    "description": "The label of footer link with label=All the ways to get it linking to /apps"
+  },
+  "link.item.label.White-label": {
+    "message": "White-label",
+    "description": "The label of footer link with label=White-label linking to /white-label"
+  },
+  "link.item.label.Learning Tools": {
+    "message": "Инструменты для учёбы",
+    "description": "The label of footer link with label=Learning Tools linking to /features/learning-tools"
+  },
+  "link.item.label.For Parents": {
+    "message": "Родителям",
+    "description": "The label of footer link with label=For Parents linking to /features/parents"
+  },
+  "link.item.label.About the developer": {
+    "message": "О разработчике",
+    "description": "The label of footer link with label=About the developer linking to /about-developer"
+  },
+  "link.item.label.Our team": {
+    "message": "Наша команда",
+    "description": "The label of footer link with label=Our team linking to /about-the-author"
+  },
+  "link.item.label.Products from Zaions": {
+    "message": "Продукты Zaions",
+    "description": "The label of footer link with label=Products from Zaions linking to /ecosystem"
+  },
+  "link.item.label.aoneahsan.com": {
+    "message": "aoneahsan.com",
+    "description": "The label of footer link with label=aoneahsan.com linking to https://aoneahsan.com"
+  },
+  "link.item.label.zaions.com": {
+    "message": "zaions.com",
+    "description": "The label of footer link with label=zaions.com linking to https://zaions.com"
+  },
+  "copyright": {
+    "message": "© 2026 LearnQuest. LearnQuest сделан с любовью командой Zaions.",
+    "description": "The footer copyright"
+  }
+}

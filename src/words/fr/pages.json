@@ -1,0 +1,114 @@
+{
+  "site": {
+    "siteDescription": "Des guides sur les quêtes LearnQuest, les outils gratuits, les réglages de la famille, les classes et le carnet de l’enfant.",
+    "appDescription": "De courtes quêtes pour apprendre, de 1 à 15 ans, avec des outils gratuits et des parents et enseignants qui guident le voyage.",
+    "feedTitle": "Guides LearnQuest",
+    "feedDescription": "Les guides nouveaux et modifiés de LearnQuest, pour les parents et les enseignants.",
+    "language": "Langue : {{name}}",
+    "months": [
+      "janvier",
+      "février",
+      "mars",
+      "avril",
+      "mai",
+      "juin",
+      "juillet",
+      "août",
+      "septembre",
+      "octobre",
+      "novembre",
+      "décembre"
+    ],
+    "date": "{{month}} {{day}}, {{year}}",
+    "docsName": "Guides LearnQuest"
+  },
+  "home": {
+    "title": "Guides pour les parents et les enseignants",
+    "description": "Les guides LearnQuest pour les parents et les enseignants : première étape, limites, classe, lecture du carnet et réponses aux questions courantes.",
+    "heading": "Guides LearnQuest",
+    "tagline": "LearnQuest fait de l’apprentissage une quête pour les enfants de 1 à 15 ans : de petites activités, des outils gratuits et une quête par jour, avec des parents et des enseignants qui guident le voyage et voient exactement ce qui a été appris.",
+    "tryAFirstStop": "Essayer une première étape",
+    "openLearnQuest": "Ouvrir LearnQuest",
+    "startHere": "Commencer ici",
+    "start": {
+      "quick-start": {
+        "who": "Je suis parent",
+        "what": "Essayez une étape à côté de votre enfant. Elle prend environ deux minutes."
+      },
+      "teachers": {
+        "who": "J’enseigne",
+        "what": "Créez une classe, partagez un seul code et donnez la première quête en devoir."
+      },
+      "learning-tools": {
+        "who": "Je regarde seulement",
+        "what": "Ouvrez un outil gratuit. Pas de compte, rien à installer."
+      }
+    },
+    "guidesTitle": "Des guides pour les adultes",
+    "guides": {
+      "learning-paths": {
+        "title": "Quêtes et contrées",
+        "body": "Comment une quête est construite, et comment en choisir une pour l’âge de votre enfant."
+      },
+      "parents": {
+        "title": "Fixer les limites",
+        "body": "Contrées ouvertes, minutes par jour, heures calmes et qui peut être un ami."
+      },
+      "track-progress": {
+        "title": "Lire le carnet",
+        "body": "Quelles étapes sont terminées et ce que votre enfant a répondu."
+      },
+      "make-an-activity": {
+        "title": "Créer une activité",
+        "body": "Écrivez vos propres questions et mettez une image à côté de l’une d’elles."
+      },
+      "offline-and-themes": {
+        "title": "Des packs pour la route",
+        "body": "Ce qui marche sans connexion, et comment changer l’apparence."
+      },
+      "privacy-and-safety": {
+        "title": "La sécurité des enfants",
+        "body": "Pas de discussion ouverte, pas d’e-mail pour un enfant, et ce que nous conservons."
+      }
+    },
+    "newHere": "Vous découvrez LearnQuest ? <0>Lisez la page de bienvenue</0>, ou voyez <1>ce que coûte chaque formule</1>.",
+    "questionsTitle": "Les premières questions qu’on nous pose",
+    "questions": [
+      {
+        "q": "LearnQuest est-il gratuit ?",
+        "a": "Oui, pour commencer. La formule Gratuit couvre des quêtes du jour pour deux enfants au plus, et les outils gratuits ne demandent aucun compte."
+      },
+      {
+        "q": "C’est pour quel âge ?",
+        "a": "Pour les enfants de 1 à 15 ans. Chaque quête indique les âges pour lesquels elle a été écrite : vous pouvez donc choisir par âge ou par contrée."
+      },
+      {
+        "q": "Mon enfant a-t-il besoin d’une adresse e-mail ?",
+        "a": "Non. C’est vous, l’adulte, qui vous connectez avec Google, puis vous ajoutez un enfant avec son prénom et une image. En classe, les élèves entrent avec un code."
+      },
+      {
+        "q": "Les enfants peuvent-ils parler à des inconnus ?",
+        "a": "Non. Il n’y a pas de discussion. Les amis s’envoient des encouragements tout prêts, et les adultes des deux côtés approuvent d’abord l’amitié."
+      },
+      {
+        "q": "Quelle formule convient à une classe ?",
+        "a": "Essayez une classe de 30 élèves au plus avec Gratuit. Classe porte ce nombre à dix classes et 300 élèves, avec des bilans et des co-enseignants."
+      }
+    ],
+    "moreAnswers": "Plus de réponses",
+    "lastUpdated": "Dernière mise à jour : {{date}}",
+    "developed": "Développé avec amour par l’équipe Zaions",
+    "aboutTheDeveloper": "À propos du développeur"
+  },
+  "apps": {
+    "title": "Obtenir LearnQuest : toutes les façons de l’ouvrir",
+    "description": "Tous les endroits où utiliser LearnQuest aujourd’hui : l’appli web, qui s’installe aussi sur un téléphone ou un ordinateur, et ces pages d’aide pour parents et enseignants."
+  },
+  "about": {
+    "title": "À propos d’Ahsan Mahmood, qui a construit LearnQuest",
+    "description": "Pourquoi Ahsan Mahmood a construit LearnQuest, ce qu’il veut en faire pour les enfants et les adultes à leurs côtés, et les dates qui ont jalonné son histoire."
+  },
+  "ecosystem": {
+    "description": "Les autres applis, extensions et outils pour développeurs de l’équipe de LearnQuest, avec un mot sur le moment où un parent ou un enseignant en aurait besoin."
+  }
+}

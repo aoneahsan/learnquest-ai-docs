@@ -1,0 +1,38 @@
+{
+  "title": {
+    "message": "LearnQuest",
+    "description": "The title in the navbar"
+  },
+  "logo.alt": {
+    "message": "Logo LearnQuest",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.Docs": {
+    "message": "Aide",
+    "description": "Navbar item with label Docs"
+  },
+  "item.label.Quick Start": {
+    "message": "Démarrage rapide",
+    "description": "Navbar item with label Quick Start"
+  },
+  "item.label.Get LearnQuest": {
+    "message": "Obtenir LearnQuest",
+    "description": "Navbar item with label Get LearnQuest"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub",
+    "description": "Navbar item with label GitHub"
+  },
+  "item.label.Web app: open it in any browser": {
+    "message": "Appli web : ouvrez-la dans n’importe quel navigateur",
+    "description": "Navbar item with label Web app: open it in any browser"
+  },
+  "item.label.Help docs: you’re reading them": {
+    "message": "Pages d’aide : vous y êtes",
+    "description": "Navbar item with label Help docs: you’re reading them"
+  },
+  "item.label.All the ways to get it": {
+    "message": "Toutes les façons de l’obtenir",
+    "description": "Navbar item with label All the ways to get it"
+  }
+}

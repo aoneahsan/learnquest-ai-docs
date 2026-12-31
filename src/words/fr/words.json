@@ -1,0 +1,169 @@
+{
+  "ecosystem": {
+    "breadcrumb": "Fil d’Ariane",
+    "map": "Carte",
+    "visit": "Aller voir {{name}}",
+    "newTab": "(s’ouvre dans un nouvel onglet)",
+    "details": "Détails",
+    "forTheGrownUps": "Pour les grands, aussi de Zaions",
+    "peelOff": "Décoller le dernier autocollant",
+    "stickNext": "Coller le suivant",
+    "factCount": "{{at}} / {{total}}",
+    "carousel": "carrousel",
+    "slide": "diapositive",
+    "moreFromZaions": "Les autres produits Zaions",
+    "theTeamMakesOthers": "L’équipe de LearnQuest fait aussi d’autres choses. Celles-ci sont pour les grands.",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "position": "{{at}} sur {{total}}",
+    "play": "Lancer",
+    "pause": "Pause",
+    "seeAll": "Voir tous les produits Zaions",
+    "kind": {
+      "web": "Appli web",
+      "android": "Appli Android",
+      "developers": "Pour les développeurs",
+      "extension": "Extension de navigateur",
+      "computer": "Appli pour ordinateur",
+      "wordpress": "Extension WordPress",
+      "developer": "Développeur"
+    },
+    "aboutName": "à propos de {{name}}"
+  },
+  "list": {
+    "crumb": "Les produits Zaions",
+    "forTheGrownUps": "Pour les grands",
+    "title": "Les produits Zaions.",
+    "lede": "LearnQuest est l’une des choses qu’Ahsan Mahmood et l’équipe Zaions ont construites. Voici les autres, avec un mot sur le moment où un parent ou un enseignant pourrait en avoir besoin.",
+    "howToShow": "Comment les afficher",
+    "view": {
+      "grid": "Cartes",
+      "list": "Liste",
+      "table": "Tableau"
+    },
+    "column": {
+      "product": "Produit",
+      "what": "Ce que c’est",
+      "when": "Quand il vous servira",
+      "go": "Aller"
+    }
+  },
+  "detail": {
+    "alsoFromZaions": "Aussi de Zaions",
+    "allProducts": "Tous les produits Zaions",
+    "others": "D’autres produits",
+    "documentTitle": "{{title}} · LearnQuest"
+  },
+  "apps": {
+    "title": "Obtenir LearnQuest.",
+    "lede": "Un seul compte, sur l’écran le plus proche. Voici où il se trouve aujourd’hui."
+  },
+  "platforms": {
+    "title": "Obtenir LearnQuest",
+    "all": "Toutes les façons de l’obtenir",
+    "allHint": "Les comparer sur une page",
+    "web": {
+      "name": "Appli web",
+      "hint": "À ouvrir dans n’importe quel navigateur",
+      "about": "La quête du jour, le carnet et les outils gratuits, dans n’importe quel navigateur. Il n’y a rien à installer, et vous pouvez l’ajouter à l’écran d’accueil d’un téléphone depuis la page de votre compte.",
+      "action": "Ouvrir LearnQuest"
+    },
+    "docs": {
+      "name": "Pages d’aide",
+      "hint": "Guides pour les parents et les enseignants",
+      "about": "De courts guides pour les parents et les enseignants : créer le profil d’un enfant, lancer une classe, régler le temps de jeu, connecter une autre appli.",
+      "action": "Lire l’aide"
+    },
+    "reading": "Vous y êtes"
+  },
+  "about": {
+    "crumb": "À propos du développeur",
+    "title": "Construit par Ahsan Mahmood.",
+    "lede": "Il a créé LearnQuest parce qu’il voulait une appli saine pour les enfants : une appli où ils jouent, et où chaque jeu leur laisse quelque chose qu’ils ne savaient pas avant.",
+    "visitPortfolio": "Voir le portfolio d’Ahsan",
+    "seeZaions": "Voir zaions.com",
+    "whatHeWants": "Ce qu’il veut en faire",
+    "aScreenWithNoGoal": "Une bonne partie de ce qu’on donne aux enfants sur un écran n’a pas de but. Elle les y garde, et c’est tout. Ahsan, qui signe son travail aoneahsan, voulait le contraire : un lieu bâti sur un système, où jouer rend un enfant un peu plus malin, plus patient et plus concentré.",
+    "aQuestEnds": "C’est pourquoi une quête, ici, a une fin. Elle prend environ dix minutes, une lanterne s’allume, et on peut poser la tablette.",
+    "howItIsMade": "Comment c’est fait",
+    "oneSetOfCode": "Un seul code, en React et TypeScript, dessine l’appli web et l’appli Android",
+    "recordsLocked": "Les données d’une famille sont verrouillées pour cette famille dans la base elle-même",
+    "noMessages": "Les enfants ne peuvent pas s’écrire de messages",
+    "noThirdPartyAds": "Pas de publicité de tiers. Nos autres produits n’apparaissent que sur les pages des adultes",
+    "theTrailSoFar": "Le sentier jusqu’ici",
+    "trail": {
+      "first": {
+        "title": "Le premier LearnQuest",
+        "body": "Les premières lignes de code sont écrites, avec une page d’accueil et des activités par âge."
+      },
+      "drawnAgain": {
+        "title": "Redessiné depuis le début",
+        "body": "Ahsan rouvre le projet. Chaque écran est d’abord dessiné comme une simple page, avant que rien ne soit construit."
+      },
+      "android": {
+        "title": "Une enveloppe pour Android",
+        "body": "La même carte est ajustée aux téléphones Android, à partir du même code."
+      },
+      "compared": {
+        "title": "Comparé au grand jour",
+        "body": "Dix autres applis éducatives sont placées à côté de LearnQuest, avec leurs prix, leurs sources et la date de chaque vérification."
+      },
+      "live": {
+        "title": "La nouvelle carte est en ligne",
+        "body": "Le LearnQuest reconstruit remplace le premier. Le même jour, les adultes peuvent ajouter la connexion en deux étapes et connecter leurs propres outils."
+      }
+    },
+    "moreFrom": "D’autres créations d’Ahsan et de Zaions",
+    "sistersAndBrothers": "LearnQuest a des frères et des sœurs. Voyez <0>tous ses projets</0>, ou rencontrez l’équipe sur <1>zaions.com</1>. Il est aussi sur <2>GitHub</2> et <3>LinkedIn</3>.",
+    "seeTheProducts": "Voir les produits",
+    "writeToTheTeam": "Écrire à l’équipe LearnQuest"
+  },
+  "sitemap": {
+    "title": "Toutes les pages des guides LearnQuest",
+    "description": "Toutes les pages d’aide de LearnQuest en une liste : premiers pas, jouer avec votre enfant, tenir une classe, formules, comparaisons et pages pour développeurs.",
+    "heading": "Toutes les pages, au même endroit.",
+    "lede": "Vous cherchez une seule réponse ? Tapez un mot qu’elle contient.",
+    "find": "Trouver une page",
+    "found": "pages trouvées",
+    "none": "Aucune page ne contient ce mot. Essayez-en un plus court.",
+    "sections": {
+      "start": "Commencer ici",
+      "getting-started": "Premiers pas",
+      "guides": "Au quotidien",
+      "features": "Ce qu’il y a dans LearnQuest",
+      "white-label": "Marque blanche",
+      "compare": "LearnQuest à côté d’autres applis",
+      "developers": "Pour les développeurs",
+      "more": "Aussi sur ce site"
+    },
+    "more": {
+      "home": {
+        "title": "Accueil",
+        "line": "Là où commencent ces guides."
+      },
+      "apps": {
+        "title": "Obtenir LearnQuest",
+        "line": "Les endroits où vous pouvez l’ouvrir aujourd’hui."
+      },
+      "ecosystem": {
+        "title": "Les produits Zaions",
+        "line": "Les autres choses que fait notre équipe."
+      },
+      "developer": {
+        "title": "À propos du développeur",
+        "line": "Qui a lancé LearnQuest, et pourquoi."
+      },
+      "feed": {
+        "title": "Guides les plus récents",
+        "line": "Ce que nous avons écrit ou changé dernièrement."
+      }
+    }
+  },
+  "feed": {
+    "title": "Les guides LearnQuest les plus récents",
+    "description": "Les guides LearnQuest écrits ou modifiés dernièrement, du plus récent au plus ancien, chacun avec sa date, et une adresse RSS à suivre dans un lecteur de flux.",
+    "heading": "Du nouveau dans les guides.",
+    "lede": "Les pages écrites ou modifiées dernièrement, les plus récentes d’abord.",
+    "follow": "Suivre par RSS"
+  }
+}
