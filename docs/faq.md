@@ -24,7 +24,7 @@ No. [Compare the two paths](/compare), then try one LearnQuest stop before chang
 
 ## Does the web app work offline?
 
-The web app requires a connection for account reads. Saved offline packs are an Android feature on eligible plans. [Read the offline guide](/features/offline-and-themes).
+Save a quest before a journey and it keeps playing when the connection drops, as long as LearnQuest stays open. The lanterns are sent home once you’re online again. The Android app, on its way, will open saved quests with no connection at all. [Read the offline guide](/features/offline-and-themes).
 
 ## Can we run LearnQuest under our own name?
 

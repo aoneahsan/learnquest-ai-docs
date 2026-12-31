@@ -1,0 +1,169 @@
+{
+  "ecosystem": {
+    "breadcrumb": "現在の場所",
+    "map": "地図",
+    "visit": "{{name}}を見る",
+    "newTab": "（新しいタブで開きます）",
+    "details": "詳細",
+    "forTheGrownUps": "大人の方へ、こちらもZaionsの製品です",
+    "peelOff": "前のステッカーをはがします",
+    "stickNext": "次のステッカーをはります",
+    "factCount": "{{at}} / {{total}}",
+    "carousel": "カルーセル",
+    "slide": "スライド",
+    "moreFromZaions": "Zaionsのほかの製品",
+    "theTeamMakesOthers": "LearnQuestのチームは、ほかの製品も作っています。こちらは大人の方向けです。",
+    "previous": "前へ",
+    "next": "次へ",
+    "position": "{{at}}/{{total}}",
+    "play": "再生",
+    "pause": "一時停止",
+    "seeAll": "Zaionsの製品をすべて見る",
+    "kind": {
+      "web": "Webアプリ",
+      "android": "Androidアプリ",
+      "developers": "開発者向け",
+      "extension": "ブラウザ拡張機能",
+      "computer": "パソコン用アプリ",
+      "wordpress": "WordPressプラグイン",
+      "developer": "開発者"
+    },
+    "aboutName": "{{name}}について"
+  },
+  "list": {
+    "crumb": "Zaionsの製品",
+    "forTheGrownUps": "大人の方へ",
+    "title": "Zaionsの製品。",
+    "lede": "LearnQuestは、Ahsan MahmoodとZaionsのチームが作ったものの1つです。ほかの製品を、保護者の方や先生がどんなときに使えるかを添えてご紹介します。",
+    "howToShow": "表示方法",
+    "view": {
+      "grid": "カード",
+      "list": "リスト",
+      "table": "表"
+    },
+    "column": {
+      "product": "製品",
+      "what": "どんなものか",
+      "when": "こんなときに",
+      "go": "開く"
+    }
+  },
+  "detail": {
+    "alsoFromZaions": "こちらもZaionsの製品",
+    "allProducts": "Zaionsの製品をすべて見る",
+    "others": "ほかの製品",
+    "documentTitle": "{{title}} · LearnQuest"
+  },
+  "apps": {
+    "title": "LearnQuestを使う。",
+    "lede": "アカウントは1つ、使う画面はお好みで。今LearnQuestを使える場所はこちらです。"
+  },
+  "platforms": {
+    "title": "LearnQuestを使う",
+    "all": "使える場所のすべて",
+    "allHint": "1ページでくらべる",
+    "web": {
+      "name": "Webアプリ",
+      "hint": "どのブラウザでも開けます",
+      "about": "今日のクエスト、ジャーナル、無料ツールが、どのブラウザでも使えます。インストールはいりません。アカウントのページから、スマホのホーム画面に追加することもできます。",
+      "action": "LearnQuestを開く"
+    },
+    "docs": {
+      "name": "ヘルプ",
+      "hint": "保護者の方と先生方のためのガイド",
+      "about": "保護者の方と先生方のための短いガイドです。お子さんのプロフィール作成、クラスの始め方、あそぶ時間の設定、ほかのアプリとの連携を説明します。",
+      "action": "ヘルプを読む"
+    },
+    "reading": "今ご覧のページです"
+  },
+  "about": {
+    "crumb": "開発者について",
+    "title": "Ahsan Mahmoodが作りました。",
+    "lede": "彼がLearnQuestを作ったのは、子どもたちに健やかなアプリを届けたかったからです。遊ぶたびに、それまで知らなかったことが1つ残るアプリです。",
+    "visitPortfolio": "Ahsanのポートフォリオを見る",
+    "seeZaions": "zaions.comを見る",
+    "whatHeWants": "めざしていること",
+    "aScreenWithNoGoal": "画面の中で子どもに与えられるものの多くには、目標がありません。そこに引き留めるだけで、それ以上のことはしません。aoneahsanの名で活動するAhsanが作りたかったのは、その反対です。しくみがきちんとあり、遊ぶほどに子どもが少し賢く、がまん強く、集中できるようになる場所です。",
+    "aQuestEnds": "だから、ここのクエストには終わりがあります。10分ほどでランタンがともり、タブレットを置いて大丈夫です。",
+    "howItIsMade": "作り方",
+    "oneSetOfCode": "ReactとTypeScriptの1つのコードで、WebアプリとAndroidアプリの両方を表示します",
+    "recordsLocked": "ご家族の記録は、データベースの中でそのご家族だけに限定されています",
+    "noMessages": "子どもどうしで文字のメッセージは送れません",
+    "noThirdPartyAds": "第三者の広告はありません。自社のほかの製品は、大人のページにだけ表示します",
+    "theTrailSoFar": "これまでの道",
+    "trail": {
+      "first": {
+        "title": "最初のLearnQuest",
+        "body": "最初のコードを書き、ホームページと年齢別のアクティビティができました。"
+      },
+      "drawnAgain": {
+        "title": "一からかき直し",
+        "body": "Ahsanがプロジェクトを再開しました。作り始める前に、すべての画面をまずシンプルなページとして描きました。"
+      },
+      "android": {
+        "title": "Androidの入れもの",
+        "body": "同じコードのまま、同じ地図をAndroidスマホに合わせました。"
+      },
+      "compared": {
+        "title": "ありのままに比較",
+        "body": "LearnQuestの横に、ほかの学習アプリを10個並べました。料金、情報源、それぞれを確認した日付もつけています。"
+      },
+      "live": {
+        "title": "新しい地図を公開",
+        "body": "作り直したLearnQuestが、最初のものと入れかわりました。同じ日に、大人の方が2段階ログインを追加し、自分のツールをつなげるようになりました。"
+      }
+    },
+    "moreFrom": "AhsanとZaionsのほかの作品",
+    "sistersAndBrothers": "LearnQuestにはきょうだいがいます。<0>彼のすべてのプロジェクト</0>を見るか、<1>zaions.com</1>でチームに会ってみてください。<2>GitHub</2>と<3>LinkedIn</3>にもいます。",
+    "seeTheProducts": "製品を見る",
+    "writeToTheTeam": "LearnQuestチームに書く"
+  },
+  "sitemap": {
+    "title": "LearnQuestガイドの全ページ",
+    "description": "LearnQuestのヘルプの全ページを1つの一覧に。始め方、お子さんとの遊び方、クラスの運営、プラン、比較、開発者向けのページがあります。",
+    "heading": "すべてのページを1か所に。",
+    "lede": "答えを1つお探しですか？ その中の言葉を入力してください。",
+    "find": "ページを探す",
+    "found": "ページ見つかりました",
+    "none": "その言葉のあるページはありません。もっと短い言葉で試してください。",
+    "sections": {
+      "start": "まずはここから",
+      "getting-started": "始め方",
+      "guides": "毎日の使い方",
+      "features": "LearnQuestの内容",
+      "white-label": "ホワイトラベル",
+      "compare": "LearnQuestとほかのアプリ",
+      "developers": "開発者向け",
+      "more": "このサイトにはほかにも"
+    },
+    "more": {
+      "home": {
+        "title": "ホーム",
+        "line": "ガイドの入り口です。"
+      },
+      "apps": {
+        "title": "LearnQuestを使う",
+        "line": "今日開ける場所。"
+      },
+      "ecosystem": {
+        "title": "Zaionsの製品",
+        "line": "当チームのほかの製品。"
+      },
+      "developer": {
+        "title": "開発者について",
+        "line": "だれが、なぜLearnQuestを始めたか。"
+      },
+      "feed": {
+        "title": "最新のガイド",
+        "line": "最近書いたり変えたりしたもの。"
+      }
+    }
+  },
+  "feed": {
+    "title": "LearnQuestの最新ガイド",
+    "description": "最近書いたり変えたりしたLearnQuestのガイドを、新しい順に日付つきで。フィードリーダーで購読できるRSSアドレスもあります。",
+    "heading": "ガイドの新着情報。",
+    "lede": "最近書いたり変えたりしたページを、新しい順に。",
+    "follow": "RSSで購読"
+  }
+}

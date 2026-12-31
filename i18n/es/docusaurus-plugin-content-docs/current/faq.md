@@ -24,7 +24,7 @@ No. [Compara los dos caminos](/compare) y prueba una parada de LearnQuest antes 
 
 ## ¿La app web funciona sin conexión?
 
-La app web necesita conexión para leer la cuenta. Los paquetes sin conexión guardados son una función de Android en los planes que los incluyen. [Lee la guía sin conexión](/features/offline-and-themes).
+Guarda una misión antes de un viaje y se podrá seguir jugando cuando se corte la conexión, siempre que LearnQuest siga abierto. Los faroles se envían a casa cuando vuelve internet. La app para Android, que viene en camino, abrirá las misiones guardadas sin ninguna conexión. [Lee la guía sin conexión](/features/offline-and-themes).
 
 ## ¿Podemos ofrecer LearnQuest con nuestro propio nombre?
 

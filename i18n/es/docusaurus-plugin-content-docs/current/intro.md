@@ -17,4 +17,4 @@ LearnQuest convierte el aprendizaje en misiones cortas para niños de 1 a 15 añ
 
 Gratis cubre misiones diarias para uno o dos niños. Familia agrega más lugares y más ayudas; Aula agrega herramientas para la clase. [Lee los planes actuales](https://learnqai.aoneahsan.com/pricing).
 
-Se necesita conexión a internet para iniciar sesión y para leer la cuenta al momento. La app de Android puede usar paquetes sin conexión guardados cuando el plan los incluye; los avances en espera se envían cuando el dispositivo se vuelve a conectar. [Lee cómo funciona el juego sin conexión](/features/offline-and-themes).
+Guarda una misión antes de un viaje y se podrá seguir jugando cuando se corte la conexión, siempre que LearnQuest siga abierto. Los faroles se envían a casa cuando vuelve internet. La app para Android, que viene en camino, abrirá las misiones guardadas sin ninguna conexión. [Lee cómo funciona el juego sin conexión](/features/offline-and-themes).

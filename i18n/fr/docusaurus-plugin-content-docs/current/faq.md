@@ -24,7 +24,7 @@ Non. [Comparez les deux chemins](/compare), puis essayez une étape LearnQuest a
 
 ## L’appli web fonctionne-t-elle hors ligne ?
 
-L’appli web a besoin d’une connexion pour lire le compte. Les packs hors ligne sont une fonctionnalité d’Android, dans les formules qui les comprennent. [Lisez le guide du hors ligne](/features/offline-and-themes).
+Enregistrez une quête avant un trajet : elle continue quand la connexion se coupe, tant que LearnQuest reste ouvert. Les lanternes rentrent à la maison au retour en ligne. L’appli Android, qui arrive, ouvrira les quêtes enregistrées sans aucune connexion. [Lisez le guide du hors ligne](/features/offline-and-themes).
 
 ## Peut-on faire tourner LearnQuest sous notre propre nom ?
 

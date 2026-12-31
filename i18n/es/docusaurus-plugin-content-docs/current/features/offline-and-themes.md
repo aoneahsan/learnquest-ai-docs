@@ -6,7 +6,7 @@ description: "Guarda un paquete de LearnQuest para un viaje, mira cómo se enví
 
 # Paquetes guardados y apariencia
 
-Los planes Familia incluyen paquetes sin conexión para los viajes. Guarda un paquete mientras tienes conexión. La app de Android puede abrir ese contenido guardado sin conexión y poner en espera los avances terminados hasta que vuelva.
+Guarda una misión antes de un viaje y se podrá seguir jugando cuando se corte la conexión, siempre que LearnQuest siga abierto. Los faroles se envían a casa cuando vuelve internet. La app para Android, que viene en camino, abrirá las misiones guardadas sin ninguna conexión.
 
 La app web necesita conexión para leer la cuenta. Su PWA instalable no guarda páginas en caché en un service worker; cuando se cae la conexión muestra una pantalla de sin conexión y comprueba que haya acceso antes de volver.
 

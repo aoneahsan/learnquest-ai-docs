@@ -17,4 +17,4 @@ LearnQuest 把学习变成一段段短短的探险，适合 1–15 岁的孩子�
 
 免费版包含一两个孩子的每日探险。家庭版增加名额和帮手；班级版增加班级工具。[阅读当前的方案](https://learnqai.aoneahsan.com/pricing)。
 
-登录和读取实时账号内容需要联网。如果方案包含离线包，Android 应用可以使用已保存的离线包；排队的进度会在设备重新联网后发送。[阅读离线游玩怎样运作](/features/offline-and-themes)。
+出门前保存一次探险，断网后也能继续玩，只要 LearnQuest 一直开着。重新联网后，灯笼会传回来。即将推出的 Android 应用，在完全没有网络时也能打开保存的探险。[阅读离线游玩怎样运作](/features/offline-and-themes)。

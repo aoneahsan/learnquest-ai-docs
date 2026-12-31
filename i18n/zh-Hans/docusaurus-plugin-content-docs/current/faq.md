@@ -24,7 +24,7 @@ description: "给家长和老师的简短回答：不用孩子的邮箱也能登
 
 ## 网页应用可以离线使用吗？
 
-网页应用需要联网才能读取账号内容。保存离线包是 Android 上的功能，包含在符合条件的方案里。[阅读离线指南](/features/offline-and-themes)。
+出门前保存一次探险，断网后也能继续玩，只要 LearnQuest 一直开着。重新联网后，灯笼会传回来。即将推出的 Android 应用，在完全没有网络时也能打开保存的探险。[阅读离线指南](/features/offline-and-themes)。
 
 ## 我们可以用自己的名称运营 LearnQuest 吗？
 

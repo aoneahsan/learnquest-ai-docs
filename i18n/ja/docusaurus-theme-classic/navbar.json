@@ -1,0 +1,38 @@
+{
+  "title": {
+    "message": "LearnQuest",
+    "description": "The title in the navbar"
+  },
+  "logo.alt": {
+    "message": "LearnQuestのロゴ",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.Docs": {
+    "message": "ヘルプ",
+    "description": "Navbar item with label Docs"
+  },
+  "item.label.Quick Start": {
+    "message": "クイックスタート",
+    "description": "Navbar item with label Quick Start"
+  },
+  "item.label.Get LearnQuest": {
+    "message": "LearnQuestを使う",
+    "description": "Navbar item with label Get LearnQuest"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub",
+    "description": "Navbar item with label GitHub"
+  },
+  "item.label.Web app: open it in any browser": {
+    "message": "Webアプリ：どのブラウザでも開けます",
+    "description": "Navbar item with label Web app: open it in any browser"
+  },
+  "item.label.Help docs: you’re reading them": {
+    "message": "ヘルプ：今ご覧のページです",
+    "description": "Navbar item with label Help docs: you’re reading them"
+  },
+  "item.label.All the ways to get it": {
+    "message": "使える場所のすべて",
+    "description": "Navbar item with label All the ways to get it"
+  }
+}

@@ -17,4 +17,4 @@ LearnQuest transforme l’apprentissage en courtes quêtes pour les enfants de 1
 
 Gratuit couvre des quêtes du jour pour un ou deux enfants. Famille ajoute de la place et des aides ; Classe ajoute les outils de classe. [Lisez les formules actuelles](https://learnqai.aoneahsan.com/pricing).
 
-Il faut une connexion internet pour s’identifier et lire le compte en direct. L’appli Android peut utiliser des packs hors ligne quand la formule les comprend ; les progrès en attente partent quand l’appareil se reconnecte. [Lisez comment marche le jeu hors ligne](/features/offline-and-themes).
+Enregistrez une quête avant un trajet : elle continue quand la connexion se coupe, tant que LearnQuest reste ouvert. Les lanternes rentrent à la maison au retour en ligne. L’appli Android, qui arrive, ouvrira les quêtes enregistrées sans aucune connexion. [Lisez comment marche le jeu hors ligne](/features/offline-and-themes).

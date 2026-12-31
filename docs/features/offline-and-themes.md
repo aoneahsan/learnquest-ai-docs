@@ -6,7 +6,7 @@ description: "Save a LearnQuest pack for a journey, see how finished stops are s
 
 # Saved packs and appearance
 
-Family plans include offline packs for journeys. Save a pack while connected. The Android app can open that saved content without a connection and queue completed progress until reconnection.
+Save a quest before a journey and it keeps playing when the connection drops, as long as LearnQuest stays open. The lanterns are sent home once you’re online again. The Android app, on its way, will open saved quests with no connection at all.
 
 The web app needs a connection for account reads. Its installable PWA does not cache pages in a service worker; when the connection drops it shows an offline screen and checks reachability before returning.
 

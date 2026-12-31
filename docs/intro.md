@@ -17,4 +17,4 @@ LearnQuest turns learning into short quests for children aged 1–15. A child ex
 
 Free covers daily quests for one or two children. Family adds capacity and helpers; Classroom adds class tools. [Read the current plans](https://learnqai.aoneahsan.com/pricing).
 
-A web connection is needed for sign-in and live account reads. The Android app can use saved offline packs when a plan includes them; queued progress is sent when the device reconnects. [Read how offline play works](/features/offline-and-themes).
+Save a quest before a journey and it keeps playing when the connection drops, as long as LearnQuest stays open. The lanterns are sent home once you’re online again. The Android app, on its way, will open saved quests with no connection at all. [Read how offline play works](/features/offline-and-themes).
