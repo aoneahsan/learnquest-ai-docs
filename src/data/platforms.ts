@@ -8,6 +8,6 @@ export interface Platform {
 }
 
 export const PLATFORMS: readonly Platform[] = [
-  { id: 'web', href: 'https://learnqai.aoneahsan.com/home', verified: '2026-12-24' },
+  { id: 'web', href: 'https://learnqai.aoneahsan.com/sign-in', verified: '2026-12-24' },
   { id: 'docs', href: 'https://learnqai-docs.aoneahsan.com', here: true, verified: '2026-12-24' },
 ];

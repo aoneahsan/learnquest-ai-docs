@@ -117,5 +117,53 @@
     "sistersAndBrothers": "LearnQuest has sisters and brothers. See <0>all his projects</0>, or meet the team at <1>zaions.com</1>. He is on <2>GitHub</2> and <3>LinkedIn</3> too.",
     "seeTheProducts": "See the products",
     "writeToTheTeam": "Write to the LearnQuest team"
+  },
+  "sitemap": {
+    "title": "Every page of the LearnQuest guides",
+    "description": "All the LearnQuest help pages in one list: starting out, playing with your child, running a class, plans, comparisons and the pages for developers.",
+    "heading": "Every page, in one place.",
+    "lede": "Looking for one answer? Type a word from it.",
+    "find": "Find a page",
+    "found": "pages found",
+    "none": "No page has that word. Try a shorter one.",
+    "sections": {
+      "start": "Start here",
+      "getting-started": "Getting started",
+      "guides": "Day to day",
+      "features": "What’s in LearnQuest",
+      "white-label": "White-label",
+      "compare": "LearnQuest beside other apps",
+      "developers": "For developers",
+      "more": "Also on this site"
+    },
+    "more": {
+      "home": {
+        "title": "Home",
+        "line": "Where these guides begin."
+      },
+      "apps": {
+        "title": "Get LearnQuest",
+        "line": "The places you can open it today."
+      },
+      "ecosystem": {
+        "title": "Products from Zaions",
+        "line": "The other things our team makes."
+      },
+      "developer": {
+        "title": "About the developer",
+        "line": "Who started LearnQuest, and why."
+      },
+      "feed": {
+        "title": "Newest guides",
+        "line": "What we wrote or changed lately."
+      }
+    }
+  },
+  "feed": {
+    "title": "Newest LearnQuest guides",
+    "description": "The LearnQuest guides we wrote or changed most recently, newest first, each with its date, and an RSS address you can follow in any feed reader.",
+    "heading": "What’s new in the guides.",
+    "lede": "The pages we wrote or changed lately, newest first.",
+    "follow": "Follow by RSS"
   }
 }

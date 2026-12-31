@@ -268,3 +268,41 @@
     grid-auto-columns: calc((100% - 2rem) / 3);
   }
 }
+
+/* The sitemap's search field and the newest-guides list. */
+.lq-find {
+  display: grid;
+  gap: 0.35rem;
+  max-width: 28rem;
+  font-weight: 600;
+}
+.lq-find input {
+  min-height: 2.75rem;
+  padding: 0.4rem 0.9rem;
+  border: 1.5px solid var(--ifm-color-emphasis-500);
+  border-radius: var(--ifm-global-radius);
+  background: var(--ifm-background-surface-color);
+  color: inherit;
+  font: inherit;
+  font-weight: 400;
+}
+.lq-newest {
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lq-newest > li {
+  padding-block: 1.25rem;
+  border-top: 1px solid var(--ifm-color-emphasis-300);
+}
+.lq-newest time {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.9rem;
+}
+.lq-newest h2 {
+  margin: 0.25rem 0 0.35rem;
+  font-size: 1.25rem;
+}
+.lq-newest p {
+  margin: 0;
+}

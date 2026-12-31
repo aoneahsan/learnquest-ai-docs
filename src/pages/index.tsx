@@ -49,7 +49,7 @@ function HomepageHeader(): ReactNode {
           <Link className="button button--primary button--lg" to="/getting-started/quick-start/">
             Try a first stop
           </Link>
-          <a className="button button--secondary button--lg" href={`${APP_URL}/home`} target="_blank" rel="noopener">
+          <a className="button button--secondary button--lg" href={`${APP_URL}/sign-in`} target="_blank" rel="noopener">
             Open LearnQuest
           </a>
         </div>

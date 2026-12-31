@@ -6,6 +6,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 import facts from './seo/project.seo.json';
 import codeColorsOnDemand from './src/plugins/code-colors-on-demand';
 import feed from './src/plugins/feed';
+import guideLists from './src/plugins/guide-lists';
 import { textChangedOn } from './src/plugins/text-dates';
 
 // ---------------------------------------------------------------------------
@@ -130,6 +131,7 @@ const config: Config = {
   plugins: [
     codeColorsOnDemand,
     feed,
+    guideLists,
     function productPages(context: LoadContext) {
       const read = (file: string) => JSON.parse(readFileSync(join(context.siteDir, 'src/data', file), 'utf8'));
       return {
@@ -187,6 +189,8 @@ const config: Config = {
             '**/__tests__/**',
             'MANUAL-TASKS.md',
             'PACKAGES.md',
+            'search-consoles/**',
+            'tracking/**',
           ],
           routeBasePath: '/',
           editUrl: 'https://github.com/aoneahsan/learnquest-ai-docs/edit/main/',
@@ -242,7 +246,7 @@ const config: Config = {
           label: 'Get LearnQuest',
           position: 'right',
           items: [
-            { href: `${APP_URL}/home`, label: 'Web app: open it in any browser', rel: 'noopener' },
+            { href: `${APP_URL}/sign-in`, label: 'Web app: open it in any browser', rel: 'noopener' },
             { to: '/', label: 'Help docs: you’re reading them', activeBaseRegex: '^$' },
             { to: '/apps', label: 'All the ways to get it' },
           ],
@@ -261,12 +265,14 @@ const config: Config = {
             { label: 'Quick Start', to: '/getting-started/quick-start' },
             { label: 'FAQ', to: '/faq' },
             { label: 'Compare learning apps', to: '/compare' },
+            { label: 'Every page', to: '/sitemap' },
+            { label: 'Newest guides', to: '/feed' },
           ],
         },
         {
           title: 'Get LearnQuest',
           items: [
-            { label: 'Web app', href: `${APP_URL}/home`, rel: 'noopener' },
+            { label: 'Web app', href: `${APP_URL}/sign-in`, rel: 'noopener' },
             { label: 'All the ways to get it', to: '/apps' },
             { label: 'White-label', to: '/white-label' },
             { label: 'Learning Tools', to: '/features/learning-tools' },

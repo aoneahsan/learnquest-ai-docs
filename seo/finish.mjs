@@ -6,7 +6,7 @@
  *
  * It only adds. A tag, JSON-LD type or file the build already makes is left as it is, except that the app node
  * takes its description and missing fields from the facts file. Visible words are never added here: they belong
- * in the product's own pages. The same file in every Zaions site, version 1.1.6.
+ * in the product's own pages. The same file in every Zaions site, version 1.1.10.
  */
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
@@ -57,9 +57,9 @@ const pages = [];
 for (const name of readdirSync(folder, { recursive: true }).filter((f) => f.endsWith('.html'))) {
   const html = readFileSync(join(folder, name), 'utf8');
   const canonical = (html.match(/<link\b[^>]*rel=["']?canonical["']?[^>]*>/i)?.[0].match(/href=["']?([^"'\s>]+)/i) ?? [])[1];
-  if (!canonical?.startsWith(origin) || /http-equiv=["']?refresh/i.test(html) || /<meta[^>]+name=["']?robots["']?[^>]+noindex/i.test(html) || /(^|\/)404\.html$/.test(name)) continue;
+  if (!canonical?.startsWith(origin) || /http-equiv=["']?refresh/i.test(html) || /<meta[^>]+name=["']?robots["']?[^>]+noindex/i.test(html) || /(^|[\\/])404\.html$/.test(name)) continue;
   const path = new URL(canonical).pathname.replace(/\/$/, '') || '/';
-  pages.push({ name, html, canonical, path, heading: words((html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i) ?? ['', ''])[1]) });
+  pages.push({ name, html, canonical, path, heading: words((html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i) ?? ['', ''])[1]), crumb: crumb(html) });
 }
 const byPath = new Map(pages.map((p) => [p.path, p]));
 /** The public home: `/`, or the page the facts name (`pages.home`, e.g. AchatAI's `/about`). 1.1.2 */
@@ -91,10 +91,16 @@ function complete(node, page) {
   return node;
 }
 
+/** What the page calls itself in its own visible breadcrumb, so the data and the reader see one name (1.1.10). */
+function crumb(html) {
+  const nav = html.match(/<nav\b[^>]*crumb[^>]*>([\s\S]*?)<\/nav>/i)?.[1] ?? '';
+  return words(nav.match(/<(\w+)\b[^>]*aria-current=["']?page\b[^>]*>([\s\S]*?)<\/\1>/i)?.[2] ?? '');
+}
+
 function trail(page) {
   const steps = page.path.split('/').filter(Boolean);
   const items = [{ name: facts.name, item: `${origin}/` }];
-  steps.forEach((_, i) => { const p = byPath.get(`/${steps.slice(0, i + 1).join('/')}`); if (p?.heading) items.push({ name: p.heading, item: p.canonical }); });
+  steps.forEach((_, i) => { const p = byPath.get(`/${steps.slice(0, i + 1).join('/')}`); if (p?.heading) items.push({ name: p.crumb || p.heading, item: p.canonical }); });
   return items.length > 1 ? { '@type': 'BreadcrumbList', itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, ...it })) } : null;
 }
 
@@ -103,7 +109,8 @@ const FAQ_HEADING = /^(faq|frequently asked questions|questions)\b|questions peo
 
 /** Questions and answers a visible questions section already shows, word for word; null when there are none. */
 function questions(html) {
-  const flat = html.replace(/<a\b[^>]*hash-link[^>]*>[\s\S]*?<\/a>/gi, '').replace(/<(script|style|svg|nav|footer)\b[\s\S]*?<\/\1>/gi, '');
+  /* A note for screen readers inside an answer ("opens in a new tab") is part of the link, not of the answer (1.1.7). */
+  const flat = html.replace(/<a\b[^>]*hash-link[^>]*>[\s\S]*?<\/a>/gi, '').replace(/<span\b[^>]*class=["']?[^"'>]*\b(?:sr-only|visually-hidden|visuallyhidden)\b[^>]*>[\s\S]*?<\/span>/gi, '').replace(/<(script|style|svg|nav|footer)\b[\s\S]*?<\/\1>/gi, '');
   /* Every heading that reads like a questions section is tried in order; the first that holds questions wins. A page can
      open a section called "Questions worth asking back." that holds none before its real "Questions." (1.1.1). */
   for (const open of [...flat.matchAll(/<h([1-4])\b[^>]*>([\s\S]*?)<\/h\1>/gi)].filter((m) => FAQ_HEADING.test(words(m[2])))) {
@@ -127,6 +134,10 @@ function sectionQuestions(flat, open) {
   return found.filter((q, i) => found.findIndex((o) => o.name === q.name) === i);
 }
 
+/** The owner's own list (2026-11-25), after the product's terms, on every page of every product. No ranking weight. */
+const OWNER_KEYWORDS = 'ahsan, ahsan mahmood, a1, aone, aoneahsan, a1ahsan, zaions, aoneahsan.com, zaions.com, ahsan projects, zaions projects, zaions products, ahsan products';
+const keywords = (own) => escape([...own, OWNER_KEYWORDS].join(', '));
+
 const count = { pages: 0, files: 0 };
 const lost = join(folder, '404.html');
 if (existsSync(lost)) {
@@ -148,7 +159,10 @@ for (const page of pages) {
   const add = [];
   const file = (path) => path && existsSync(join(folder, path));
   if (lacks(/property=["']?og:site_name/i)) add.push(`<meta property="og:site_name" content="${escape(kind === 'docs' ? `${facts.name} Docs` : facts.name)}">`);
-  if (lacks(/name=["']?author["'\s]/i)) add.push(`<meta name="author" content="${escape(facts.author.name)}">`);
+  if (lacks(/name=["']?author["'\s]/i)) add.push(`<meta name="author" content="${escape(`${facts.author.name} (aoneahsan)`)}">`);
+  const listed = html.match(/<meta\b[^>]*\bname=["']?keywords\b[^>]*>/i)?.[0];
+  if (!listed) add.push(`<meta name="keywords" content="${keywords([facts.primaryKeyword, ...(facts.secondaryKeywords ?? [])].slice(0, 6))}">`);
+  else if (!listed.includes(OWNER_KEYWORDS)) html = html.replace(listed, () => `<meta name="keywords" content="${keywords([(listed.match(/content=(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i) ?? []).slice(1).find(Boolean) ?? ''].filter(Boolean))}">`);
   if (lacks(/name=["']?theme-color/i) && facts.themeColor) add.push(`<meta name="theme-color" content="${facts.themeColor}">`);
   if (lacks(/rel=["']?apple-touch-icon/i) && file(site.touchIcon)) add.push(`<link rel="apple-touch-icon" href="${site.touchIcon}">`);
   if (lacks(/rel=["']?manifest/i) && file(site.touchIcon)) add.push('<link rel="manifest" href="/site.webmanifest">');
