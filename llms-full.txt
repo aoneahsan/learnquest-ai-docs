@@ -168,27 +168,27 @@ Try a first stop
 
 Source: https://learnqai-docs.aoneahsan.com/compare/
 
-Keep the learning goal. Start a LearnQuest account as a guide, choose a land, and try one stop with your child. The notes below show each provider's published price and features as checked on 20 December 2026. Another app's account, purchases, and progress do not transfer.
+Keep the learning goal. Start a LearnQuest account as a guide, choose a land, and try one stop with your child. The notes below show each provider's published price and features as checked on 31 December 2026. Another app's account, purchases, and progress do not transfer.
 
-- Khan Academy Kids — A free early-learning app with books, games and lessons for ages 2–8.
+- Khan Academy Kids : A free early-learning app with books, games and lessons for ages 2–8.
 
-- ABCmouse — An early-learning program with reading and math paths.
+- ABCmouse : An early-learning program for ages 2–8 with reading, math, science and art activities.
 
-- Prodigy — A fantasy-style game built around math and English practice.
+- Prodigy : A fantasy-style game built around math and English practice.
 
-- IXL — A Pre-K–12 skill practice platform for families and classrooms.
+- IXL : A Pre-K–12 skill practice platform for families and classrooms.
 
-- SplashLearn — Math and reading games, worksheets and books for children.
+- SplashLearn : Math and reading games, worksheets and books for children.
 
-- Reading Eggs — A reading program that also offers math through Mathseeds.
+- Reading Eggs : A reading program that also offers math through Mathseeds.
 
-- Starfall — Early reading and math activities with home and educator memberships.
+- Starfall : Early reading and math activities with home and educator memberships.
 
-- Epic — A digital library with read-aloud books and reading progress.
+- Epic : A digital library of books, audiobooks and learning videos with reading progress.
 
-- Adventure Academy — An educational virtual world for children aged 8–13.
+- Adventure Academy : An online learning world with a curriculum built for grades 2 to 5.
 
-- Duolingo ABC — A free reading app with phonics, handwriting and stories.
+- Duolingo ABC : A free reading app with phonics, sight words and stories.
 
 ## Where to begin in LearnQuest
 
@@ -201,7 +201,7 @@ Keep the learning goal. Start a LearnQuest account as a guide, choose a land, an
 Check each provider's dated source before changing a paid plan. Prices can change at checkout.
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -209,22 +209,31 @@ Last updated on Dec 20, 2026
 
 Source: https://learnqai-docs.aoneahsan.com/compare/abcmouse/
 
-An early-learning program with reading and math paths. Choose ABCmouse for its early-years reading and math paths. Choose LearnQuest when a child needs quests beyond the early years and a guide wants classroom tools.
+An early-learning program for ages 2–8 with reading, math, science and art activities. Choose ABCmouse for a large early-years library for ages 2–8 that covers reading, math, science and art, and keeps working without internet once installed. Choose LearnQuest when a child needs quests beyond the early years, with a daily play limit a parent sets.
 
-Last checked: 20 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
+Last checked: 31 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
 
 ## What does ABCmouse cost?
 
-Premium monthly: $14.99 per month. Website price before applicable tax.
+- Membership is paid. We found no price on the public pages we could open.
+
+- Free daily activities: free. A daily set of activities in the app; premium opens the rest.
 
 See current LearnQuest plans . Plans may change, so check the provider's offer before paying.
 
-## Which learning work is documented?
+## What does each one offer?
 
-Learning work | ABCmouse | LearnQuest |
-Math practice | Documented | Documented |
-Reading practice | Documented | Documented |
-Teacher or classroom tools | Not stated on the pages we checked | Documented |
+| ABCmouse | LearnQuest |
+Ages | 2–8 | 1–15 |
+Math practice | Yes | Yes |
+Reading practice | Yes | Yes |
+Teacher or classroom tools | Not stated | Yes |
+Science | Yes | Yes |
+Coding | Partly: the listing names coding basics | Yes |
+A daily play limit set by a parent | Not stated | Yes |
+Progress a parent can read | Yes | Yes |
+Works without internet | Yes | Partly: quests you saved on the device play without internet |
+Free of third-party ads | Yes | Yes |
 
 ## How do you begin here?
 
@@ -237,12 +246,12 @@ Teacher or classroom tools | Not stated on the pages we checked | Documented |
 ## Sources checked
 
 -
-Official source 1
+apps.apple.com
 
 See every comparison .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -250,22 +259,29 @@ Last updated on Dec 20, 2026
 
 Source: https://learnqai-docs.aoneahsan.com/compare/adventure-academy/
 
-An educational virtual world for children aged 8–13. Choose Adventure Academy if a shared virtual world suits your 8–13-year-old. Choose LearnQuest when you want shorter sessions and guide-set boundaries.
+An online learning world with a curriculum built for grades 2 to 5. Choose Adventure Academy if your child wants a shared online world to learn in with other players, with chat a parent can filter or switch off. Choose LearnQuest when you want shorter sessions and guide-set boundaries.
 
-Last checked: 20 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
+Last checked: 31 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
 
 ## What does Adventure Academy cost?
 
-Monthly: $12.99 per month. Standard price before applicable tax or promotions.
+- Membership is paid. We found no price on the public pages we could open.
 
 See current LearnQuest plans . Plans may change, so check the provider's offer before paying.
 
-## Which learning work is documented?
+## What does each one offer?
 
-Learning work | Adventure Academy | LearnQuest |
-Math practice | Documented | Documented |
-Reading practice | Documented | Documented |
-Teacher or classroom tools | Not stated on the pages we checked | Documented |
+| Adventure Academy | LearnQuest |
+Ages | Grades 2–5 | 1–15 |
+Math practice | Yes | Yes |
+Reading practice | Yes | Yes |
+Teacher or classroom tools | Not stated | Yes |
+Science | Yes | Yes |
+Coding | Partly: the listing's update notes name one coding area | Yes |
+A daily play limit set by a parent | Not stated | Yes |
+Progress a parent can read | Yes | Yes |
+Works without internet | Not stated | Partly: quests you saved on the device play without internet |
+Free of third-party ads | Not stated | Yes |
 
 ## How do you begin here?
 
@@ -278,15 +294,12 @@ Teacher or classroom tools | Not stated on the pages we checked | Documented |
 ## Sources checked
 
 -
-Official source 1
-
--
-Official source 2
+apps.apple.com
 
 See every comparison .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -294,22 +307,29 @@ Last updated on Dec 20, 2026
 
 Source: https://learnqai-docs.aoneahsan.com/compare/duolingo-abc/
 
-A free reading app with phonics, handwriting and stories. Choose Duolingo ABC for focused, free early reading and handwriting practice. Choose LearnQuest when your child also wants math quests and a guide-controlled path.
+A free reading app with phonics, sight words and stories. Choose Duolingo ABC for free early reading practice with no ads or in-app purchases, playable offline. Choose LearnQuest when your child also wants math quests and a guide-controlled path.
 
-Last checked: 20 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
+Last checked: 31 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
 
 ## What does Duolingo ABC cost?
 
-App: free. Free to install on Google Play; the listing says there are no ads or in-app purchases.
+- App: free. Free on the App Store; the listing says there are no ads or in-app purchases.
 
 See current LearnQuest plans . Plans may change, so check the provider's offer before paying.
 
-## Which learning work is documented?
+## What does each one offer?
 
-Learning work | Duolingo ABC | LearnQuest |
-Math practice | Not stated on the pages we checked | Documented |
-Reading practice | Documented | Documented |
-Teacher or classroom tools | Not stated on the pages we checked | Documented |
+| Duolingo ABC | LearnQuest |
+Ages | Preschool to grade 2 | 1–15 |
+Math practice | Not stated | Yes |
+Reading practice | Yes | Yes |
+Teacher or classroom tools | Not stated | Yes |
+Science | Not stated | Yes |
+Coding | Not stated | Yes |
+A daily play limit set by a parent | Not stated | Yes |
+Progress a parent can read | Not stated | Yes |
+Works without internet | Yes | Partly: quests you saved on the device play without internet |
+Free of third-party ads | Yes | Yes |
 
 ## How do you begin here?
 
@@ -322,15 +342,12 @@ Teacher or classroom tools | Not stated on the pages we checked | Documented |
 ## Sources checked
 
 -
-Official source 1
-
--
-Official source 2
+apps.apple.com
 
 See every comparison .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -338,22 +355,33 @@ Last updated on Dec 20, 2026
 
 Source: https://learnqai-docs.aoneahsan.com/compare/epic/
 
-A digital library with read-aloud books and reading progress. Choose Epic when your child mainly wants a large book library and read-aloud stories. Choose LearnQuest when you also want math stops and guided quests.
+A digital library of books, audiobooks and learning videos with reading progress. Choose Epic when your child mainly wants a large library of books and audiobooks, with downloads for reading offline. Choose LearnQuest when you also want math, science and coding stops in guided quests.
 
-Last checked: 20 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
+Last checked: 31 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
 
 ## What does Epic cost?
 
-Epic Family monthly: $13.99 per month. Monthly family subscription.
+- Epic Family monthly: $13.99 per month. Monthly family subscription.
+
+- Epic Family yearly: $84.99 per year. Shown with a lower first-year offer on the day we checked.
+
+- Epic School: free. Free for educators and students during the school day.
 
 See current LearnQuest plans . Plans may change, so check the provider's offer before paying.
 
-## Which learning work is documented?
+## What does each one offer?
 
-Learning work | Epic | LearnQuest |
-Math practice | Not stated on the pages we checked | Documented |
-Reading practice | Documented | Documented |
-Teacher or classroom tools | Documented | Documented |
+| Epic | LearnQuest |
+Ages | Not stated | 1–15 |
+Math practice | Not stated | Yes |
+Reading practice | Yes | Yes |
+Teacher or classroom tools | Yes | Yes |
+Science | Not stated | Yes |
+Coding | Not stated | Yes |
+A daily play limit set by a parent | Not stated | Yes |
+Progress a parent can read | Yes | Yes |
+Works without internet | Yes | Partly: quests you saved on the device play without internet |
+Free of third-party ads | Not stated | Yes |
 
 ## How do you begin here?
 
@@ -366,15 +394,15 @@ Teacher or classroom tools | Documented | Documented |
 ## Sources checked
 
 -
-Official source 1
+www.getepic.com
 
 -
-Official source 2
+apps.apple.com
 
 See every comparison .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -382,22 +410,33 @@ Last updated on Dec 20, 2026
 
 Source: https://learnqai-docs.aoneahsan.com/compare/ixl/
 
-A Pre-K–12 skill practice platform for families and classrooms. Choose IXL for a broad Pre-K–12 skill bank across school subjects. Choose LearnQuest when your child wants short quests and you want to set play limits.
+A Pre-K–12 skill practice platform for families and classrooms. Choose IXL for a broad Pre-K–12 skill bank across math, language arts, science, social studies and Spanish. Choose LearnQuest when your child wants short quests and you want to set play limits.
 
-Last checked: 20 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
+Last checked: 31 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
 
 ## What does IXL cost?
 
-The checked membership page does not state a price.
+- Single subject: $9.95 per month. Family membership, one subject.
+
+- Combo: $15.95 per month. Family membership, two subjects.
+
+- Core subjects: $19.95 per month. Family membership, the core subjects.
 
 See current LearnQuest plans . Plans may change, so check the provider's offer before paying.
 
-## Which learning work is documented?
+## What does each one offer?
 
-Learning work | IXL | LearnQuest |
-Math practice | Documented | Documented |
-Reading practice | Documented | Documented |
-Teacher or classroom tools | Documented | Documented |
+| IXL | LearnQuest |
+Ages | Pre-K to grade 12 | 1–15 |
+Math practice | Yes | Yes |
+Reading practice | Yes | Yes |
+Teacher or classroom tools | Yes | Yes |
+Science | Yes | Yes |
+Coding | Not stated | Yes |
+A daily play limit set by a parent | Not stated | Yes |
+Progress a parent can read | Yes | Yes |
+Works without internet | Not stated | Partly: quests you saved on the device play without internet |
+Free of third-party ads | Not stated | Yes |
 
 ## How do you begin here?
 
@@ -410,12 +449,18 @@ Teacher or classroom tools | Documented | Documented |
 ## Sources checked
 
 -
-Official source 1
+www.ixl.com , page 1
+
+-
+www.ixl.com , page 2
+
+-
+apps.apple.com
 
 See every comparison .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -423,22 +468,29 @@ Last updated on Dec 20, 2026
 
 Source: https://learnqai-docs.aoneahsan.com/compare/khan-academy-kids/
 
-A free early-learning app with books, games and lessons for ages 2–8. Choose Khan Academy Kids for a free app focused on early learners aged 2–8. Choose LearnQuest if you want a wider age span, quests and guide controls in one web app.
+A free early-learning app with books, games and lessons for ages 2–8. Choose Khan Academy Kids for a free app for ages 2–8 with no ads or subscriptions, and books and games a child can download before a trip. Choose LearnQuest if you want a wider age span, with coding quests and a daily play limit a parent sets.
 
-Last checked: 20 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
+Last checked: 31 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
 
 ## What does Khan Academy Kids cost?
 
-Families: free. The mobile app is free for families.
+- Families: free. The App Store listing says it is free, with no ads and no subscriptions.
 
 See current LearnQuest plans . Plans may change, so check the provider's offer before paying.
 
-## Which learning work is documented?
+## What does each one offer?
 
-Learning work | Khan Academy Kids | LearnQuest |
-Math practice | Documented | Documented |
-Reading practice | Documented | Documented |
-Teacher or classroom tools | Documented | Documented |
+| Khan Academy Kids | LearnQuest |
+Ages | 2–8 | 1–15 |
+Math practice | Yes | Yes |
+Reading practice | Yes | Yes |
+Teacher or classroom tools | Yes | Yes |
+Science | Partly: the listing names non-fiction books on science topics | Yes |
+Coding | Not stated | Yes |
+A daily play limit set by a parent | Not stated | Yes |
+Progress a parent can read | Not stated | Yes |
+Works without internet | Yes | Partly: quests you saved on the device play without internet |
+Free of third-party ads | Yes | Yes |
 
 ## How do you begin here?
 
@@ -451,12 +503,12 @@ Teacher or classroom tools | Documented | Documented |
 ## Sources checked
 
 -
-Official source 1
+apps.apple.com
 
 See every comparison .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -466,20 +518,33 @@ Source: https://learnqai-docs.aoneahsan.com/compare/prodigy/
 
 A fantasy-style game built around math and English practice. Choose Prodigy if a long-form fantasy game is what gets your child practising math. Choose LearnQuest for shorter stops, a parent-set daily limit and a journal of finished work.
 
-Last checked: 20 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
+Last checked: 31 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
 
 ## What does Prodigy cost?
 
-Math and English content: free. Optional memberships add other content and game features.
+- Math and English content: free. Optional memberships add other content and game features.
+
+- Core membership: $58.95 per year. One subject, billed once a year.
+
+- Plus membership: $88.95 per year. Two subjects, billed once a year.
+
+- Ultra membership: $118.95 per year. Three subjects, billed once a year.
 
 See current LearnQuest plans . Plans may change, so check the provider's offer before paying.
 
-## Which learning work is documented?
+## What does each one offer?
 
-Learning work | Prodigy | LearnQuest |
-Math practice | Documented | Documented |
-Reading practice | Documented | Documented |
-Teacher or classroom tools | Documented | Documented |
+| Prodigy | LearnQuest |
+Ages | Grades 1–8 | 1–15 |
+Math practice | Yes | Yes |
+Reading practice | Yes | Yes |
+Teacher or classroom tools | Yes | Yes |
+Science | Yes | Yes |
+Coding | Not stated | Yes |
+A daily play limit set by a parent | Not stated | Yes |
+Progress a parent can read | Yes | Yes |
+Works without internet | Not stated | Partly: quests you saved on the device play without internet |
+Free of third-party ads | Not stated | Yes |
 
 ## How do you begin here?
 
@@ -492,15 +557,18 @@ Teacher or classroom tools | Documented | Documented |
 ## Sources checked
 
 -
-Official source 1
+www.prodigygame.com , page 1
 
 -
-Official source 2
+www.prodigygame.com , page 2
+
+-
+www.prodigygame.com , page 3
 
 See every comparison .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -508,22 +576,31 @@ Last updated on Dec 20, 2026
 
 Source: https://learnqai-docs.aoneahsan.com/compare/reading-eggs/
 
-A reading program that also offers math through Mathseeds. Choose Reading Eggs for a reading-led program with a large book library. Choose LearnQuest for short quests across lands and a journal your guide can review.
+A reading program that also offers math through Mathseeds. Choose Reading Eggs for a reading-led program for ages 2–13 with a large book library and one plan that covers up to four children. Choose LearnQuest for short quests across lands and a journal your guide can review.
 
-Last checked: 20 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
+Last checked: 31 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
 
 ## What does Reading Eggs cost?
 
-Reading & Math monthly: $13.99 per month. US home plan for up to four children.
+- Reading & Math monthly: $13.99 per month. US home plan for up to four children.
+
+- Reading & Math yearly: $99.99 per year. US home plan for up to four children, billed once a year.
 
 See current LearnQuest plans . Plans may change, so check the provider's offer before paying.
 
-## Which learning work is documented?
+## What does each one offer?
 
-Learning work | Reading Eggs | LearnQuest |
-Math practice | Documented | Documented |
-Reading practice | Documented | Documented |
-Teacher or classroom tools | Documented | Documented |
+| Reading Eggs | LearnQuest |
+Ages | 2–13 | 1–15 |
+Math practice | Yes | Yes |
+Reading practice | Yes | Yes |
+Teacher or classroom tools | Yes | Yes |
+Science | Not stated | Yes |
+Coding | Not stated | Yes |
+A daily play limit set by a parent | Not stated | Yes |
+Progress a parent can read | Yes | Yes |
+Works without internet | No: the App Store listing gives a wireless internet connection as a minimum requirement | Partly: quests you saved on the device play without internet |
+Free of third-party ads | Not stated | Yes |
 
 ## How do you begin here?
 
@@ -536,15 +613,18 @@ Teacher or classroom tools | Documented | Documented |
 ## Sources checked
 
 -
-Official source 1
+readingeggs.com, page 1
 
 -
-Official source 2
+readingeggs.com, page 2
+
+-
+apps.apple.com
 
 See every comparison .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -552,22 +632,29 @@ Last updated on Dec 20, 2026
 
 Source: https://learnqai-docs.aoneahsan.com/compare/splashlearn/
 
-Math and reading games, worksheets and books for children. Choose SplashLearn for a structured math and reading program with live classes. Choose LearnQuest if you want child-sized quests alongside parent and teacher guide controls.
+Math and reading games, worksheets and books for children. Choose SplashLearn for a structured math and reading program from preschool to grade 5, with progress tracking for parents. Choose LearnQuest if you want child-sized quests alongside parent and teacher guide controls.
 
-Last checked: 20 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
+Last checked: 31 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
 
 ## What does SplashLearn cost?
 
-The provider shows current prices after sign-in.
+- Free to download. The App Store listing shows memberships from $7.99 to $11.99 a month and from $69.99 to $89.99 a year.
 
 See current LearnQuest plans . Plans may change, so check the provider's offer before paying.
 
-## Which learning work is documented?
+## What does each one offer?
 
-Learning work | SplashLearn | LearnQuest |
-Math practice | Documented | Documented |
-Reading practice | Documented | Documented |
-Teacher or classroom tools | Documented | Documented |
+| SplashLearn | LearnQuest |
+Ages | 2–11 | 1–15 |
+Math practice | Yes | Yes |
+Reading practice | Yes | Yes |
+Teacher or classroom tools | Yes | Yes |
+Science | Not stated | Yes |
+Coding | Not stated | Yes |
+A daily play limit set by a parent | Not stated | Yes |
+Progress a parent can read | Yes | Yes |
+Works without internet | Not stated | Partly: quests you saved on the device play without internet |
+Free of third-party ads | Yes | Yes |
 
 ## How do you begin here?
 
@@ -580,15 +667,15 @@ Teacher or classroom tools | Documented | Documented |
 ## Sources checked
 
 -
-Official source 1
+apps.apple.com
 
 -
-Official source 2
+www.splashlearn.com
 
 See every comparison .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -596,22 +683,31 @@ Last updated on Dec 20, 2026
 
 Source: https://learnqai-docs.aoneahsan.com/compare/starfall/
 
-Early reading and math activities with home and educator memberships. Choose Starfall for early reading activities and a low-cost annual home membership. Choose LearnQuest if your guide needs progress records and quests for older children too.
+Early reading and math activities with home and educator memberships. Choose Starfall for early reading activities that stay free, no advertising and a low-cost annual home membership. Choose LearnQuest if your guide needs progress records and quests for older children too.
 
-Last checked: 20 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
+Last checked: 31 December 2026. “Not stated” means the pages we checked did not answer that question; it does not mean the feature is absent.
 
 ## What does Starfall cost?
 
-Home membership: $35.00 per year. One family household.
+- Home membership: $35.00 per year. One family household.
+
+- Learn to Read: free. The learn-to-read program is free for every child.
 
 See current LearnQuest plans . Plans may change, so check the provider's offer before paying.
 
-## Which learning work is documented?
+## What does each one offer?
 
-Learning work | Starfall | LearnQuest |
-Math practice | Documented | Documented |
-Reading practice | Documented | Documented |
-Teacher or classroom tools | Documented | Documented |
+| Starfall | LearnQuest |
+Ages | Pre-K to grade 5 | 1–15 |
+Math practice | Yes | Yes |
+Reading practice | Yes | Yes |
+Teacher or classroom tools | Yes | Yes |
+Science | Not stated | Yes |
+Coding | Not stated | Yes |
+A daily play limit set by a parent | Not stated | Yes |
+Progress a parent can read | Not stated | Yes |
+Works without internet | No: the App Store listing says the app requires an internet connection | Partly: quests you saved on the device play without internet |
+Free of third-party ads | Yes | Yes |
 
 ## How do you begin here?
 
@@ -624,12 +720,18 @@ Teacher or classroom tools | Documented | Documented |
 ## Sources checked
 
 -
-Official source 1
+store.starfall.com
+
+-
+www.starfall.com
+
+-
+apps.apple.com
 
 See every comparison .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 31, 2026
 
 ---
 
