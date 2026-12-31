@@ -1,0 +1,38 @@
+{
+  "title": {
+    "message": "LearnQuest",
+    "description": "The title in the navbar"
+  },
+  "logo.alt": {
+    "message": "LearnQuest का लोगो",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.Docs": {
+    "message": "गाइड",
+    "description": "Navbar item with label Docs"
+  },
+  "item.label.Quick Start": {
+    "message": "झटपट शुरुआत",
+    "description": "Navbar item with label Quick Start"
+  },
+  "item.label.Get LearnQuest": {
+    "message": "LearnQuest पाएँ",
+    "description": "Navbar item with label Get LearnQuest"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub",
+    "description": "Navbar item with label GitHub"
+  },
+  "item.label.Web app: open it in any browser": {
+    "message": "वेब ऐप: किसी भी ब्राउज़र में खोलें",
+    "description": "Navbar item with label Web app: open it in any browser"
+  },
+  "item.label.Help docs: you’re reading them": {
+    "message": "सहायता गाइड: आप इसे ही पढ़ रहे हैं",
+    "description": "Navbar item with label Help docs: you’re reading them"
+  },
+  "item.label.All the ways to get it": {
+    "message": "इसे पाने के सारे तरीके",
+    "description": "Navbar item with label All the ways to get it"
+  }
+}

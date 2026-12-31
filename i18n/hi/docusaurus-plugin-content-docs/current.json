@@ -1,0 +1,30 @@
+{
+  "version.label": {
+    "message": "अगला",
+    "description": "The label for version current"
+  },
+  "sidebar.mainSidebar.category.Getting Started": {
+    "message": "शुरुआत करें",
+    "description": "The label for category 'Getting Started' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Features": {
+    "message": "सुविधाएँ",
+    "description": "The label for category 'Features' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Guides": {
+    "message": "गाइड",
+    "description": "The label for category 'Guides' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Connect another app": {
+    "message": "दूसरा ऐप जोड़ें",
+    "description": "The label for category 'Connect another app' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.White-label and licensing": {
+    "message": "व्हाइट-लेबल और लाइसेंस",
+    "description": "The label for category 'White-label and licensing' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Compare learning apps": {
+    "message": "सीखने वाले ऐप की तुलना करें",
+    "description": "The label for category 'Compare learning apps' in sidebar 'mainSidebar'"
+  }
+}
