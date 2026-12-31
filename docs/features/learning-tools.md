@@ -11,7 +11,7 @@ description: "Phonics cards, a fraction calculator, a map of the planets and mor
 
 LearnQuest hosts 38 of them. Twelve more, such as the word counter and the periodic table, open on [ZTools](https://ztools.zaions.com/), our sister site. Their cards say “On ZTools”.
 
-The tools sit beside the quests. A child can try a fraction tool, for example, then return to a Number Land stop that uses the same idea. Tool pages explain what is entered and what stays on the device.
+The tools sit beside the quests. A child can try a fraction tool, for example, then return to a Number Peaks stop that uses the same idea. Tool pages explain what is entered and what stays on the device.
 
 ## Do tools save progress?
 

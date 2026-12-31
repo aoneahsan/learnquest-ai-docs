@@ -1,0 +1,463 @@
+{
+  "rentparty": {
+    "title": "Rent Party: una noche de juegos en familia con pausa",
+    "intro": "Rent Party es un juego de comprar y negociar propiedades en una pantalla. Un teléfono da la vuelta a la mesa, la hora de dormir detiene la partida y la misma partida sigue ahí el próximo fin de semana.",
+    "sections": [
+      {
+        "heading": "¿Qué pasa cuando llega antes la hora de dormir?",
+        "body": "Pones pausa. Las escrituras y el dinero se quedan exactamente donde estaban, aunque falten días para el siguiente turno. Nadie tiene que fotografiar el tablero ni discutir de quién era esa calle."
+      },
+      {
+        "heading": "¿Quién puede jugar si solo hay dos personas en casa?",
+        "body": "Las sillas vacías pueden ser para personajes que maneja el juego. También puede unirse un primo de otra ciudad, porque una sala en línea se abre con un código. Alrededor de una mesa, basta con pasarse un solo teléfono."
+      },
+      {
+        "heading": "¿Alguien tiene que ser el banco?",
+        "body": "No. El juego calcula alquileres, subastas, construcciones e hipotecas, así que un jugador más pequeño puede seguir lo que cuesta cada decisión mientras uno mayor planea dos turnos adelante."
+      }
+    ]
+  },
+  "lifewell": {
+    "title": "LifeWell: donde se guardan las historias de la familia",
+    "intro": "LifeWell guarda a las personas de tu vida y los momentos que les pertenecen. Un diario de aprendizaje muestra qué practicó un niño; este es el lugar para recordar quién era ese verano.",
+    "sections": [
+      {
+        "heading": "¿Qué guardaría aquí una madre o un padre?",
+        "body": "Una página para cada persona que importa, con lo que te contó y lo que le gusta. El chiste del auto, la primera credencial de la biblioteca, el nombre del oso: cosas pequeñas por las que ningún informe escolar pregunta."
+      },
+      {
+        "heading": "¿Cómo se unen las generaciones?",
+        "body": "En un árbol familiar que crece con la familia. Un niño que trabaja en el tema “mi familia” puede ver cuál es el lugar de una tía abuela antes de preguntar cómo era."
+      },
+      {
+        "heading": "¿Tenemos que usarlo todo?",
+        "body": "No. Las partes de salud, mente y etapas de la vida aparecen solo si las quieres. Funciona en la web y en Android, y lo que guardas se puede volver a exportar."
+      }
+    ],
+    "description": "LifeWell guarda a las personas de tu vida y los momentos que les pertenecen. Un diario muestra qué practicó un niño; esto guarda quién era ese verano."
+  },
+  "native-update": {
+    "title": "Native Update: para quien crea apps en la familia",
+    "intro": "Native Update es para quienes hacen apps, no para los niños que las usan. Si la app de la escuela o la del club está a tu cargo, envía un arreglo a las copias ya instaladas.",
+    "sections": [
+      {
+        "heading": "¿Qué me ahorra?",
+        "body": "La espera entre corregir un error y que la gente tenga la corrección. Una actualización firmada llega a las copias instaladas de la app, así que el horario roto del lunes no tiene que seguir roto hasta que termine la revisión de una tienda."
+      },
+      {
+        "heading": "¿Cuánto cuidado permite una publicación?",
+        "body": "Envíala a un porcentaje de personas, observa y después amplíala. Si algo está mal, reviértela. Es un hábito que vale la pena enseñar a cualquier estudiante que esté por publicar su primera app."
+      },
+      {
+        "heading": "¿Servirá para lo que construí?",
+        "body": "Cubre proyectos de Capacitor, React Native, Flutter y Android. Todas las funciones están en el plan Gratis, así que una clase usa lo mismo que una empresa."
+      }
+    ],
+    "description": "Native Update es para quienes hacen apps. Si la app de la escuela o la del club está a tu cargo, envía un arreglo a las copias ya instaladas."
+  },
+  "aoneahsan-portfolio": {
+    "title": "Ahsan Mahmood: el desarrollador que creó LearnQuest",
+    "intro": "Ahsan Mahmood es desarrollador full-stack en Lahore, y LearnQuest es uno de los productos que diseñó, construyó y publicó. Su propio sitio muestra los demás.",
+    "sections": [
+      {
+        "heading": "¿Quién lo contrata?",
+        "body": "Personas de cualquier parte del mundo que necesitan software: una app web, una app para Android o una extensión de navegador. Un tutor con una idea y una empresa con una fecha límite empiezan igual, con una llamada."
+      },
+      {
+        "heading": "¿Qué entrega?",
+        "body": "El repositorio del código con toda su historia y un README que permite a un segundo desarrollador continuar. Los errores informados en los primeros treinta días se corrigen sin costo."
+      },
+      {
+        "heading": "¿Cuánto tiempo lleva en esto?",
+        "body": "Publica software de producción desde enero de 2018. La línea de tiempo de LearnQuest está en nuestra página sobre el desarrollador, con fechas."
+      }
+    ]
+  },
+  "labflow": {
+    "title": "LabFlow: qué hace un laboratorio con una muestra",
+    "intro": "LabFlow es el software con el que funciona un laboratorio de diagnóstico. Los niños preguntan a dónde va el tubo, y esta es buena parte de la respuesta.",
+    "sections": [
+      {
+        "heading": "Entonces, ¿a dónde va el tubo?",
+        "body": "De la orden a la mesa de trabajo y de ahí al resultado. El propio sistema del laboratorio lo sigue todo el camino, y por eso una muestra tomada por la mañana sigue siendo la muestra del mismo paciente por la tarde."
+      },
+      {
+        "heading": "¿Quién revisa la respuesta?",
+        "body": "Una segunda persona tiene que aprobar el resultado antes de que salga del laboratorio. Si un valor es crítico, el software pide antes que se registre un aviso urgente. Resulta que revisar el trabajo también es tarea de adultos."
+      },
+      {
+        "heading": "¿Y si después se encuentra un error?",
+        "body": "La corrección se convierte en una versión nueva, y la primera se conserva. Un informe compartido con una familia se abre como una sola página fija, vence después de un tiempo definido y se puede retirar."
+      }
+    ],
+    "description": "LabFlow es el software con el que funciona un laboratorio de diagnóstico. Los niños preguntan a dónde va el tubo, y esta es buena parte de la respuesta."
+  },
+  "video-controls-plus": {
+    "title": "Video Controls Plus: para clases en video que van muy rápido",
+    "intro": "Video Controls Plus agrega controles de verdad a los videos de una página web. Se gana su lugar la primera vez que un video de ciencias explica algo una sola vez, a toda velocidad, y sigue de largo.",
+    "sections": [
+      {
+        "heading": "Mi hijo dice que va muy rápido. ¿Qué hago?",
+        "body": "Baja la velocidad hasta que las palabras se puedan seguir, o elige dos puntos y deja que esa parte se repita. Muchas veces, oír cuatro veces un paso de la división larga es todo lo que faltaba."
+      },
+      {
+        "heading": "¿Y si el sonido es malo?",
+        "body": "El audio bajo se puede subir hasta el 400 por ciento. Eso ayuda con una grabación vieja de clase y con esa persona que habló demasiado lejos del micrófono."
+      },
+      {
+        "heading": "¿Podemos tomar notas?",
+        "body": "Sí, y cada nota recuerda el momento del video en que se escribió. Repasar para un examen se vuelve cuestión de abrir la nota y llegar al segundo exacto."
+      }
+    ],
+    "description": "Video Controls Plus agrega controles de verdad a los videos de una página web. Se gana su lugar cuando un video explica algo una sola vez y sigue de largo."
+  },
+  "ztools": {
+    "title": "ZTools: el cajón de herramientas pequeñas para la tarea",
+    "intro": "ZTools reúne más de quinientas herramientas pequeñas en un solo sitio. Las herramientas gratis de LearnQuest le enseñan algo a un niño; estas le resuelven un pendiente a una persona adulta.",
+    "sections": [
+      {
+        "heading": "¿Cuándo lo abriría una madre o un padre?",
+        "body": "A las nueve de la noche, cuando el proyecto hay que entregarlo en otro tipo de archivo. Ahí están los conversores, formateadores, codificadores y generadores, un trabajo por página."
+      },
+      {
+        "heading": "¿Hay algo para el salón de clases?",
+        "body": "El selector al azar es justo. Pega la lista de la clase y saca uno o varios nombres, ahí mismo en el navegador. Nadie puede decir que elegiste a su amigo."
+      },
+      {
+        "heading": "¿A dónde va nuestro archivo?",
+        "body": "Muchas herramientas hacen todo el trabajo dentro de tu navegador. Otras necesitan un servidor, y lo dicen en la página. Lo sabes antes de agregar nada."
+      }
+    ]
+  },
+  "windowsweep": {
+    "title": "windowsweep: espacio en la PC de la familia",
+    "intro": "windowsweep libera espacio en disco en una computadora con Windows. En un equipo que comparte toda la casa, lo que más importa es lo que se niega a tocar.",
+    "sections": [
+      {
+        "heading": "¿Podría borrar las fotos de los niños?",
+        "body": "No elige por ti ninguno de tus archivos grandes o viejos. Los documentos, las contraseñas guardadas y los perfiles del navegador se rechazan sin más. Un archivo personal tendrías que elegirlo tú, fila por fila."
+      },
+      {
+        "heading": "Entonces, ¿qué elimina?",
+        "body": "Restos: cachés de navegadores, apps y compilaciones, y lo que dejan las actualizaciones de Windows. Primero nombra cada ruta, así que puedes leer la lista como leerías la de una maleta."
+      },
+      {
+        "heading": "¿Puedo solo mirar?",
+        "body": "Claro que sí. El simulacro no elimina nada. Inícialo desde una terminal con npx, o usa la app de escritorio si una ventana negra te pone nervioso."
+      }
+    ],
+    "description": "windowsweep libera espacio en disco en una computadora con Windows. En un equipo que comparte toda la casa, lo que más importa es lo que se niega a tocar."
+  },
+  "achat": {
+    "title": "AchatAI: un grupo de la clase sin lista de teléfonos",
+    "intro": "AchatAI es una app de mensajes para las personas que tú eliges. Es para adultos. En LearnQuest, los niños envían sellos y ánimos, nunca mensajes.",
+    "sections": [
+      {
+        "heading": "¿Cómo me encuentran los demás padres?",
+        "body": "Por tu nombre de usuario, un enlace de invitación o un código QR. Pon el código en el tablero de avisos el día de la reunión de padres, y nadie tendrá que escribir su número en una hoja que pasa de mano en mano."
+      },
+      {
+        "heading": "¿Necesitamos grupos separados?",
+        "body": "Los chats, los grupos y las comunidades comparten una sola app. Ahí pueden convivir los cuatro del auto compartido y los noventa de todo un grado, sin que unos tengan que oír a los otros."
+      },
+      {
+        "heading": "¿Y si alguien no quiere registrarse?",
+        "body": "Abre una sala anónima. No necesita cuenta, y es ideal para un plan de una sola vez, como quién lleva el pastel. Los mensajes esperan a quien no tenga conexión."
+      }
+    ]
+  },
+  "clearhire": {
+    "title": "ClearHire: para volver al trabajo después de criar",
+    "intro": "ClearHire ayuda con el papeleo de encontrar trabajo. Después de unos años en casa, la línea más difícil de escribir suele ser la última antes de la pausa.",
+    "sections": [
+      {
+        "heading": "¿Cómo demuestro que el trabajo anterior fue real?",
+        "body": "Pregúntale a la empresa. Un antiguo empleador puede confirmar la empresa, el puesto y las fechas, y su respuesta aparece junto a esa línea. Habla por ti sobre los años anteriores a llevar niños a la escuela."
+      },
+      {
+        "heading": "¿Y si no sé por dónde empezar?",
+        "body": "Empieza con una de las herramientas gratis de empleo. La calculadora de sueldos te dice cuánto pedir, y el creador de currículums convierte tus respuestas en archivos PDF y DOCX de verdad."
+      },
+      {
+        "heading": "¿Lo verá mi escuela o mi jefe actual?",
+        "body": "No hasta que lo publiques. Hasta entonces, tu perfil y el enlace a tu currículum son privados, y el registro de postulaciones es siempre solo para ti."
+      }
+    ]
+  },
+  "netcage": {
+    "title": "NetCage: una hora de silencio para una sola app",
+    "intro": "NetCage impide que una app de Android que tú eliges llegue a internet, mientras todo lo demás sigue conectado. Es un paso más pequeño y más amable que quitar el teléfono.",
+    "sections": [
+      {
+        "heading": "¿Cómo es la hora de la tarea?",
+        "body": "Un perfil con días y horas. De cinco a seis, los días de escuela, la app de videos no puede conectarse, el diccionario sí, y a las seis todo vuelve a la normalidad sin que nadie tenga que pedirlo."
+      },
+      {
+        "heading": "¿Funciona fuera de casa?",
+        "body": "Una regla puede abarcar el wifi, los datos móviles o los dos. Elige los dos si el teléfono viaja a casa de los abuelos."
+      },
+      {
+        "heading": "¿Lee lo que hace mi hijo?",
+        "body": "No. Ve una dirección y un puerto, nunca lo que hay dentro. Tampoco es un bloqueador de anuncios ni un programa de vigilancia, así que hablen de la regla antes de ponerla."
+      }
+    ]
+  },
+  "habitforge": {
+    "title": "HabitForge: algo tuyo para cada día",
+    "intro": "HabitForge dibuja un hábito como una cuerda. Los niños notan lo que los adultos repiten, así que ayuda tener algo propio que mantener junto a lo suyo.",
+    "sections": [
+      {
+        "heading": "¿Por qué una cuerda?",
+        "body": "Porque muestra toda la historia. Se hace más gruesa cada día que registras y se deshilacha donde te detuviste, y la parte que ya hiciste sigue firme."
+      },
+      {
+        "heading": "¿Y si me salto un día?",
+        "body": "Entonces te saltaste un día. No vuelves a cero. Un martes perdido no debería costarle a nadie su lunes."
+      },
+      {
+        "heading": "¿Podemos hacerlo juntos?",
+        "body": "Tus amigos pueden unirse a un reto contigo, y eso funciona para dos padres y una novela sin leer. Hay una tabla de posiciones, y puedes salir de ella cuando quieras."
+      }
+    ]
+  },
+  "empora": {
+    "title": "Empora: para padres con una tienda pequeña",
+    "intro": "Empora es un plugin de WordPress para tiendas hechas con WooCommerce. Si vendes juguetes hechos a mano o atiendes por las noches la tienda en línea de la escuela, reemplaza toda una repisa de complementos sueltos.",
+    "sections": [
+      {
+        "heading": "¿Qué puedo dejar apagado?",
+        "body": "Todo lo que no necesites. El plugin trae muchos módulos y cada tienda enciende los pocos que usa. Una página con doce gorros y una tabla de tallas no necesita los demás."
+      },
+      {
+        "heading": "¿Qué ofrece a una tienda muy pequeña?",
+        "body": "Los filtros, las listas de deseos y la comparación de productos son módulos gratis, y los gratis funcionan sin licencia. Una abuela puede tener una lista de deseos de cumpleaños sin llamarte para preguntar cómo."
+      },
+      {
+        "heading": "¿Dónde lo administro?",
+        "body": "Las licencias y las tiendas conectadas están en un panel web. La tienda en sí se queda en WordPress, donde la dejaste."
+      }
+    ],
+    "description": "Empora es un plugin de WordPress para tiendas con WooCommerce. Para juguetes hechos a mano o la tienda de la escuela, reemplaza una repisa de complementos."
+  },
+  "trizlink": {
+    "title": "Trizlink: un enlace que cabe en una carta escolar",
+    "intro": "Trizlink crea enlaces cortos en los que tú eliges las últimas palabras. Quien haya copiado una dirección web larga de una nota en papel al teléfono entenderá para qué sirve.",
+    "sections": [
+      {
+        "heading": "¿Para qué querría uno un docente?",
+        "body": "Porque las páginas de clase se mudan. Cambia a dónde lleva el enlace y la dirección impresa sigue funcionando, así que la carta de septiembre pegada en el refrigerador sigue siendo correcta en mayo."
+      },
+      {
+        "heading": "¿Y los abuelos con un teléfono?",
+        "body": "Cada enlace tiene su propio código QR. Imprímelo junto a las palabras y podrán apuntar la cámara en vez de escribir."
+      },
+      {
+        "heading": "¿Puedo juntar varios enlaces?",
+        "body": "Una página de perfil los reúne en un solo lugar: la lista de lecturas, el formulario del paseo, la página para unirse a la clase en LearnQuest. Es gratis en la web y en Android."
+      }
+    ]
+  },
+  "callvault": {
+    "title": "CallVault: vuelve a escuchar esa llamada",
+    "intro": "CallVault graba tus propias llamadas en un teléfono Android. Ayuda en esos días en que las fechas del paseo, del dentista y de la reunión de padres llegan todas por teléfono.",
+    "sections": [
+      {
+        "heading": "¿Puedo encontrar una llamada entre muchas?",
+        "body": "Sí. Busca en la biblioteca, abre la llamada y agrega una nota como “dinero del paseo, viernes”. Una grabación se puede exportar si otra persona necesita oírla."
+      },
+      {
+        "heading": "¿Quién más tiene las grabaciones?",
+        "body": "De forma predeterminada se quedan en tu teléfono. Existe una copia de seguridad privada en la nube, y está desactivada hasta que tú la actives."
+      },
+      {
+        "heading": "¿Siempre está permitido?",
+        "body": "Depende de dónde vivas. En muchos lugares hay que avisar a la otra persona, así que dilo al empezar la llamada. También depende de la fuente de audio que tu teléfono ponga a disposición."
+      }
+    ],
+    "description": "CallVault graba tus propias llamadas en un teléfono Android, para los días en que las fechas del paseo, del dentista y de la reunión llegan por teléfono."
+  },
+  "pregnancypal": {
+    "title": "PregnancyPal: cuando la familia está por crecer",
+    "intro": "PregnancyPal lleva un solo registro antes, durante y después de un embarazo. Es para la persona adulta que espera un bebé, en días en que hay mucho que recordar.",
+    "sections": [
+      {
+        "heading": "¿Qué se anota?",
+        "body": "Las consultas, los medicamentos, las pataditas y, más adelante, las tomas, todo junto. La presión arterial y los síntomas también tienen su lugar, para que una semana ajetreada con un hijo mayor no se trague los detalles."
+      },
+      {
+        "heading": "¿Mi pareja puede seguirlo?",
+        "body": "Ve lo que tú decides compartir. Las fechas de las citas se pueden compartir mientras tus propias notas siguen siendo tuyas."
+      },
+      {
+        "heading": "¿Da consejos médicos?",
+        "body": "Sugiere; quien aconseja es tu médico. Hay una página para las preguntas que quieres hacer, muy útil cuando llegan a las dos de la mañana."
+      }
+    ]
+  },
+  "tilawah": {
+    "title": "Tilawah: recitación que se acomoda a la semana escolar",
+    "intro": "Tilawah enseña recitación del Corán con lecciones grabadas y sesiones en vivo. Para una familia que ya le reserva una hora, las lecciones pueden acomodarse al día de escuela.",
+    "sections": [
+      {
+        "heading": "¿Cómo participa un niño más pequeño?",
+        "body": "Una madre o un padre administra el perfil. Tú te ocupas de la cuenta y las reservas, y quien aprende se dedica a la lección."
+      },
+      {
+        "heading": "¿Son solo videos?",
+        "body": "No. Los cursos grabados abarcan Tajweed y Tafseer y recuerdan por dónde ibas. Para la parte que necesita un oído, un docente escucha tu recitación, uno a uno."
+      },
+      {
+        "heading": "Vivimos lejos del docente. ¿Importa?",
+        "body": "Los horarios de las sesiones aparecen en tu propia zona horaria, así que las cuatro de la tarde, después de la escuela, son tus cuatro de la tarde."
+      }
+    ],
+    "description": "Tilawah enseña recitación del Corán con lecciones grabadas y sesiones en vivo, que se acomodan al día de escuela y a la hora de la familia."
+  },
+  "macleanup": {
+    "title": "macleanup: una limpieza que primero puedes leer",
+    "intro": "macleanup ordena una Mac en veintiocho secciones numeradas. Piensa en un libro de capítulos cortos: lee uno, decide y sigue.",
+    "sections": [
+      {
+        "heading": "¿Y si no sé de tecnología?",
+        "body": "Lee antes de ejecutar. Cada sección puede decirte qué eliminaría, y un simulacro no borra ningún archivo, así que mirar solo cuesta unos minutos."
+      },
+      {
+        "heading": "¿Me preguntará antes?",
+        "body": "Las secciones que borran algo preguntan de forma predeterminada. Algunas mueven los archivos a la Papelera y otras los eliminan para siempre, y vale la pena saberlo antes de que entren en juego las fotos de las vacaciones."
+      },
+      {
+        "heading": "¿La versión gratis tiene alguna trampa?",
+        "body": "La línea de comandos tiene licencia MIT y no tiene límites. Un estudiante mayor que aprende a usar la terminal podría leer cómo funciona, además de usarla."
+      }
+    ],
+    "description": "macleanup ordena una Mac en veintiocho secciones numeradas. Piensa en un libro de capítulos cortos: lee uno, decide qué se va y sigue."
+  },
+  "linux-cleanup": {
+    "title": "linux-cleanup: para la laptop vieja de las tareas",
+    "intro": "linux-cleanup borra archivos en caché de una computadora con Linux. Muchas laptops viejas terminan con Linux en el escritorio de un niño, y sus discos rara vez son grandes.",
+    "sections": [
+      {
+        "heading": "¿Cómo sé qué se va a ir?",
+        "body": "Muestra las rutas de caché que puede eliminar y te dice sus límites. Un análisis nunca borra, y un simulacro tampoco."
+      },
+      {
+        "heading": "¿Cómo sé qué se fue?",
+        "body": "Después de una ejecución real, la app de escritorio te da un recibo. Guárdalo, o muéstrale a un niño curioso lo que tira una computadora."
+      },
+      {
+        "heading": "¿Envía algo a otro lado?",
+        "body": "Las rutas de tus archivos nunca salen del equipo. Elige una AppImage, un .deb o la línea de comandos con npx."
+      }
+    ]
+  },
+  "waylock": {
+    "title": "Waylock: las paradas del sábado, en orden",
+    "intro": "Waylock planea en Android una ruta con varias paradas. Todavía está en pruebas internas, así que hoy no hay nada que instalar, y preferimos decirlo primero.",
+    "sections": [
+      {
+        "heading": "¿Para qué es?",
+        "body": "Un día con más de un lugar. Pone las paradas en orden y luego abre la ruta terminada en Google Maps, que da las indicaciones para conducir."
+      },
+      {
+        "heading": "¿Y si una parada tiene hora fija?",
+        "body": "La fiesta empieza a las dos, diga lo que diga el mapa. Fijar una parada mientras las otras se mueven a su alrededor está planeado, y todavía no está en la app."
+      },
+      {
+        "heading": "¿Qué puedo usar ahora?",
+        "body": "Las guías de su sitio web están abiertas para leer. Explican cómo planear un día con muchas paradas, con la app o sin ella."
+      }
+    ]
+  },
+  "capacitor-auth-manager": {
+    "title": "Capacitor Auth Manager: inicio de sesión en tu primera app",
+    "intro": "Capacitor Auth Manager es un paquete para desarrolladores. Su lugar es el escritorio de un estudiante, o de un docente, cuya primera app llegó a la pantalla que dice “Iniciar sesión”.",
+    "sections": [
+      {
+        "heading": "¿Qué hace?",
+        "body": "Le da a una app de Capacitor una sola llamada para iniciar sesión con Google. La misma llamada funciona en la web, en Android y en iOS, así que la lección trata de tu app y no de tres juegos de instrucciones."
+      },
+      {
+        "heading": "¿También necesito Firebase?",
+        "body": "No. No es una dependencia. Es una cuenta menos que configurar antes de que termine la reunión del club."
+      },
+      {
+        "heading": "¿Qué otros inicios de sesión ofrece?",
+        "body": "En la versión 4, solo Google está activado. Conviene saberlo antes de dibujar cuatro botones."
+      }
+    ],
+    "description": "Capacitor Auth Manager es un paquete para desarrolladores: para un estudiante o docente cuya primera app llegó a la pantalla de “Iniciar sesión”."
+  },
+  "eatthis": {
+    "title": "Eat This: ideas para la lonchera",
+    "intro": "Eat This te permite buscar alimentos por nutriente, por cómo te sientes o por la hora del día. Es para quien está frente al refrigerador abierto a las siete de la mañana.",
+    "sections": [
+      {
+        "heading": "¿Cómo lo uso para una lonchera?",
+        "body": "Empieza por el nutriente y mira cuánto da una porción de cada alimento. Después elige el que de verdad se va a comer, y eso solo lo sabes tú."
+      },
+      {
+        "heading": "¿Son alimentos caros?",
+        "body": "Señala una opción barata. Un buen almuerzo y un presupuesto pequeño pueden llevarse bien."
+      },
+      {
+        "heading": "¿Puede decirme si mi hijo está enfermo?",
+        "body": "No, y no lo intenta. Avisa cuando una pregunta es para un médico. Para cualquier cosa sobre la salud de un niño, empieza por ahí."
+      }
+    ]
+  },
+  "slackvault": {
+    "title": "SlackVault: conserva la historia del comité",
+    "intro": "SlackVault copia los mensajes de Slack de un equipo a un proyecto de Firebase que es del equipo. Los comités de padres cambian cada año, y lo que acordaron no debería irse con ellos.",
+    "sections": [
+      {
+        "heading": "¿Qué copia?",
+        "body": "Los mensajes, los hilos y las reacciones que tu plan de Slack todavía entrega. Se ejecuta cada quince minutos mientras el navegador está abierto y se pone al día con lo que se haya perdido."
+      },
+      {
+        "heading": "¿Podría publicar algo por accidente?",
+        "body": "No. Todos los permisos que pide son de solo lectura. Publicar, editar y borrar son cosas que simplemente no puede hacer."
+      },
+      {
+        "heading": "¿Cómo lo lee el comité del año que viene?",
+        "body": "Exporta un canal, o todo, como HTML para abrirlo en un navegador, o como JSON, CSV o Markdown. Hay un solo plan y no cuesta nada."
+      }
+    ],
+    "description": "SlackVault copia los mensajes de Slack de un equipo a un proyecto que es suyo. Los comités de padres cambian cada año; lo que acordaron no debería irse."
+  },
+  "smsapp": {
+    "title": "SMS App: avisa a todas las familias a la vez",
+    "intro": "SMS App envía un mensaje de texto a muchos números móviles comunes de Pakistán desde tu propio teléfono Android. Un centro de clases sin oficina también puede llegar a cada casa.",
+    "sections": [
+      {
+        "heading": "¿Cómo la usa un tutor?",
+        "body": "Elige las familias entre tus contactos, carga un archivo CSV o escribe los números. Escribe el texto una sola vez. No se envía nada hasta que tú lo autorizas, así que hay tiempo para volver a leer la fecha."
+      },
+      {
+        "heading": "¿Y si noto un error a la mitad?",
+        "body": "Pausa o cancela. El teléfono deja intervalos entre los mensajes, y eso te da un momento para darte cuenta; después puedes seguir desde donde te detuviste."
+      },
+      {
+        "heading": "¿Tengo que hacerlo en el teléfono?",
+        "body": "El envío ocurre ahí. Junto a la app de Android hay un panel web para los días en que un teclado es más cómodo."
+      }
+    ]
+  },
+  "strata-storage": {
+    "title": "Strata Storage: para que tu juego recuerde los puntos",
+    "intro": "Strata Storage es un paquete para desarrolladores que guarda datos detrás de una sola interfaz. LearnQuest lo usa para recordar en el dispositivo los ajustes de una familia.",
+    "sections": [
+      {
+        "heading": "¿Qué problema resuelve?",
+        "body": "Un primer juego suele olvidarlo todo cuando se cierra la página. Los navegadores ofrecen varios lugares para guardar cosas, y los teléfonos ofrecen otros. Aquí comparten un solo conjunto de comandos."
+      },
+      {
+        "heading": "¿Dónde puede guardar?",
+        "body": "En localStorage, IndexedDB o cookies en la web, y en el almacenamiento nativo en iOS y Android. No trae otros paquetes consigo, así que hay menos que explicar en clase."
+      },
+      {
+        "heading": "¿Y las cosas privadas?",
+        "body": "En un teléfono, los valores seguros van al llavero de iOS (Keychain) o se cierran con una clave de Android Keystore. Aun así, una contraseña no debe estar en un proyecto escolar."
+      }
+    ]
+  }
+}

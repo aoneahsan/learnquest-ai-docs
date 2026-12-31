@@ -1,0 +1,30 @@
+{
+  "version.label": {
+    "message": "Siguiente",
+    "description": "The label for version current"
+  },
+  "sidebar.mainSidebar.category.Getting Started": {
+    "message": "Primeros pasos",
+    "description": "The label for category 'Getting Started' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Features": {
+    "message": "Funciones",
+    "description": "The label for category 'Features' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Guides": {
+    "message": "Guías",
+    "description": "The label for category 'Guides' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Connect another app": {
+    "message": "Conectar otra app",
+    "description": "The label for category 'Connect another app' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.White-label and licensing": {
+    "message": "Marca blanca y licencias",
+    "description": "The label for category 'White-label and licensing' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Compare learning apps": {
+    "message": "Comparar apps de aprendizaje",
+    "description": "The label for category 'Compare learning apps' in sidebar 'mainSidebar'"
+  }
+}

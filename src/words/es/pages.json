@@ -1,0 +1,114 @@
+{
+  "site": {
+    "siteDescription": "Guías de las misiones, las herramientas gratis, los controles familiares, las clases y el diario de LearnQuest.",
+    "appDescription": "Misiones cortas de aprendizaje para niños de 1 a 15 años, con herramientas gratis y con padres y docentes que guían el viaje.",
+    "feedTitle": "Guías de LearnQuest",
+    "feedDescription": "Guías nuevas y actualizadas de LearnQuest, para padres y docentes.",
+    "language": "Idioma: {{name}}",
+    "months": [
+      "enero",
+      "febrero",
+      "marzo",
+      "abril",
+      "mayo",
+      "junio",
+      "julio",
+      "agosto",
+      "septiembre",
+      "octubre",
+      "noviembre",
+      "diciembre"
+    ],
+    "date": "{{month}} {{day}}, {{year}}",
+    "docsName": "Guías de LearnQuest"
+  },
+  "home": {
+    "title": "Guías para padres y docentes",
+    "description": "Guías de LearnQuest para padres y docentes: haz una primera parada, pon límites, crea una clase, lee el diario y resuelve dudas comunes.",
+    "heading": "Guías de LearnQuest",
+    "tagline": "LearnQuest convierte el aprendizaje en una misión para niños de 1 a 15 años: actividades cortas, herramientas gratis y misiones diarias, con padres y docentes que guían el viaje y ven exactamente qué se aprendió.",
+    "tryAFirstStop": "Prueba una primera parada",
+    "openLearnQuest": "Abrir LearnQuest",
+    "startHere": "Empieza aquí",
+    "start": {
+      "quick-start": {
+        "who": "Soy madre o padre",
+        "what": "Prueba una parada junto a tu hijo o hija. Toma unos dos minutos."
+      },
+      "teachers": {
+        "who": "Soy docente",
+        "what": "Crea una clase, comparte un código y asigna la primera misión."
+      },
+      "learning-tools": {
+        "who": "Solo estoy mirando",
+        "what": "Abre una herramienta gratis. Sin cuenta y sin instalar nada."
+      }
+    },
+    "guidesTitle": "Guías para las personas adultas",
+    "guides": {
+      "learning-paths": {
+        "title": "Misiones y tierras",
+        "body": "Cómo está armada una misión y cómo elegir una para la edad de tu hijo o hija."
+      },
+      "parents": {
+        "title": "Poner los límites",
+        "body": "Tierras abiertas, minutos diarios, horas de silencio y quién puede ser un amigo."
+      },
+      "track-progress": {
+        "title": "Leer el diario",
+        "body": "Qué paradas se terminaron y qué respondió tu hijo o hija."
+      },
+      "make-an-activity": {
+        "title": "Crear una actividad",
+        "body": "Escribe tus propias preguntas y pon una imagen junto a una."
+      },
+      "offline-and-themes": {
+        "title": "Paquetes para un viaje",
+        "body": "Qué funciona sin conexión y cómo cambiar la apariencia."
+      },
+      "privacy-and-safety": {
+        "title": "Cuidar a los niños",
+        "body": "Sin chat abierto, sin correo para los niños, y qué guardamos."
+      }
+    },
+    "newHere": "¿Es tu primera vez aquí? <0>Lee la página de bienvenida</0> o mira <1>cuánto cuesta cada plan</1>.",
+    "questionsTitle": "Lo que la gente pregunta primero",
+    "questions": [
+      {
+        "q": "¿LearnQuest es gratis?",
+        "a": "Sí, para empezar. El plan Gratis cubre misiones diarias para hasta dos niños, y las herramientas gratis no necesitan ninguna cuenta."
+      },
+      {
+        "q": "¿Para qué edades es?",
+        "a": "Para niños de 1 a 15 años. Cada misión muestra las edades para las que se escribió, así que puedes elegir por edad o por tierra."
+      },
+      {
+        "q": "¿Mi hijo necesita una dirección de correo?",
+        "a": "No. Tú inicias sesión con Google como persona adulta y luego agregas a un niño o una niña con su nombre de pila y una imagen. En una clase, los estudiantes se unen con un código."
+      },
+      {
+        "q": "¿Los niños pueden hablar con desconocidos?",
+        "a": "No. No hay chat. Los amigos se envían ánimos ya escritos, y antes los adultos de los dos lados aprueban la amistad."
+      },
+      {
+        "q": "¿Qué plan le conviene a una clase?",
+        "a": "Prueba una clase de hasta 30 estudiantes con Gratis. Aula lo sube a diez clases y 300 estudiantes, con informes y docentes adjuntos."
+      }
+    ],
+    "moreAnswers": "Más respuestas",
+    "lastUpdated": "Última actualización: {{date}}",
+    "developed": "Desarrollado con amor por el equipo de Zaions",
+    "aboutTheDeveloper": "Sobre el desarrollador"
+  },
+  "apps": {
+    "title": "Obtener LearnQuest: todas las maneras de abrirlo",
+    "description": "Todos los lugares donde ya puedes usar LearnQuest: la app web, que también se instala en un teléfono o una computadora, y estas guías de ayuda."
+  },
+  "about": {
+    "title": "Sobre Ahsan Mahmood, que creó LearnQuest",
+    "description": "Por qué Ahsan Mahmood creó LearnQuest, qué quiere que sea para los niños y para los adultos que los acompañan, y las fechas de su camino."
+  },
+  "ecosystem": {
+    "description": "Las otras apps, extensiones y herramientas para desarrolladores del equipo de LearnQuest, con una nota sobre cuándo le servirían a una familia o a un docente."
+  }
+}
