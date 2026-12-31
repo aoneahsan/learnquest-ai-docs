@@ -4,9 +4,9 @@ import { themes as prismThemes } from 'prism-react-renderer';
 import type { Config, LoadContext, PluginContentLoadedActions } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import facts from './seo/project.seo.json';
-import codeColorsOnDemand from './src/plugins/code-colors-on-demand';
-import feed from './src/plugins/feed';
-import guideLists from './src/plugins/guide-lists';
+import codeColorsOnDemand from './src/plugins/code-colors-on-demand.ts';
+import feed from './src/plugins/feed.ts';
+import guideLists from './src/plugins/guide-lists.ts';
 import { textChangedOn } from './src/plugins/text-dates.ts';
 
 // ---------------------------------------------------------------------------
