@@ -5,17 +5,17 @@ import Layout from '@theme/Layout';
 import { OwnLink } from '../components/ecosystem/Card';
 import owner from '../data/owner.json';
 import trail from '../data/trail.json';
-import words from '../data/words.json';
+import pages from '@words/pages.json';
+import words from '@words/words.json';
+import { longDate, useWhere } from '../components/where';
 
 const w = words.about;
 const LINKS = ['https://aoneahsan.com/projects', 'https://zaions.com', 'https://github.com/aoneahsan', 'https://www.linkedin.com/in/aoneahsan'];
-const day = new Intl.DateTimeFormat('en', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 
 const LD = {
   '@context': 'https://schema.org',
   '@type': 'AboutPage',
   name: w.crumb,
-  url: 'https://learnqai-docs.aoneahsan.com/about-developer/',
   mainEntity: { '@type': 'Person', ...owner.person, projectsUrl: undefined, worksFor: { '@type': 'Organization', name: owner.organization.name, url: owner.organization.url } },
 };
 
@@ -34,10 +34,11 @@ const linked = (line: string): ReactNode[] =>
   });
 
 export default function AboutDeveloper(): ReactNode {
+  const { full } = useWhere();
   return (
-    <Layout title="About Ahsan Mahmood, who built LearnQuest" description="Why Ahsan Mahmood built LearnQuest, what he wants it to be for children and for the grown-ups beside them, and the dates it grew by along the way.">
+    <Layout title={pages.about.title} description={pages.about.description}>
       <Head>
-        <script type="application/ld+json">{JSON.stringify(LD)}</script>
+        <script type="application/ld+json">{JSON.stringify({ ...LD, url: full('/about-developer/') })}</script>
       </Head>
       <main className="container lq-page lq-page--words">
         <h1>{w.title}</h1>
@@ -64,7 +65,7 @@ export default function AboutDeveloper(): ReactNode {
             const text = w.trail[stop.key as keyof typeof w.trail];
             return (
               <li key={stop.date}>
-                <time dateTime={stop.date}>{day.format(new Date(stop.date))}</time>
+                <time dateTime={stop.date}>{longDate(stop.date)}</time>
                 <h3>{text.title}</h3>
                 <p>{text.body}</p>
               </li>

@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import Link from '@docusaurus/Link';
-import words from '../../data/words.json';
+import words from '@words/words.json';
 import { fill, kindOf, type Product } from './roster';
 
 const w = words.ecosystem;

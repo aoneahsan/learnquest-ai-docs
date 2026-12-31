@@ -4,7 +4,8 @@ import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 import { OwnLink } from '../components/ecosystem/Card';
 import { PLATFORMS } from '../data/platforms';
-import words from '../data/words.json';
+import pages from '@words/pages.json';
+import words from '@words/words.json';
 
 const LD = {
   '@context': 'https://schema.org',
@@ -18,7 +19,7 @@ const LD = {
 
 export default function Apps(): ReactNode {
   return (
-    <Layout title="Get LearnQuest: every way to open it" description="Every place you can use LearnQuest today: the web app, which also installs on a phone or a computer, and these help docs for parents and teachers.">
+    <Layout title={pages.apps.title} description={pages.apps.description}>
       <Head>
         <script type="application/ld+json">{JSON.stringify(LD)}</script>
       </Head>
@@ -43,7 +44,7 @@ export default function Apps(): ReactNode {
           ))}
         </ul>
         <p>
-          <Link to="/getting-started/quick-start">Try a first stop</Link>
+          <Link to="/getting-started/quick-start">{pages.home.tryAFirstStop}</Link>
         </p>
       </main>
     </Layout>

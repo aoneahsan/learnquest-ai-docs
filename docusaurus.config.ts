@@ -7,6 +7,9 @@ import facts from './seo/project.seo.json';
 import codeColorsOnDemand from './src/plugins/code-colors-on-demand.ts';
 import feed from './src/plugins/feed.ts';
 import guideLists from './src/plugins/guide-lists.ts';
+import oneSitemap from './src/plugins/one-sitemap.ts';
+import words from './src/plugins/words.ts';
+import { LANGUAGES } from './src/languages.ts';
 import { textChangedOn } from './src/plugins/text-dates.ts';
 
 // ---------------------------------------------------------------------------
@@ -17,6 +20,11 @@ import { textChangedOn } from './src/plugins/text-dates.ts';
 
 const SITE_URL = 'https://learnqai-docs.aoneahsan.com';
 const APP_URL = 'https://learnqai.aoneahsan.com';
+
+// Docusaurus reads this file once per language and names the language here.
+const language = LANGUAGES.find(({ code }) => code === process.env.DOCUSAURUS_CURRENT_LOCALE) ?? LANGUAGES[0];
+const prefix = language.code === 'en' ? '/' : `/${language.code}/`;
+const { site } = JSON.parse(readFileSync(join(__dirname, 'src/words', language.code, 'pages.json'), 'utf8'));
 
 const config: Config = {
   title: 'LearnQuest',
@@ -40,7 +48,7 @@ const config: Config = {
   headTags: [
     {
       tagName: 'link',
-      attributes: { rel: 'alternate', type: 'application/rss+xml', title: 'LearnQuest Guides', href: '/feed.xml' },
+      attributes: { rel: 'alternate', type: 'application/rss+xml', title: site.feedTitle, href: `${prefix}feed.xml` },
     },
     {
       tagName: 'meta',
@@ -60,11 +68,11 @@ const config: Config = {
       innerHTML: JSON.stringify({
         '@context': 'https://schema.org',
         '@type': 'WebSite',
-        name: 'LearnQuest Guides',
-        url: SITE_URL,
+        name: site.docsName,
+        url: `${SITE_URL}${prefix}`,
         description:
-          'Guides to LearnQuest quests, free tools, family controls, classrooms and the child’s journal.',
-        inLanguage: 'en',
+          site.siteDescription,
+        inLanguage: language.code,
         publisher: {
           '@type': 'Person',
           name: 'Ahsan Mahmood',
@@ -92,7 +100,7 @@ const config: Config = {
         audience: { '@type': 'EducationalAudience', educationalRole: 'student' },
         author: { '@type': 'Person', name: 'Ahsan Mahmood', url: 'https://aoneahsan.com' },
         description:
-          'Short learning quests for children aged 1–15, with free tools and parents and teachers guiding the journey.',
+          site.appDescription,
       }),
     },
     {
@@ -115,7 +123,13 @@ const config: Config = {
     },
   ],
 
-  i18n: { defaultLocale: 'en', locales: ['en'] },
+  i18n: {
+    defaultLocale: 'en',
+    locales: LANGUAGES.map(({ code }) => code),
+    localeConfigs: Object.fromEntries(
+      LANGUAGES.map(({ code, name, dir }) => [code, { label: name, htmlLang: code, direction: dir }])
+    ),
+  },
 
   trailingSlash: true,
 
@@ -129,25 +143,27 @@ const config: Config = {
     },
   },
   plugins: [
+    words,
+    oneSitemap,
     codeColorsOnDemand,
     feed,
     guideLists,
     function productPages(context: LoadContext) {
-      const read = (file: string) => JSON.parse(readFileSync(join(context.siteDir, 'src/data', file), 'utf8'));
+      const read = (file: string) => JSON.parse(readFileSync(join(context.siteDir, 'src', file), 'utf8'));
       return {
         name: 'product-pages',
         async contentLoaded({ actions }: { actions: PluginContentLoadedActions }) {
-          const words = read('product-pages.json');
-          for (const product of read('ecosystem.json').products as { id: string }[]) {
+          const words = read(`words/${context.i18n.currentLocale}/product-pages.json`);
+          for (const product of read('data/ecosystem.json').products as { id: string }[]) {
             if (product.id === 'learnquest') continue;
             await actions.createData(`${product.id}.json`, JSON.stringify({ product, words: words[product.id] }));
             actions.addRoute({
-              path: `/ecosystem/${product.id}/`,
+              path: `${context.baseUrl}ecosystem/${product.id}/`,
               component: '@site/src/components/ecosystem/ProductPage.tsx',
               // The alias, not createData's answer: that is a path on this machine, and it would ship.
               modules: { page: `@generated/product-pages/default/${product.id}.json` },
               exact: true,
-              metadata: { sourceFilePath: 'src/data/product-pages.json' },
+              metadata: { sourceFilePath: `src/words/${context.i18n.currentLocale}/product-pages.json` },
             });
           }
         },
@@ -208,7 +224,7 @@ const config: Config = {
     image: 'img/social-card.svg',
     metadata: [
       { name: 'yandex-verification', content: 'bfb02722189028cf' },
-      { name: 'description', content: 'Guides to LearnQuest quests, free tools, family controls, classrooms and the child’s journal.' },
+      { name: 'description', content: site.siteDescription },
       { name: 'keywords', content: 'learnquest ai, kids learning app, educational games for kids, free learning activities, learning tools, kids education, gamified learning, parent dashboard, teacher dashboard, math games, reading games, learning paths, ages 1-15' },
       { name: 'author', content: 'Ahsan Mahmood' },
       { name: 'robots', content: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' },
@@ -216,7 +232,7 @@ const config: Config = {
       { name: 'twitter:creator', content: '@aoneahsan' },
       { property: 'og:type', content: 'website' },
       { property: 'og:site_name', content: 'LearnQuest' },
-      { property: 'og:locale', content: 'en_US' },
+      { property: 'og:locale', content: language.og },
       { property: 'og:image:width', content: '1200' },
       { property: 'og:image:height', content: '630' },
       { property: 'article:author', content: 'Ahsan Mahmood' },
@@ -252,6 +268,7 @@ const config: Config = {
           ],
         },
         { href: 'https://github.com/aoneahsan/learnquest-ai-docs', label: 'GitHub', position: 'right' },
+        { type: 'localeDropdown', position: 'right', className: 'lq-globe' },
       ],
     },
     footer: {

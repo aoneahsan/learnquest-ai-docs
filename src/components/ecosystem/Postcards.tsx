@@ -1,6 +1,6 @@
 import { useEffect, useEffectEvent, useRef, useState, type ReactNode } from 'react';
 import Link from '@docusaurus/Link';
-import words from '../../data/words.json';
+import words from '@words/words.json';
 import { Card } from './Card';
 import { fill, MAIN_PRODUCTS } from './roster';
 

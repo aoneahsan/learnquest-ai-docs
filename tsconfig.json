@@ -3,8 +3,24 @@
   "compilerOptions": {
     "baseUrl": ".",
     "allowImportingTsExtensions": true,
-    "ignoreDeprecations": "6.0"
+    "ignoreDeprecations": "6.0",
+    "paths": {
+      "@site/*": [
+        "./*"
+      ],
+      "@words/*": [
+        "./src/words/en/*"
+      ]
+    }
   },
-  "include": ["src/", "docusaurus.config.ts", "sidebars.ts"],
-  "exclude": [".docusaurus", "build", "node_modules"]
+  "include": [
+    "src/",
+    "docusaurus.config.ts",
+    "sidebars.ts"
+  ],
+  "exclude": [
+    ".docusaurus",
+    "build",
+    "node_modules"
+  ]
 }

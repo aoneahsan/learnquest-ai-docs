@@ -1,0 +1,6 @@
+@import '@fontsource-variable/noto-sans-sc/wght.css';
+
+:root {
+  --ifm-font-family-base: 'Noto Sans SC Variable', system-ui, sans-serif;
+  --ifm-line-height-base: 1.8;
+}

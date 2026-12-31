@@ -1,16 +1,16 @@
 import type { ReactNode } from 'react';
 import Link from '@docusaurus/Link';
-import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 import Layout from '@theme/Layout';
-import words from '../../data/words.json';
+import words from '@words/words.json';
+import { longDate } from '../where';
 import type { GuideEntry } from '../../plugins/guide-lists';
 
 const { feed } = words;
 const NEWEST = 20;
 
 export default function FeedPage({ guides }: { guides: GuideEntry[] }): ReactNode {
-  const { currentLocale } = useDocusaurusContext().i18n;
-  const day = new Intl.DateTimeFormat(currentLocale, { dateStyle: 'long', timeZone: 'UTC' });
+  const feedFile = useBaseUrl('/feed.xml');
   const newest = guides
     .filter((guide) => guide.changed)
     .sort((a, b) => b.changed!.localeCompare(a.changed!))
@@ -21,14 +21,14 @@ export default function FeedPage({ guides }: { guides: GuideEntry[] }): ReactNod
         <h1>{feed.heading}</h1>
         <p className="lq-lede">{feed.lede}</p>
         <p>
-          <a className="button button--primary" href="/feed.xml">
+          <a className="button button--primary" href={feedFile}>
             {feed.follow}
           </a>
         </p>
         <ol className="lq-newest">
           {newest.map((guide) => (
             <li key={guide.path}>
-              <time dateTime={guide.changed!}>{day.format(new Date(guide.changed!))}</time>
+              <time dateTime={guide.changed!}>{longDate(guide.changed!)}</time>
               <h2>
                 <Link to={guide.path}>{guide.title}</Link>
               </h2>

@@ -1,0 +1,6 @@
+@import '@fontsource-variable/noto-sans-jp/wght.css';
+
+:root {
+  --ifm-font-family-base: 'Noto Sans JP Variable', system-ui, sans-serif;
+  --ifm-line-height-base: 1.8;
+}

@@ -1,14 +1,15 @@
 import { useState, type ReactNode } from 'react';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
-import words from '../../data/words.json';
+import words from '@words/words.json';
 import type { GuideEntry } from '../../plugins/guide-lists';
 import { matches } from './matches';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 
 const { sitemap } = words;
 const sections = Object.entries(sitemap.sections);
-const sectionOf = (path: string) => {
-  const first = path.split('/')[1];
+const sectionOf = (path: string, base: string) => {
+  const first = path.slice(base.length).split('/')[0];
   return first in sitemap.sections ? first : 'start';
 };
 
@@ -23,8 +24,9 @@ const MORE = [
 
 export default function SitemapPage({ guides }: { guides: GuideEntry[] }): ReactNode {
   const [asked, setAsked] = useState('');
+  const base = useBaseUrl('/');
   const pages = [
-    ...guides.map((guide) => ({ ...guide, section: sectionOf(guide.path) })),
+    ...guides.map((guide) => ({ ...guide, section: sectionOf(guide.path, base) })),
     ...MORE.map((page) => ({ ...page, section: 'more' })),
   ].filter((page) => matches(asked, `${page.title} ${page.line}`));
   return (

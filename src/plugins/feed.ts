@@ -1,4 +1,4 @@
-import { writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { LoadContext, Plugin, Props } from '@docusaurus/types';
 
@@ -14,7 +14,11 @@ interface Guide {
 const safe = (text: string) => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 
 /** Writes feed.xml: the guides changed last, newest first, each dated by its own last commit. */
-export default function feed({ siteConfig }: LoadContext): Plugin {
+export default function feed({ siteConfig, siteDir, baseUrl, i18n }: LoadContext): Plugin {
+  const { site } = JSON.parse(
+    readFileSync(join(siteDir, 'src/words', i18n.currentLocale, 'pages.json'), 'utf8')
+  );
+  const home = `${siteConfig.url}${baseUrl}`;
   return {
     name: 'guides-feed',
     async postBuild({ outDir, plugins }: Props) {
@@ -40,12 +44,12 @@ export default function feed({ siteConfig }: LoadContext): Plugin {
         `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>LearnQuest Guides</title>
-    <link>${siteConfig.url}/</link>
-    <description>New and changed guides to LearnQuest, for parents and teachers.</description>
-    <language>en</language>
+    <title>${safe(site.feedTitle)}</title>
+    <link>${home}</link>
+    <description>${safe(site.feedDescription)}</description>
+    <language>${i18n.currentLocale}</language>
     <lastBuildDate>${new Date(guides[0].lastUpdatedAt!).toUTCString()}</lastBuildDate>
-    <atom:link href="${siteConfig.url}/feed.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="${home}feed.xml" rel="self" type="application/rss+xml"/>
 ${items.join('\n')}
   </channel>
 </rss>

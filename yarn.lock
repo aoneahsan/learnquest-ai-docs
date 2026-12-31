@@ -2768,6 +2768,20 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@fontsource-variable/noto-sans-jp@npm:^6.0.2":
+  version: 6.0.2
+  resolution: "@fontsource-variable/noto-sans-jp@npm:6.0.2"
+  checksum: 10c0/49fc58e94813e2f8e0d721722fd95a6d7bee45b3421bef42ce0bf7be3f1d4642b03418a7c2146ea425d2638ede78980cdebcab7c6d2176674eb3d5e1c1f287cf
+  languageName: node
+  linkType: hard
+
+"@fontsource-variable/noto-sans-sc@npm:^6.0.2":
+  version: 6.0.2
+  resolution: "@fontsource-variable/noto-sans-sc@npm:6.0.2"
+  checksum: 10c0/0d7009481c3d78fd381260b10d9119f6162bd5a818ff5510b055735dde9974fd184b35eda04b9285a8ac7b39ff80a832b8475333978b62c2459202cc3501b7af
+  languageName: node
+  linkType: hard
+
 "@hapi/hoek@npm:^9.0.0, @hapi/hoek@npm:^9.3.0":
   version: 9.3.0
   resolution: "@hapi/hoek@npm:9.3.0"
@@ -7681,6 +7695,8 @@ __metadata:
     "@docusaurus/preset-classic": "npm:^3.10.2"
     "@docusaurus/tsconfig": "npm:^3.10.2"
     "@docusaurus/types": "npm:^3.10.2"
+    "@fontsource-variable/noto-sans-jp": "npm:^6.0.2"
+    "@fontsource-variable/noto-sans-sc": "npm:^6.0.2"
     "@mdx-js/react": "npm:^3.1.1"
     "@types/react": "npm:^19.3.4"
     "@types/react-dom": "npm:^19.3.0"

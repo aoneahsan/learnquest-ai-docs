@@ -16,7 +16,7 @@ interface Guide {
 }
 
 /** The readable /sitemap and /feed pages, both drawn from the guides themselves, so neither can fall behind. */
-export default function guideLists(_context: LoadContext): Plugin {
+export default function guideLists({ baseUrl }: LoadContext): Plugin {
   return {
     name: 'guide-lists',
     async allContentLoaded({ allContent, actions }: { allContent: AllContent; actions: Parameters<NonNullable<Plugin['allContentLoaded']>>[0]['actions'] }) {
@@ -31,13 +31,13 @@ export default function guideLists(_context: LoadContext): Plugin {
           path: guide.permalink,
           changed: guide.lastUpdatedAt ? new Date(guide.lastUpdatedAt).toISOString().slice(0, 10) : null,
         }))
-        .sort((a, b) => Number(b.path === '/intro/') - Number(a.path === '/intro/'));
+        .sort((a, b) => Number(b.path === `${baseUrl}intro/`) - Number(a.path === `${baseUrl}intro/`));
       // Both pages are as new as the newest guide they list.
       const lastUpdatedAt = Math.max(...guides.map((guide) => (guide.changed ? Date.parse(guide.changed) : 0)));
       await actions.createData('guides.json', JSON.stringify(guides));
       for (const [path, component] of [
-        ['/sitemap/', 'SitemapPage'],
-        ['/feed/', 'FeedPage'],
+        [`${baseUrl}sitemap/`, 'SitemapPage'],
+        [`${baseUrl}feed/`, 'FeedPage'],
       ]) {
         actions.addRoute({
           path,

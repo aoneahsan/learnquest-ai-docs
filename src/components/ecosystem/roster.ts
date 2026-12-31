@@ -1,5 +1,6 @@
 import roster from '../../data/ecosystem.json';
-import words from '../../data/words.json';
+import cards from '@words/cards.json';
+import words from '@words/words.json';
 
 export interface Product {
   id: string;
@@ -13,7 +14,9 @@ export interface Product {
 }
 
 /** LearnQuest never lists itself, even if a later roster carries it. */
-export const PRODUCTS: readonly Product[] = (roster.products as Product[]).filter((p) => p.id !== 'learnquest');
+export const PRODUCTS: readonly Product[] = roster.products
+  .filter((p) => p.id !== 'learnquest')
+  .map((p) => ({ ...p, card: cards[p.id as keyof typeof cards] }));
 export const MAIN_PRODUCTS = PRODUCTS.filter((p) => p.mainOrder);
 
 const NEIGHBORS = 4;

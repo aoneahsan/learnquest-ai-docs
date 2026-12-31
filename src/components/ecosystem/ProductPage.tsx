@@ -3,7 +3,8 @@ import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 import owner from '../../data/owner.json';
-import words from '../../data/words.json';
+import words from '@words/words.json';
+import { useWhere } from '../where';
 import { Mark, OwnLink } from './Card';
 import { fill, neighborsOf, type Product } from './roster';
 
@@ -17,23 +18,23 @@ interface Words {
 
 /** The longest title that still leaves room for “ | LearnQuest” in a search result. */
 const TITLE_ROOM = 47;
-const SITE = 'https://learnqai-docs.aoneahsan.com';
 
 /** One of our other products; the route and its words come from the plugin in docusaurus.config.ts. */
 export default function ProductPage({ page }: { page: { product: Product; words: Words } }): ReactNode {
   const { product, words: text } = page;
+  const { full } = useWhere();
   const person = { '@type': 'Person', name: owner.person.name, url: owner.person.url, sameAs: owner.person.sameAs };
   const ld = {
     '@context': 'https://schema.org',
     '@graph': [
       product.kind === 'developer'
-        ? { '@type': 'WebPage', name: text.title, url: `${SITE}/ecosystem/${product.id}/`, about: person }
+        ? { '@type': 'WebPage', name: text.title, url: full(`/ecosystem/${product.id}/`), about: person }
         : { '@type': 'SoftwareApplication', name: product.name, url: product.url, description: text.intro, creator: person },
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: words.list.crumb, item: `${SITE}/ecosystem/` },
-          { '@type': 'ListItem', position: 2, name: product.name, item: `${SITE}/ecosystem/${product.id}/` },
+          { '@type': 'ListItem', position: 1, name: words.list.crumb, item: full('/ecosystem/') },
+          { '@type': 'ListItem', position: 2, name: product.name, item: full(`/ecosystem/${product.id}/`) },
         ],
       },
     ],

@@ -6,7 +6,8 @@ import { useHistory, useLocation } from '@docusaurus/router';
 import { Actions, Card, Mark } from '../../components/ecosystem/Card';
 import { kindOf, PRODUCTS } from '../../components/ecosystem/roster';
 import owner from '../../data/owner.json';
-import words from '../../data/words.json';
+import pages from '@words/pages.json';
+import words from '@words/words.json';
 
 const w = words.list;
 const VIEWS = ['grid', 'list', 'table'] as const;
@@ -26,11 +27,11 @@ const LD = {
 };
 
 export default function Ecosystem(): ReactNode {
-  const { search } = useLocation();
+  const { pathname, search } = useLocation();
   const history = useHistory();
   const view = VIEWS.find((v) => v === new URLSearchParams(search).get('view')) ?? 'grid';
   return (
-    <Layout title={w.crumb} description="The other apps, extensions and developer tools from the team behind LearnQuest, with a note on when a parent or teacher might want each one.">
+    <Layout title={w.crumb} description={pages.ecosystem.description}>
       <Head>
         <script type="application/ld+json">{JSON.stringify(LD)}</script>
       </Head>
@@ -39,7 +40,7 @@ export default function Ecosystem(): ReactNode {
         <p className="lq-lede">{w.lede}</p>
         <div className="lq-views" role="group" aria-label={w.howToShow}>
           {VIEWS.map((v) => (
-            <button key={v} type="button" aria-pressed={v === view} onClick={() => history.replace(v === 'grid' ? '/ecosystem/' : `/ecosystem/?view=${v}`)}>
+            <button key={v} type="button" aria-pressed={v === view} onClick={() => history.replace(v === 'grid' ? pathname : `${pathname}?view=${v}`)}>
               {w.view[v]}
             </button>
           ))}

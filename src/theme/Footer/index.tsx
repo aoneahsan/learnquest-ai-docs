@@ -1,14 +1,14 @@
 import type { ReactNode } from 'react';
-import { useLocation } from '@docusaurus/router';
 import Footer from '@theme-original/Footer';
 import { Postcards } from '../../components/ecosystem/Postcards';
+import { useWhere } from '../../components/where';
 
 /** The footer of every page, with our other products above it. The pages that list them don't repeat them. */
 export default function FooterWithPostcards(): ReactNode {
-  const { pathname } = useLocation();
+  const { path } = useWhere();
   return (
     <>
-      {!pathname.startsWith('/ecosystem') && <Postcards />}
+      {!path.startsWith('/ecosystem') && <Postcards />}
       <Footer />
     </>
   );

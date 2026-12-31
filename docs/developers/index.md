@@ -35,7 +35,7 @@ A name, an age, an avatar, a friend or a cheer never leaves, on any of the four 
 
 Your own numbers are in the Usage tab. A teen's linked account can't make connections.
 
-## Due dates in your calendar
+## Due dates in your calendar {#due-dates-in-your-calendar}
 
 Teachers can make a link that shows every quest they set on its due date. In Connections, open Calendar and choose **Make a link**. Then paste it where your calendar adds a calendar from a web address.
 

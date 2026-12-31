@@ -1,0 +1,12 @@
+@font-face {
+  font-family: 'Noto Nastaliq LQ';
+  src: url('/fonts/noto-nastaliq.woff2') format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+:root {
+  --ifm-font-family-base: 'Noto Nastaliq LQ', system-ui, 'Segoe UI', sans-serif;
+  --ifm-line-height-base: 2.2;
+  --ifm-heading-line-height: 1.9;
+}
