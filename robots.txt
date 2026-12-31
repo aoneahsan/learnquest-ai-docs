@@ -1,4 +1,4 @@
-# robots.txt — LearnQuest AI Documentation
+# robots.txt: LearnQuest Guides
 # https://learnqai-docs.aoneahsan.com
 
 User-agent: *

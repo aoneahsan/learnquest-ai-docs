@@ -2164,20 +2164,20 @@ Last updated on Dec 2, 2026
 
 Source: https://learnqai-docs.aoneahsan.com/getting-started/quick-start/
 
-Start with one thing your child is curious about. A quest is a short path through a land; each stop asks them to notice, answer or build something.
-
-- Sign in as a guide and choose the child profile.
+Start with one thing your child is curious about. A quest is a short path through a land; each stop asks them to notice, answer or build something. You can play any stop without an account.
 
 - Open Quests , choose a land, and pick one path.
 
-- Play the first stop together. If an answer is wrong, try another path through the question.
+- Play the first stop together. If an answer is wrong, try again; the stop shows a hint.
 
-- Open the journal to see the stop they finished.
+- To keep what they finish, sign in as a guide and choose the child’s profile before the next stop.
+
+- Open the journal to see the stops played since you signed in.
 
 It is okay to stop partway through a quest. The next stop will still be there.
 
 Edit this page
-Last updated on Dec 2, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -2286,7 +2286,7 @@ The digits change every 30 seconds, so try the next set. If those fail too, chec
 Remembered browsers , on the same page, lists each one and when it ends. Choose Forget and that browser asks for a code again. Signed in now shows where your account is open.
 
 Edit this page
-Last updated on Dec 25, 2026
+Last updated on Dec 29, 2026
 
 ---
 
