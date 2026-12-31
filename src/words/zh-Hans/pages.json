@@ -1,0 +1,114 @@
+{
+  "site": {
+    "siteDescription": "LearnQuest 指南：探险、免费工具、家长设置、班级和孩子的旅行日志。",
+    "appDescription": "给 1–15 岁孩子的短短学习探险，有免费工具，由家长和老师一路引导。",
+    "feedTitle": "LearnQuest 指南",
+    "feedDescription": "写给家长和老师的 LearnQuest 指南，包括新写的和改过的。",
+    "language": "语言：{{name}}",
+    "months": [
+      "1月",
+      "2月",
+      "3月",
+      "4月",
+      "5月",
+      "6月",
+      "7月",
+      "8月",
+      "9月",
+      "10月",
+      "11月",
+      "12月"
+    ],
+    "date": "{{month}} {{day}}, {{year}}",
+    "docsName": "LearnQuest 指南"
+  },
+  "home": {
+    "title": "给家长和老师的指南",
+    "description": "写给家长和老师的 LearnQuest 指南：从第一个站点开始，设置限制，建好班级，阅读旅行日志，并找到常见问题的答案。",
+    "heading": "LearnQuest 指南",
+    "tagline": "LearnQuest 把学习变成 1 到 15 岁孩子的探险：小份的活动、免费工具和每日探险，由家长和老师一路带领，清楚看到孩子学了什么。",
+    "tryAFirstStop": "试一试第一个站点",
+    "openLearnQuest": "打开 LearnQuest",
+    "startHere": "从这里开始",
+    "start": {
+      "quick-start": {
+        "who": "我是家长",
+        "what": "和孩子一起试一个站点，大约两分钟。"
+      },
+      "teachers": {
+        "who": "我是老师",
+        "what": "新建班级，分享一个代码，布置第一段探险。"
+      },
+      "learning-tools": {
+        "who": "我只是看看",
+        "what": "打开一个免费工具。不需要账号，也不用安装。"
+      }
+    },
+    "guidesTitle": "给大人的指南",
+    "guides": {
+      "learning-paths": {
+        "title": "探险和大陆",
+        "body": "一段探险由什么组成，怎样按孩子的年龄来选。"
+      },
+      "parents": {
+        "title": "设置限制",
+        "body": "开放哪些大陆、每日分钟数、安静时段，以及谁可以成为朋友。"
+      },
+      "track-progress": {
+        "title": "阅读旅行日志",
+        "body": "完成了哪些站点，孩子回答了什么。"
+      },
+      "make-an-activity": {
+        "title": "制作活动",
+        "body": "写你自己的题目，再给其中一道配上图片。"
+      },
+      "offline-and-themes": {
+        "title": "给旅途准备离线包",
+        "body": "没有网络时什么还能用，以及怎样改变外观。"
+      },
+      "privacy-and-safety": {
+        "title": "保护孩子的安全",
+        "body": "没有开放的聊天，孩子不需要邮箱，以及我们保存什么。"
+      }
+    },
+    "newHere": "第一次来？<0>先读欢迎页面</0>，或者看看<1>每个方案的价格</1>。",
+    "questionsTitle": "大家最先问的问题",
+    "questions": [
+      {
+        "q": "LearnQuest 是免费的吗？",
+        "a": "开始使用是免费的。免费版包含最多两个孩子的每日探险，免费工具则完全不需要账号。"
+      },
+      {
+        "q": "适合多大的孩子？",
+        "a": "1 到 15 岁的孩子。每段探险都标明适合的年龄，你可以按年龄或按大陆来选。"
+      },
+      {
+        "q": "孩子需要邮箱吗？",
+        "a": "不需要。你作为大人用 Google 登录，再用名字和图片添加孩子。在班级里，学生凭代码加入。"
+      },
+      {
+        "q": "孩子会和陌生人说话吗？",
+        "a": "不会。这里没有聊天。朋友之间发送的是预设的加油，而且要先由双方的大人批准，才能成为朋友。"
+      },
+      {
+        "q": "哪个方案适合学校班级？",
+        "a": "可以先用免费版试一个最多 30 名学生的班级。班级版提高到十个班级、300 名学生，还有报告和协同老师。"
+      }
+    ],
+    "moreAnswers": "更多答案",
+    "lastUpdated": "最近更新：{{date}}",
+    "developed": "由 Zaions 团队用心开发",
+    "aboutTheDeveloper": "关于开发者"
+  },
+  "apps": {
+    "title": "获取 LearnQuest：打开它的所有方式",
+    "description": "今天可以使用 LearnQuest 的所有地方：网页应用，也能安装到手机或电脑上；还有这些写给家长和老师的帮助文档。"
+  },
+  "about": {
+    "title": "关于 Ahsan Mahmood，制作 LearnQuest 的人",
+    "description": "Ahsan Mahmood 为什么制作 LearnQuest，他希望它对孩子和身边的大人意味着什么，以及它一路成长的日期。"
+  },
+  "ecosystem": {
+    "description": "LearnQuest 背后的团队还做了哪些应用、扩展和开发者工具，并说明家长或老师什么时候会用得上。"
+  }
+}

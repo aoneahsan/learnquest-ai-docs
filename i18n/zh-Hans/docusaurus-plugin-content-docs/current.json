@@ -1,0 +1,30 @@
+{
+  "version.label": {
+    "message": "下一个",
+    "description": "The label for version current"
+  },
+  "sidebar.mainSidebar.category.Getting Started": {
+    "message": "入门",
+    "description": "The label for category 'Getting Started' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Features": {
+    "message": "功能",
+    "description": "The label for category 'Features' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Guides": {
+    "message": "指南",
+    "description": "The label for category 'Guides' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Connect another app": {
+    "message": "连接其他应用",
+    "description": "The label for category 'Connect another app' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.White-label and licensing": {
+    "message": "白标与授权",
+    "description": "The label for category 'White-label and licensing' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Compare learning apps": {
+    "message": "比较学习应用",
+    "description": "The label for category 'Compare learning apps' in sidebar 'mainSidebar'"
+  }
+}

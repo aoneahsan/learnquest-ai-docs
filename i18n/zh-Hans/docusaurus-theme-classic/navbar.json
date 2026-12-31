@@ -1,0 +1,38 @@
+{
+  "title": {
+    "message": "LearnQuest",
+    "description": "The title in the navbar"
+  },
+  "logo.alt": {
+    "message": "LearnQuest 标志",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.Docs": {
+    "message": "文档",
+    "description": "Navbar item with label Docs"
+  },
+  "item.label.Quick Start": {
+    "message": "快速入门",
+    "description": "Navbar item with label Quick Start"
+  },
+  "item.label.Get LearnQuest": {
+    "message": "获取 LearnQuest",
+    "description": "Navbar item with label Get LearnQuest"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub",
+    "description": "Navbar item with label GitHub"
+  },
+  "item.label.Web app: open it in any browser": {
+    "message": "网页应用：用任何浏览器打开",
+    "description": "Navbar item with label Web app: open it in any browser"
+  },
+  "item.label.Help docs: you’re reading them": {
+    "message": "帮助文档：你正在看",
+    "description": "Navbar item with label Help docs: you’re reading them"
+  },
+  "item.label.All the ways to get it": {
+    "message": "所有获取方式",
+    "description": "Navbar item with label All the ways to get it"
+  }
+}

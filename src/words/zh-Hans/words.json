@@ -1,0 +1,169 @@
+{
+  "ecosystem": {
+    "breadcrumb": "当前位置",
+    "map": "地图",
+    "visit": "访问 {{name}}",
+    "newTab": "（在新标签页中打开）",
+    "details": "详情",
+    "forTheGrownUps": "给大人看的，也来自 Zaions",
+    "peelOff": "撕下上一张贴纸",
+    "stickNext": "贴上下一张贴纸",
+    "factCount": "{{at}} / {{total}}",
+    "carousel": "轮播",
+    "slide": "幻灯片",
+    "moreFromZaions": "Zaions 的更多产品",
+    "theTeamMakesOthers": "制作 LearnQuest 的团队还有其他产品。这些是给大人用的。",
+    "previous": "上一个",
+    "next": "下一个",
+    "position": "第 {{at}} 个，共 {{total}} 个",
+    "play": "播放",
+    "pause": "暂停",
+    "seeAll": "查看 Zaions 的所有产品",
+    "kind": {
+      "web": "网页应用",
+      "android": "Android 应用",
+      "developers": "面向开发者",
+      "extension": "浏览器扩展",
+      "computer": "电脑应用",
+      "wordpress": "WordPress 插件",
+      "developer": "开发者"
+    },
+    "aboutName": "关于 {{name}}"
+  },
+  "list": {
+    "crumb": "Zaions 的产品",
+    "forTheGrownUps": "给大人看的",
+    "title": "Zaions 的产品。",
+    "lede": "LearnQuest 是 Ahsan Mahmood 和 Zaions 团队制作的产品之一。这里是其他产品，并说明家长或老师什么时候可能用得上。",
+    "howToShow": "显示方式",
+    "view": {
+      "grid": "卡片",
+      "list": "列表",
+      "table": "表格"
+    },
+    "column": {
+      "product": "产品",
+      "what": "这是什么",
+      "when": "什么时候用得上",
+      "go": "前往"
+    }
+  },
+  "detail": {
+    "alsoFromZaions": "也来自 Zaions",
+    "allProducts": "Zaions 的所有产品",
+    "others": "更多产品",
+    "documentTitle": "{{title}} · LearnQuest"
+  },
+  "apps": {
+    "title": "获取 LearnQuest。",
+    "lede": "一个账号，手边有什么屏幕就用什么屏幕。它现在可以在这些地方使用。"
+  },
+  "platforms": {
+    "title": "获取 LearnQuest",
+    "all": "所有获取方式",
+    "allHint": "在一页上比较",
+    "web": {
+      "name": "网页应用",
+      "hint": "在任何浏览器里打开",
+      "about": "今日探险、旅行日志和免费工具，在任何浏览器里都能用。不需要安装，也可以从账号页面把它添加到手机主屏幕。",
+      "action": "打开 LearnQuest"
+    },
+    "docs": {
+      "name": "帮助文档",
+      "hint": "给家长和老师的指南",
+      "about": "给家长和老师的简短指南：建立孩子的资料、开设班级、设置游玩时间、连接其他应用。",
+      "action": "阅读文档"
+    },
+    "reading": "你正在看"
+  },
+  "about": {
+    "crumb": "关于开发者",
+    "title": "由 Ahsan Mahmood 打造。",
+    "lede": "他做 LearnQuest，是想给孩子一个健康的应用：孩子在里面玩，每个游戏都让他们知道一件以前不知道的事。",
+    "visitPortfolio": "访问 Ahsan 的作品集",
+    "seeZaions": "访问 zaions.com",
+    "whatHeWants": "他希望它成为什么",
+    "aScreenWithNoGoal": "孩子在屏幕上得到的许多东西没有目标，只是把孩子留在那里，仅此而已。Ahsan（作品署名 aoneahsan）想要的正好相反：一个背后有章法的地方，在那里玩耍会让孩子聪明一点、耐心一点、专注一点。",
+    "aQuestEnds": "所以这里的探险会结束。大约十分钟，一盏灯笼亮起，就可以放下平板了。",
+    "howItIsMade": "它是怎么做的",
+    "oneSetOfCode": "网页应用和 Android 应用出自同一套 React 和 TypeScript 代码",
+    "recordsLocked": "每个家庭的记录，在数据库里就只对这个家庭开放",
+    "noMessages": "孩子不能互相写消息",
+    "noThirdPartyAds": "没有第三方广告。我们自己的其他产品只出现在大人的页面上",
+    "theTrailSoFar": "一路走来",
+    "trail": {
+      "first": {
+        "title": "第一个 LearnQuest",
+        "body": "写下了第一批代码，有了首页和按年龄分类的活动。"
+      },
+      "drawnAgain": {
+        "title": "从头重画",
+        "body": "Ahsan 重新启动了这个项目。每个画面都先画成一张普通的网页，然后才开始开发。"
+      },
+      "android": {
+        "title": "Android 外壳",
+        "body": "同一张地图、同一套代码，装进了 Android 手机。"
+      },
+      "compared": {
+        "title": "公开比较",
+        "body": "把另外十个学习应用和 LearnQuest 放在一起，写明它们的价格、来源和每次查证的日期。"
+      },
+      "live": {
+        "title": "新地图上线",
+        "body": "重做的 LearnQuest 取代了第一个版本。同一天，大人可以开启两步登录，也可以连接自己的工具。"
+      }
+    },
+    "moreFrom": "Ahsan 和 Zaions 的更多内容",
+    "sistersAndBrothers": "LearnQuest 有不少兄弟姐妹。看看<0>他的所有项目</0>，或到 <1>zaions.com</1> 认识这个团队。他也在 <2>GitHub</2> 和 <3>LinkedIn</3> 上。",
+    "seeTheProducts": "查看产品",
+    "writeToTheTeam": "写信给 LearnQuest 团队"
+  },
+  "sitemap": {
+    "title": "LearnQuest 指南的所有页面",
+    "description": "LearnQuest 的所有帮助页面都在这一份列表里：入门、陪孩子一起玩、管理班级、方案、比较，以及给开发者的页面。",
+    "heading": "所有页面，都在这里。",
+    "lede": "想找某个答案？输入其中的一个词。",
+    "find": "查找页面",
+    "found": "个页面",
+    "none": "没有页面包含这个词。换个短一点的试试。",
+    "sections": {
+      "start": "从这里开始",
+      "getting-started": "入门",
+      "guides": "日常使用",
+      "features": "LearnQuest 里有什么",
+      "white-label": "白标授权",
+      "compare": "LearnQuest 与其他应用",
+      "developers": "面向开发者",
+      "more": "本站还有"
+    },
+    "more": {
+      "home": {
+        "title": "首页",
+        "line": "这些指南从这里开始。"
+      },
+      "apps": {
+        "title": "获取 LearnQuest",
+        "line": "今天可以在哪些地方打开它。"
+      },
+      "ecosystem": {
+        "title": "Zaions 的产品",
+        "line": "我们团队做的其他产品。"
+      },
+      "developer": {
+        "title": "关于开发者",
+        "line": "谁开始做 LearnQuest，又是为什么。"
+      },
+      "feed": {
+        "title": "最新指南",
+        "line": "我们最近写的和改过的内容。"
+      }
+    }
+  },
+  "feed": {
+    "title": "LearnQuest 最新指南",
+    "description": "我们最近写好或改过的 LearnQuest 指南，最新的排在最前面，每篇都有日期，还有一个 RSS 地址，可以用任何阅读器订阅。",
+    "heading": "指南里有什么新内容。",
+    "lede": "我们最近写好或改过的页面，最新的排在最前面。",
+    "follow": "用 RSS 订阅"
+  }
+}
