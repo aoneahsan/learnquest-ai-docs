@@ -1,6 +1,6 @@
 {
-  "sourceCommit": "d759d903",
-  "vendored": "2026-12-25",
+  "sourceCommit": "ef6430fb",
+  "vendored": "2027-01-01",
   "products": [
     {
       "id": "rentparty",
@@ -25,7 +25,7 @@
     {
       "id": "native-update",
       "name": "Native Update",
-      "url": "https://nativeupdate.aoneahsan.com",
+      "url": "https://nativeupdate.com",
       "mainOrder": 3,
       "category": "saas-package",
       "platforms": [
@@ -126,7 +126,7 @@
     {
       "id": "empora",
       "name": "Empora",
-      "url": "https://empora.aoneahsan.com",
+      "url": "https://emporacommerce.com",
       "mainOrder": 13,
       "category": "wordpress-plugin-saas",
       "platforms": []
