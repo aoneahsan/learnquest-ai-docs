@@ -307,7 +307,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `© ${new Date().getFullYear()} LearnQuest. LearnQuest — developed with love by the Zaions team.`,
+      copyright: '© 2026 LearnQuest. LearnQuest — developed with love by the Zaions team.',
     },
     prism: {
       theme: prismThemes.github,
