@@ -84,6 +84,12 @@
   font-weight: 700;
 }
 
+/* A closed header menu is not laid out. Ten languages in six scripts otherwise make the browser look for fonts before
+   it shows the page. */
+.navbar .dropdown:not(:hover, .dropdown--show) > .dropdown__menu {
+  display: none;
+}
+
 /* Far blocks: what is below the first screens is laid out in turns (`clientModules/layOutInTurns.ts`) */
 @media screen {
   html:not([data-laid-out]) [data-far]:not([data-laid-out]) {
