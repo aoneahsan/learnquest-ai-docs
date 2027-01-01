@@ -346,6 +346,10 @@
 .lq-languages[open] .lq-languages__open {
   transform: rotate(180deg);
 }
+/* As in the header: a closed list still makes the browser look for the fonts of six scripts. */
+.lq-languages:not([open]) ul {
+  display: none;
+}
 .lq-languages ul {
   position: absolute;
   inset-block-end: calc(100% + 0.5rem);
