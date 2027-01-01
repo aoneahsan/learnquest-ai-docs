@@ -1,6 +1,6 @@
 # learnquest-ai-docs — CLAUDE.md
 
-**Last Updated:** 2026-10-30
+**Last Updated:** 2027-01-01
 
 ## 🔴 Reopened 2026-10-30 — rebuilt with the app
 
@@ -27,8 +27,8 @@ v1's former agent guides are kept verbatim (unpublished) in `docs/_agent-guides/
 
 | Field | Value |
 |---|---|
-| Last optimized | 2026-10-30 |
-| Next routine optimization eligible | 2026-11-29 |
+| Last optimized | 2027-01-01 |
+| Next routine optimization eligible | 2027-01-31 |
 | Guide bytes | 1,990 B |
 | Covered subtree | root guides |
 | Method | 6.3 KB / 5.7 KB guides moved verbatim to unpublished `docs/_agent-guides/`; this file is identity + pointers |
